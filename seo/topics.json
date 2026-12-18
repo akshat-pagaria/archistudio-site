@@ -1,0 +1,574 @@
+{
+ "note": "Backlog for seo/pipeline.py. status: pending | done | skipped. priority 3 = first. Existing 26 guides are not listed; the planner also checks guides/ itself.",
+ "items": [
+  {
+   "query": "how to make an architecture presentation board in photoshop",
+   "cluster": "boards",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to make an architecture presentation board in indesign",
+   "cluster": "boards",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to make an architecture presentation board in illustrator",
+   "cluster": "boards",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to make an architecture presentation board in powerpoint",
+   "cluster": "boards",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "canva for architecture presentation boards",
+   "cluster": "boards",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to make a hero image for an architecture board",
+   "cluster": "boards",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how much text on an architecture presentation board",
+   "cluster": "boards",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "architecture project title ideas for boards",
+   "cluster": "boards",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to print an a1 architecture sheet",
+   "cluster": "boards",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "what dpi for architecture presentation boards",
+   "cluster": "boards",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "landscape vs portrait architecture presentation board",
+   "cluster": "boards",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "architecture competition board layout",
+   "cluster": "boards",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to show design process on an architecture board",
+   "cluster": "boards",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "urban design presentation board",
+   "cluster": "boards",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "material palette board architecture",
+   "cluster": "boards",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "architecture presentation board examples explained",
+   "cluster": "boards",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to render a section in photoshop",
+   "cluster": "drawings",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to render a floor plan in photoshop",
+   "cluster": "drawings",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to render an elevation in photoshop",
+   "cluster": "drawings",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to make a site plan for an architecture presentation",
+   "cluster": "drawings",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to make a figure ground map",
+   "cluster": "drawings",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to add people to architecture drawings",
+   "cluster": "drawings",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to make a collage rendering in architecture",
+   "cluster": "drawings",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to draw an architectural elevation",
+   "cluster": "drawings",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "two point perspective for architecture students",
+   "cluster": "drawings",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to draw shadows on architectural plans and elevations",
+   "cluster": "drawings",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to make a 3d floor plan for a presentation",
+   "cluster": "drawings",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to export clean drawings from revit for a presentation board",
+   "cluster": "drawings",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "autocad to photoshop workflow for architecture drawings",
+   "cluster": "drawings",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "sketchup to photoshop workflow for architecture",
+   "cluster": "drawings",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to scan hand drawings for an architecture board",
+   "cluster": "drawings",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to clean up scanned architecture drawings in photoshop",
+   "cluster": "drawings",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "what to include on an architectural drawing title scale north",
+   "cluster": "drawings",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "circulation diagram architecture",
+   "cluster": "diagrams",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "bubble diagram and zoning diagram in architecture",
+   "cluster": "diagrams",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "sun path diagram for architecture site analysis",
+   "cluster": "diagrams",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "form evolution diagram architecture",
+   "cluster": "diagrams",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "program diagram architecture area chart",
+   "cluster": "diagrams",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "urban mapping diagrams for architecture students",
+   "cluster": "diagrams",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "structure diagram architecture",
+   "cluster": "diagrams",
+   "status": "pending",
+   "priority": 1,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "user journey diagram architecture",
+   "cluster": "diagrams",
+   "status": "pending",
+   "priority": 1,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to make architecture diagrams in illustrator",
+   "cluster": "diagrams",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "conceptual model ideas architecture",
+   "cluster": "models",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to make a site model with contours",
+   "cluster": "models",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to make model trees and people for architecture models",
+   "cluster": "models",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "laser cutting files for architecture models",
+   "cluster": "models",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "common architecture jury questions and how to answer them",
+   "cluster": "juries-thesis",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to present an architecture thesis at the final jury",
+   "cluster": "juries-thesis",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "architecture thesis report format",
+   "cluster": "juries-thesis",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to write an architecture thesis synopsis",
+   "cluster": "juries-thesis",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "architecture midterm review what to show",
+   "cluster": "juries-thesis",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to present at a desk crit or pin-up",
+   "cluster": "juries-thesis",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "online architecture jury presentation tips",
+   "cluster": "juries-thesis",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "architecture thesis research methodology",
+   "cluster": "juries-thesis",
+   "status": "pending",
+   "priority": 1,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "architecture case study presentation sheet",
+   "cluster": "juries-thesis",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to do a precedent study in architecture",
+   "cluster": "juries-thesis",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "architecture internship portfolio",
+   "cluster": "portfolio-career",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "architecture portfolio for university application",
+   "cluster": "portfolio-career",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "architecture portfolio cover page ideas",
+   "cluster": "portfolio-career",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "architecture cv for students",
+   "cluster": "portfolio-career",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "architecture portfolio layout in indesign",
+   "cluster": "portfolio-career",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "ai architecture presentation board generator",
+   "cluster": "software-ai",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "ai tools for architecture presentation boards and slides",
+   "cluster": "software-ai",
+   "status": "pending",
+   "priority": 3,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to use midjourney for architecture concept images",
+   "cluster": "software-ai",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "photoshop vs illustrator vs indesign for architecture students",
+   "cluster": "software-ai",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "free software for architecture students",
+   "cluster": "software-ai",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "is it ok to use ai in architecture school",
+   "cluster": "software-ai",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "first year architecture student tips",
+   "cluster": "studio-skills",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to manage time in architecture school",
+   "cluster": "studio-skills",
+   "status": "pending",
+   "priority": 1,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "design development sheet architecture",
+   "cluster": "studio-skills",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  },
+  {
+   "query": "how to annotate architecture drawings",
+   "cluster": "studio-skills",
+   "status": "pending",
+   "priority": 2,
+   "source": "seed",
+   "added": "2026-12-18"
+  }
+ ],
+ "refreshed": {}
+}

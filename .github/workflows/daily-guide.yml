@@ -1,0 +1,75 @@
+name: Daily SEO guide
+
+on:
+  schedule:
+    - cron: "37 21 * * *"  # every day, 21:37 UTC = 03:07 IST, 16:37 New York, 13:37 California (owner asleep; US afternoon)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "auto = new guide (Sundays: refresh a weak one if Search Console has data)"
+        type: choice
+        options: [auto, new, refresh]
+        default: auto
+      dry_run:
+        description: "Write and check only; don't commit, push, ping or email"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-guide
+  cancel-in-progress: false
+
+jobs:
+  guide:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install tools
+        run: |
+          npm install -g @anthropic-ai/claude-code
+          pip install google-auth requests
+
+      - name: Git identity
+        run: |
+          git config user.name "archistudio-guide-bot"
+          git config user.email "archistudio-guide-bot@users.noreply.github.com"
+
+      - name: Write, check and publish today's guide
+        env:
+          # The Claude subscription (from `claude setup-token`). Never an Anthropic API key.
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          SEO_FROM: ${{ vars.SEO_FROM }}
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          GSC_SITE: ${{ vars.GSC_SITE }}
+        run: |
+          python seo/pipeline.py --mode "${{ inputs.mode || 'auto' }}" ${{ inputs.dry_run && '--dry-run' || '' }}
+
+      - name: Keep the dry-run draft
+        if: ${{ always() && inputs.dry_run }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: draft-guide
+          path: |
+            seo/drafts/
+            guides/
+          if-no-files-found: ignore
