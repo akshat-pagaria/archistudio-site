@@ -83,3 +83,12 @@ body.gbar-pad { padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
 .ggroup .glist { padding: 0; margin-top: 0; }
 .ggroup > h2 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 12px; }
 .glist p:not(.kicker) { color: var(--muted); font-size: 16px; }
+
+/* tables in guides (sheet sizes) */
+.gtable-wrap { overflow-x: auto; margin: 8px 0 4px; }
+.gtable { width: 100%; border-collapse: collapse; font-size: 15px; }
+.gtable caption { text-align: left; font: 500 13px/1.4 var(--mono); color: var(--muted); padding-bottom: 6px; }
+.gtable th, .gtable td { text-align: left; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line, #1b1a1733); vertical-align: top; }
+.gtable thead th { font: 600 12px var(--mono); letter-spacing: .06em; text-transform: uppercase; }
+.gtable tbody th, .gtable td:nth-child(2), .gtable td:nth-child(3) { white-space: nowrap; }
+@media (max-width: 560px) { .gtable thead { display: none; } .gtable tr { display: grid; grid-template-columns: 5.2em auto 1fr; gap: 2px 10px; padding: 9px 0; border-bottom: 1px solid var(--line, #1b1a1733); } .gtable th, .gtable td { border: 0; padding: 0; } .gtable td:last-child { grid-column: 1 / -1; color: var(--muted); font-size: 14px; } }

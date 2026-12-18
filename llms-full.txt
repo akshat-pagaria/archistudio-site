@@ -6,13 +6,13 @@
 ---
 
 Source: https://archistudioai.com/guides/a1-sheet-layout-ideas/
-Updated: 2026-11-05
+Updated: 2026-12-18
 
 # A1 sheet layout ideas for architecture students: 8 layouts that work
 
-There is no single correct A1 layout, but there are a handful of arrangements that keep coming back because they work. Each one below suits a particular kind of project and a particular kind of drawing. Pick the one that matches the story you want to tell, then set it on a grid. Describe each layout to yourself as boxes first; the drawings come later.
+Eight A1 layouts work again and again: hero and strip, the left spine, the section band, the grid of equals, the sequence, the exploded centre, the plan-led board and the multi-board strip. Pick the one whose main drawing carries your idea, set it on a column grid, and sketch it as boxes before you place a single drawing. Each layout below says when it works and when it fails.
 
-By Akshat Pagaria, architect · 5 November 2026
+By Akshat Pagaria, architect · Updated 18 December 2026 · first published 5 November 2026
 
 ## How to choose a layout
 
@@ -124,7 +124,7 @@ Updated: 2026-11-07
 
 AI tools can save an architecture student real time, but mostly on the work around design: reading, writing, rendering atmosphere, laying out and checking. None of them designs a good building for you, and a jury will find that out within a minute of questions. This roundup groups the tools by what they are for, describes each one plainly, and says where it helps and where it gets in the way. It includes our own tool, and says so.
 
-By Akshat Pagaria, architect · 5 November 2026 · updated 7 November 2026
+By Akshat Pagaria, architect · Updated 7 November 2026 · first published 5 November 2026
 
 Two notes before the list. Products in this space change quickly, so check each tool's current features, pricing and student terms on its own site. And check your school's policy on AI before you use any of them for assessed work; the rules vary a lot between schools and even between studios.
 
@@ -225,7 +225,7 @@ Updated: 2026-11-24
 
 An architectural scale tells you how much smaller the drawing is than the real thing: at 1:100, one centimetre on paper is one metre in the building. Small scales such as 1:500 suit sites, 1:100 and 1:50 suit whole buildings, and 1:20 to 1:5 suit rooms and details. In the United States the same jobs are done by inch scales, such as 1/8" = 1'-0" (1:96) and 1/4" = 1'-0" (1:48). The number is only true at one print size, so every drawing also needs a scale bar.
 
-By Akshat Pagaria, architect · 24 November 2026
+By Akshat Pagaria, architect · Updated 24 November 2026
 
 ## What a scale ratio means
 
@@ -349,7 +349,7 @@ Updated: 2026-11-07
 
 A concept diagram is a drawing with one job: to show a single idea about your project so clearly that a juror gets it before you speak. It leaves out almost everything a plan or section must include. The diagrams below are the kinds that come up again and again on good boards. Most projects need two or three of them, chosen for what the project is actually about, not one of each.
 
-By Akshat Pagaria, architect · 7 November 2026
+By Akshat Pagaria, architect · Updated 7 November 2026
 
 ## What makes a diagram a concept diagram
 
@@ -443,13 +443,13 @@ A sketch explores; it can be loose and show many things at once. A concept diagr
 ---
 
 Source: https://archistudioai.com/guides/architecture-jury-preparation-48-hours/
-Updated: 2026-11-05
+Updated: 2026-12-18
 
 # How to prepare for an architecture jury in 48 hours, without an all-nighter
 
-The all-nighter before a jury feels like a rite of passage, but it mostly produces tired presentations of half-finished boards. Forty-eight hours is enough to present a project well if you stop designing at the start of them and spend the time on drawings, layout, printing and rehearsal, in that order, with a hard stop each night. Here is a plan that does that.
+To prepare for an architecture jury in 48 hours, freeze the design at hour zero, then spend the time on drawings, layout, printing and rehearsal, in that order, with a hard stop each night. Day one finishes the drawings, lays out the board and ends with an A3 check print; day two fixes it, plots early, rehearses and packs, so you arrive having slept. The all-nighter mostly produces tired talks about half-finished boards; here is the plan, hour by hour.
 
-By Akshat Pagaria, architect · 5 November 2026
+By Akshat Pagaria, architect · Updated 18 December 2026 · first published 5 November 2026
 
 ## Hour zero: freeze the design
 
@@ -549,13 +549,13 @@ Freeze the design 48 hours before, spend day one on drawings and a complete roug
 ---
 
 Source: https://archistudioai.com/guides/architecture-jury-presentation-ideas/
-Updated: 2026-11-07
+Updated: 2026-12-18
 
 # 12 architecture jury presentation ideas that make a project stick
 
-Many jury presentations sound alike: site, brief, concept, plans, sections, render, "thank you". The projects that jurors remember are usually told through one device that suits the idea: a walk through the building, the same view before and after, one big section, a model they can hold. Below are twelve such devices. Pick one or two that fit your project, build the board and the talk around them, and leave the rest.
+The jury presentations people remember are told through one device that suits the idea: a walk through the building, the same view before and after, one section that carries the project, the model on the table, a zoom from the city to a detail, and seven more below. Pick one or two that fit your project, build the board and the talk around them, and leave the rest. Most talks run site, brief, concept, plans, sections, render, "thank you"; one well-chosen device is what makes yours stick.
 
-By Akshat Pagaria, architect · 7 November 2026
+By Akshat Pagaria, architect · Updated 18 December 2026 · first published 7 November 2026
 
 ## How to use this list
 
@@ -670,7 +670,7 @@ Updated: 2026-11-08
 
 A jury deck of 10 to 15 slides is long enough to walk through a project properly and short enough that every slide has to earn its place. The structure that works is the same as a good board: idea first, then site, then the building told as a walk-through, then what is unresolved. One point per slide, drawings as large as the screen allows, and a title on each slide that says something.
 
-By Akshat Pagaria, architect · 5 November 2026 · updated 8 November 2026
+By Akshat Pagaria, architect · Updated 8 November 2026 · first published 5 November 2026
 
 ## Why 10 to 15 slides
 
@@ -762,13 +762,13 @@ Make the deck in whatever you like, but present from a PDF unless you need anima
 ---
 
 Source: https://archistudioai.com/guides/architecture-jury-presentation-tips/
-Updated: 2026-11-08
+Updated: 2026-12-18
 
 # Architecture jury presentation tips: what to show and what to say
 
-A jury is not an exam you pass by covering everything. It is a short conversation about whether your idea holds up, and whether you understand your own project. The best presentations open with the idea in a sentence, walk through the drawings in the order they are pinned, and leave time for the conversation that follows.
+To present well at an architecture jury, open with your idea in one or two sentences, talk through the drawings in the order they are pinned, point at the drawing you are talking about, and leave time for questions. A jury is not an exam you pass by covering everything: it is a short conversation about whether your idea holds up, and whether you understand your own project.
 
-By Akshat Pagaria, architect · 5 November 2026 · updated 8 November 2026
+By Akshat Pagaria, architect · Updated 18 December 2026 · first published 5 November 2026
 
 ## What the jury is actually doing
 
@@ -867,13 +867,13 @@ Follow what your school expects. If there is a screen, a short deck that follows
 ---
 
 Source: https://archistudioai.com/guides/architecture-portfolio-vs-jury-board/
-Updated: 2026-11-05
+Updated: 2026-12-18
 
 # Architecture portfolio vs jury board: what goes where
 
-A jury board and a portfolio page can show the same project, but they are made for different readers in different situations. The board is read on a wall, at a distance, while you explain it. The portfolio is read alone, close up, on a screen or a small printed page, often in a hurry. That difference decides what goes on each, and it is why shrinking your boards into a PDF rarely makes a good portfolio.
+A jury board is a complete account of one project, read on a wall at a distance while you explain it, so it carries every drawing the brief asks for, in reading order. A portfolio page is read alone and close up, often in a hurry, so it shows only the few images that carry each project, larger, with captions written for a stranger. That difference decides what goes on each, and it is why shrinking your boards into a PDF rarely makes a good portfolio.
 
-By Akshat Pagaria, architect · 5 November 2026
+By Akshat Pagaria, architect · Updated 18 December 2026 · first published 5 November 2026
 
 ## Different readers, different time
 
@@ -957,7 +957,7 @@ Updated: 2026-11-07
 
 A good architecture board template is not a finished-looking design you pour your drawings into. It is a set of decisions: the sheet size, the margins, a column grid, a title block, a few text styles and a colour or two. Those decisions make a board look calm and make a set of boards look like one project. Everything else, including where the drawings go, should come from your project. Below is what to look for in a template, five structures that work, and how to build your own in an afternoon.
 
-By Akshat Pagaria, architect · 7 November 2026
+By Akshat Pagaria, architect · Updated 7 November 2026
 
 ## Why templates disappoint
 
@@ -1061,7 +1061,7 @@ Updated: 2026-11-10
 
 The safest system for an architecture board is one plain sans-serif family in two weights, about four text sizes that are clearly different from each other, and a small palette: near-black for text and lines, greys, the colours of your real materials, and one accent colour with one meaning. That is enough to make a board look designed. The rest is testing: print part of the board at full size before the final plot, and check the colours on paper, not on screen.
 
-By Akshat Pagaria, architect · 10 November 2026
+By Akshat Pagaria, architect · Updated 10 November 2026
 
 ## Why a system beats a favourite font
 
@@ -1164,13 +1164,13 @@ As a starting point on A1, body text around 14 to 18 pt, captions and labels no 
 ---
 
 Source: https://archistudioai.com/guides/architecture-sheet-sizes-a1-a0-24x36/
-Updated: 2026-11-07
+Updated: 2026-12-18
 
 # A1, A0 or 24 × 36? Architecture presentation sheet sizes explained
 
 Outside North America, architecture boards are usually A1 (594 × 841 mm) or A0 (841 × 1189 mm). Many schools in the United States and Canada use 24 × 36 inch sheets, called ARCH D, or 36 × 48 inch (ARCH E). The sizes look similar on a pin-up wall, but they are not the same shape, so a layout made for one needs adjusting for the other. Here are the numbers, and what they mean for your board.
 
-By Akshat Pagaria, architect · 7 November 2026
+By Akshat Pagaria, architect · Updated 18 December 2026 · first published 7 November 2026
 
 ## The two families of sizes
 
@@ -1184,20 +1184,31 @@ There is also a separate US engineering series (ANSI), whose 11 × 17 inch "tabl
 
 ## The sizes at a glance
 
-### ISO A sizes
+Architecture presentation sheet sizes, ISO A and US ARCH
 
-- A0: 841 × 1189 mm (33.1 × 46.8 in). One square metre of paper. Common for final and thesis boards.
-- A1: 594 × 841 mm (23.4 × 33.1 in). The everyday studio and jury board in most of the world.
-- A2: 420 × 594 mm (16.5 × 23.4 in). Smaller pin-ups, competition panels, supporting sheets.
-- A3: 297 × 420 mm (11.7 × 16.5 in). Check prints, portfolios, booklets.
+| Size | Millimetres | Inches | Typical use
 
-### ARCH sizes (United States)
+| A0 | 841 × 1189 mm | 33.1 × 46.8 in | Final and thesis boards; one square metre of paper
 
-- ARCH E: 36 × 48 in (914 × 1219 mm). Large final boards.
-- ARCH E1: 30 × 42 in (762 × 1067 mm). Less common, used by some offices and schools.
-- ARCH D: 24 × 36 in (610 × 914 mm). The usual US studio and review board.
-- ARCH C: 18 × 24 in (457 × 610 mm). Smaller boards and supporting sheets.
-- ARCH B: 12 × 18 in (305 × 457 mm), and ANSI B (tabloid): 11 × 17 in (279 × 432 mm), for check prints.
+| A1 | 594 × 841 mm | 23.4 × 33.1 in | The everyday studio and jury board in most of the world
+
+| A2 | 420 × 594 mm | 16.5 × 23.4 in | Smaller pin-ups, competition panels, supporting sheets
+
+| A3 | 297 × 420 mm | 11.7 × 16.5 in | Check prints, portfolios, booklets
+
+| ARCH E | 914 × 1219 mm | 36 × 48 in | Large final boards (US)
+
+| ARCH E1 | 762 × 1067 mm | 30 × 42 in | Less common; some offices and schools
+
+| ARCH D | 610 × 914 mm | 24 × 36 in | The usual US studio and review board
+
+| ARCH C | 457 × 610 mm | 18 × 24 in | Smaller boards and supporting sheets
+
+| ARCH B | 305 × 457 mm | 12 × 18 in | Check prints
+
+| ANSI B | 279 × 432 mm | 11 × 17 in | Check prints in US offices, also called tabloid
+
+ISO A sizes are used in the UK, Europe, India, Australia and most of the world; ARCH sizes for architectural drawings in the United States.
 
 If your brief just says "a presentation board" without a size, ask. It is one of the few questions that costs nothing before and a lot after.
 
@@ -1269,6 +1280,14 @@ No. 24 × 36 inches (ARCH D) is 610 × 914 mm, slightly larger than A1 and longe
 
 Aim for 300 dpi at the size each image will be printed for anything seen up close, and at least 150 dpi for large photographs and renders seen from a distance. Keep plans, sections and elevations as vector PDFs so they stay sharp at any size.
 
+### What size is an A0 sheet in inches?
+
+About 33.1 × 46.8 inches (841 × 1189 mm), one square metre of paper. The nearest US size is ARCH E, 36 × 48 inches, which is a little larger and a squarer shape (3 : 4).
+
+### What is ARCH D paper?
+
+ARCH D is the US architectural sheet of 24 × 36 inches (610 × 914 mm), the usual size for studio and review boards in the United States and Canada. It is the closest US size to A1, but longer in proportion: 2 : 3 against A1's 1 : 1.414.
+
 
 ---
 
@@ -1279,7 +1298,7 @@ Updated: 2026-12-15
 
 Architectural sketching is a skill you build by practising a few things often: confident lines, judging proportion by eye, one- and two-point perspective, people at the right scale, quick sketches on site, and light and shade. You don't need talent or expensive materials; a soft pencil, a pen and a cheap sketchbook are enough. Ten to fifteen minutes a day does more than an occasional long session, and the point is not pretty pictures but seeing and thinking: a sketch is how you understand a place and test an idea before it reaches the computer.
 
-By Akshat Pagaria, architect · 15 December 2026
+By Akshat Pagaria, architect · Updated 15 December 2026
 
 ## Why sketching still matters
 
@@ -1388,7 +1407,7 @@ Updated: 2026-12-15
 
 A good architecture thesis topic is not a building type or a theme on its own; it is a question you care about, pinned to a real site and a programme that lets you answer it through design. Start from something you have noticed or want to change, narrow it until it fits one site and one building or place, then test it: can you visit the site and get drawings and data, is there a design question rather than only research, and does the scale fit the time you have? Write it down as a one-page proposal and discuss it with your tutor before you commit.
 
-By Akshat Pagaria, architect · 15 December 2026
+By Akshat Pagaria, architect · Updated 15 December 2026
 
 ## What a thesis topic has to do
 
@@ -1488,7 +1507,7 @@ Updated: 2026-11-17
 
 An architecture concept is the one idea that decides how your building answers its brief and its site, and you should be able to say it in a single sentence. You develop it by reading the brief, the site and the programme until you find the problem that matters most, choosing one clear response to it, and testing that response quickly in sketches and rough models. A concept is working when it starts making decisions for you, in the plan, the section and even the details. At the jury you say the sentence first, then show where the idea appears in every drawing.
 
-By Akshat Pagaria, architect · 17 November 2026
+By Akshat Pagaria, architect · Updated 17 November 2026
 
 ## What a concept is, and what it is not
 
@@ -1583,13 +1602,13 @@ Ask what exactly isn't working: the idea, or the way it is drawn and explained. 
 ---
 
 Source: https://archistudioai.com/guides/how-to-draw-a-section-perspective/
-Updated: 2026-12-08
+Updated: 2026-12-18
 
 # How to draw a section perspective: the cut, the vanishing point, people and light
 
 A section perspective is a building section with a one-point perspective behind it: the cut is drawn flat and to scale, and the rooms beyond it recede towards a single vanishing point. To draw one, cut through the most important spaces, place the vanishing point at eye height inside the room you most want to show, draw lines from every corner of the cut to that point, then fill the depth with the walls, openings, people and light that explain how the space is used. It shows the structure and the experience of a building in one drawing, which is why it so often becomes the hero image of a board.
 
-By Akshat Pagaria, architect · 8 December 2026
+By Akshat Pagaria, architect · Updated 18 December 2026 · first published 8 December 2026
 
 ## When it beats a plain section
 
@@ -1669,6 +1688,14 @@ On a horizon line at standing eye height, about 1.5 to 1.7 metres above the floo
 
 Usually 1:50 for a single room or a small building, so people and furniture can be drawn clearly, and 1:100 for a larger building. The cut is to scale; the depth behind it is in perspective, so it has no single scale. Add a scale bar under the cut.
 
+### How long does a section perspective take to draw?
+
+Most students need at least a day for a finished section perspective, by hand or from a 3D model, because the people, light and line weights take longer than the construction. Choose one cut, and make it the best drawing on the board rather than drawing several quickly.
+
+### Can I make a section perspective in SketchUp, Rhino or Revit?
+
+Yes. Cut the model with a section plane (SketchUp), a clipping plane (Rhino) or a section box (Revit), then set a perspective camera square to the cut at eye height. Export the view and finish it by hand or in a drawing program: a solid cut, people, textures and light make it read as a section perspective rather than a software view.
+
 
 ---
 
@@ -1679,7 +1706,7 @@ Updated: 2026-12-01
 
 An exploded axonometric pulls a building apart vertically, layer by layer, so a reader can see how it is put together: ground, floors, structure, envelope, roof. To draw a good one, decide first what it explains, keep it to four to six layers, draw it from one parallel-projection angle with equal or deliberately chosen gaps, and join the layers with thin dashed lines at the corners and columns. Use heavier lines for outlines and lighter ones inside, one accent colour for the layer you are talking about, and labels set neatly to one side.
 
-By Akshat Pagaria, architect · 1 December 2026
+By Akshat Pagaria, architect · Updated 1 December 2026
 
 ## What an exploded axonometric is for
 
@@ -1769,7 +1796,7 @@ Updated: 2026-11-05
 
 Most of a good A1 layout is decided before you place a single drawing: orientation, margins, a column grid and a reading order. Get those four right and the drawings almost place themselves. Skip them and you spend the night nudging images a few millimetres left and right, and the board still looks restless.
 
-By Akshat Pagaria, architect · 5 November 2026
+By Akshat Pagaria, architect · Updated 5 November 2026
 
 ## Start with the sheet: size and orientation
 
@@ -1856,7 +1883,7 @@ Updated: 2026-12-01
 
 An architecture model is easiest to make when you decide first what it has to explain: the massing on the site, the spaces inside, or how one part is built. That choice sets the scale (often 1:500 for massing, 1:200 to 1:100 for a building, 1:50 to 1:20 for a detail) and the material: foam or card for quick studies, greyboard, mountboard or thin timber for the final model. You need few tools: a sharp knife, a steel rule, a cutting mat and the right glue. Plan the work backwards from your jury date, and leave time to photograph the model.
 
-By Akshat Pagaria, architect · 1 December 2026
+By Akshat Pagaria, architect · Updated 1 December 2026
 
 ## Decide what the model is for
 
@@ -1962,7 +1989,7 @@ Updated: 2026-11-17
 
 An architecture portfolio is a short, edited book of your best work: usually three to five strong projects, each told in a few pages with a hero image, plans, sections and a line or two of context, plus a little of your sketching, model making or other work. For a master's or grad school application it should show how you think; for a job it should show what you can do in an office. Open with your strongest or most relevant project, keep one layout system throughout, and send it as a single PDF small enough for the school's or firm's upload limit. Many firms also ask for a short work sample of a few pages, so make that version too.
 
-By Akshat Pagaria, architect · 17 November 2026
+By Akshat Pagaria, architect · Updated 17 November 2026
 
 ## Three versions of one portfolio
 
@@ -2075,7 +2102,7 @@ Updated: 2026-11-07
 
 Good model photographs need very little equipment: a phone, a plain backdrop, one light coming low from the side, and something to hold the phone still. The difference between a snapshot and a board-ready photograph is mostly about where the light comes from, where the camera sits, and keeping every photograph in the series the same. Here is a method that works in a studio corner the night before a jury.
 
-By Akshat Pagaria, architect · 7 November 2026
+By Akshat Pagaria, architect · Updated 7 November 2026
 
 ## What you need
 
@@ -2171,7 +2198,7 @@ Updated: 2026-11-05
 
 A plan or section reads clearly when the eye can tell, instantly, what is cut, what is seen beyond, and what is far away. That comes down to three things: a line-weight hierarchy that starts at the cut, poché that is consistent across every drawing, and restraint with colour. None of it needs special software, only a few decisions made once and applied everywhere.
 
-By Akshat Pagaria, architect · 5 November 2026
+By Akshat Pagaria, architect · Updated 5 November 2026
 
 ## Start from the cut
 
@@ -2258,7 +2285,7 @@ Updated: 2026-11-10
 
 A site analysis is the study you make of a site before you design on it: what surrounds it, how people reach it, how sun, wind and noise act on it, how the ground moves, what was there before and what the rules allow. You gather it by visiting, reading maps, taking photographs and drawing sections. On the board it is not everything you found out. It is the three to five findings that changed your design, drawn on one consistent base map, each paired with the move it led to. A jury should be able to point at any part of your building and find the reason for it in the analysis.
 
-By Akshat Pagaria, architect · 7 November 2026 · updated 10 November 2026
+By Akshat Pagaria, architect · Updated 10 November 2026 · first published 7 November 2026
 
 ## What a site analysis covers
 
@@ -2404,7 +2431,7 @@ Updated: 2026-12-08
 
 A design brief tells you what to design, where, for whom and what to hand in. Read it three times: once for the whole picture, once with a pen to mark every requirement, and once for what it leaves open. Then turn it into three working documents: a checklist of deliverables and dates, an areas table for the programme, and a short list of questions for your tutor. A good response meets every requirement, and then answers the question underneath the brief in your own way.
 
-By Akshat Pagaria, architect · 8 December 2026
+By Akshat Pagaria, architect · Updated 8 December 2026
 
 ## What a brief usually contains
 
@@ -2493,7 +2520,7 @@ Updated: 2026-11-24
 
 An architecture project statement is a short text, usually 100 to 200 words, that tells a stranger what your project is and why it takes the form it does. It should say four things in order: the problem or condition the project answers, the site and programme in one line, the idea, and two or three moves in the building that carry that idea out. Write it in plain, present-tense sentences, cut anything the drawings can't back up, then shorten it for where it will be read: a jury board, a portfolio page or a competition entry.
 
-By Akshat Pagaria, architect · 24 November 2026
+By Akshat Pagaria, architect · Updated 24 November 2026
 
 ## What a project statement is for
 
@@ -2603,13 +2630,13 @@ Yes, but only the conditions that shaped the design, in a sentence. If the sun, 
 ---
 
 Source: https://archistudioai.com/guides/what-architecture-jurors-look-for/
-Updated: 2026-11-07
+Updated: 2026-12-18
 
 # What architecture jurors look for: a checklist from the other side of the table
 
-Jurors rarely mark a project with a checklist, but many of them are asking the same quiet questions while you talk. Is there one clear idea? Do the drawings prove it? Do the plan, section and views agree with each other? Does the building answer its site and its users? Could it stand up? And does the student understand their own project when it is questioned? Here is each question, what a juror is looking at when they ask it, and how to check your own work against it before the jury.
+Architecture jurors look for one clear idea, drawings that prove it, a plan, section and views that agree with each other, a real answer to the site and its users, a building that could stand up, and a student who understands their own project when it is questioned. Few of them mark with a checklist, but most are asking these quiet questions while you talk. Here is each question, what a juror is looking at when they ask it, and how to check your own work against it before the jury.
 
-By Akshat Pagaria, architect · 7 November 2026
+By Akshat Pagaria, architect · Updated 18 December 2026 · first published 7 November 2026
 
 ## How this differs from presentation tips
 
