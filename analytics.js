@@ -1,15 +1,12 @@
 // Visitor counting with GoatCounter (free, no cookies, no consent banner).
 // To switch it off, empty the quotes after CODE: nothing is then sent anywhere.
 (function () {
-  var CODE = 'akshatpagaria';
+  var CODE = 'archistudio';   // Archi Studio's own GoatCounter site: https://archistudio.goatcounter.com (18 Dec 2026)
   if (!CODE) return;
-  // The wall inside another page's popup (popup.js) is not a visit of its own; only the buildings opened there count.
+  // A page inside another page's popup is not a visit of its own.
   var inside = false;
   try { inside = window.parent !== window && /[?&]embed\b/.test(location.search); } catch (e) { /* a frame we can't see into */ }
-  // archistudioai.com shares the GoatCounter account with findgreatarchitecture.com: its pages are counted as
-  // "archistudioai.com/…" so they never mix with FGA's own "/" and "/guides/". Events (studio/…) keep their names.
-  window.goatcounter = { endpoint: 'https://' + CODE + '.goatcounter.com/count', no_onload: inside,
-    path: function (p) { return location.host + p; } };
+  window.goatcounter = { endpoint: 'https://' + CODE + '.goatcounter.com/count', no_onload: inside };
   var s = document.createElement('script');
   s.async = true;
   s.src = 'https://gc.zgo.at/count.js';
