@@ -1,0 +1,69 @@
+{
+ "title": "Six loose sheets become one A1 board",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Before → after",
+   "title": "Six loose sheets. *One jury board.*",
+   "sub": "A sample project, start to finish."
+  },
+  {
+   "type": "gallery",
+   "title": "Before: the student's sheets",
+   "images": [
+    "/sample/raw/sheet-1.jpg",
+    "/sample/raw/sheet-3.jpg",
+    "/sample/raw/sheet-4.jpg",
+    "/sample/raw/sheet-6.jpg"
+   ],
+   "caption": "A site map, process sketches, a line-drawn view and a plan, each in its own style."
+  },
+  {
+   "type": "beforeafter",
+   "title": "The plan",
+   "before": "/sample/raw/sheet-6.jpg",
+   "after": "/sample/board/plan.jpg",
+   "caption": "Grey hand rendering → clean walls, soft trees, one accent colour."
+  },
+  {
+   "type": "beforeafter",
+   "title": "The entrance view",
+   "before": "/sample/raw/sheet-4.jpg",
+   "after": "/sample/deck/s01-hero.jpg",
+   "caption": "The line drawing becomes the hero view that tells the idea at a glance."
+  },
+  {
+   "type": "image",
+   "title": "After: one A1 board",
+   "image": "/sample/thumbs/board.jpg",
+   "caption": "Hero view, sketches, model photos, site plan, plan and sections, with captions and labels."
+  },
+  {
+   "type": "list",
+   "title": "What you get, from $6.49",
+   "items": [
+    "One A1 board and a 10–15 slide jury deck",
+    "PDF, PowerPoint and InDesign files",
+    "Edit any line in the browser",
+    "One free redo, or your money back in 7 days"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Your drawings, jury-ready",
+   "body": "Upload what you have. The board and deck are ready in about 5 to 7 minutes.",
+   "asks": [
+    "Pay once",
+    "No subscription"
+   ]
+  }
+ ],
+ "caption": "Six mismatched sheets of one project, turned into a single A1 jury board.\n\nThis is the Law Garden sample: a community centre under a white fabric roof, shared with the student's permission. The before is the student's own work: a grey site map, process sketches, a line-drawn entrance view, a model photo and a hand-rendered plan, each in a different style.\n\nArchi Studio cleaned up and lined up those drawings, gave the plan and the entrance view one colour family, and set everything on one A1 board with captions, labels, scale bars and north, plus a matching jury deck.\n\nThe design is still the student's. Check every drawing, label and scale bar before you present, and check your school's rules on AI.\n\nPolish $6.49, Transform $9.34. One payment per project. Not jury-ready? One free redo, or your money back within 7 days.\n\nWhich sheet would you fix first?",
+ "x_text": "Six loose sheets of one student project, turned into one A1 jury board and a matching deck. Same drawings, same design, finally on one page.",
+ "hashtags": [
+  "#architecturestudent",
+  "#presentationboard",
+  "#architecturejury",
+  "#beforeandafter"
+ ]
+}

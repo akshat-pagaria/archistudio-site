@@ -1,0 +1,100 @@
+/* Archi Studio carousel slides, 1080 x 1350 (Instagram 4:5). Same tokens as /app.css: cream paper, ink outlines,
+   hard offset shadows, coral and lime accents, Bricolage Grotesque headlines over DM Sans text.
+   Every size is multiplied by --k, which render.py lowers step by step if a slide's text does not fit. */
+:root {
+  --paper: #FFF6EA; --card: #FFFFFF; --ink: #1B1A17; --muted: #5E584E; --coral: #FF5A36; --lime: #CFF25A; --sun: #FFD84D;
+  --display: 'Bricolage Grotesque', 'Arial Black', Arial, sans-serif;
+  --body: 'DM Sans', Helvetica, Arial, sans-serif;
+  --mono: 'JetBrains Mono', Menlo, Consolas, monospace;
+  --k: 1;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1350px; background: var(--paper); }
+body { color: var(--ink); font-family: var(--body); -webkit-font-smoothing: antialiased; }
+
+.slide { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: var(--paper); }
+/* drafting-paper dot grid: decoration only, may run to the edges */
+.slide::before { content: ""; position: absolute; inset: 0;
+  background-image: radial-gradient(circle, rgba(27,26,23,.13) 2px, transparent 2.5px); background-size: 40px 40px; background-position: 20px 20px; }
+.slide.coral { background: var(--coral); } .slide.lime { background: var(--lime); } .slide.ink { background: var(--ink); color: var(--paper); }
+.slide.coral::before, .slide.lime::before { background-image: radial-gradient(circle, rgba(27,26,23,.16) 2px, transparent 2.5px); }
+.slide.ink::before { background-image: radial-gradient(circle, rgba(255,246,234,.12) 2px, transparent 2.5px); }
+
+/* content area: 96 px clear of every edge (the checker demands >= 80) */
+.frame { position: absolute; left: 96px; right: 96px; top: 104px; bottom: 190px; display: flex; flex-direction: column; gap: calc(36px * var(--k)); }
+.frame > * { flex-shrink: 0; }
+.foot { position: absolute; left: 96px; right: 96px; bottom: 92px; height: 56px; display: flex; align-items: center; justify-content: space-between;
+  font: 600 30px/1 var(--mono); letter-spacing: .02em; }
+.brand { display: inline-flex; align-items: center; gap: 14px; font: 800 32px/1 var(--display); letter-spacing: -.01em; }
+.brand i { width: 52px; height: 52px; display: grid; place-items: center; background: var(--coral); color: var(--ink); border: 4px solid var(--ink);
+  border-radius: 14px; box-shadow: 4px 4px 0 var(--ink); font: 800 30px/1 var(--display); font-style: normal; }
+.slide.coral .brand i { background: var(--paper); }
+.slide.ink .brand i { border-color: var(--paper); box-shadow: 4px 4px 0 var(--coral); }
+.count { padding: 10px 16px; border: 3px solid currentColor; border-radius: 999px; }
+
+.chip { align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; background: var(--lime); color: var(--ink);
+  border: 4px solid var(--ink); border-radius: 999px; box-shadow: 5px 5px 0 var(--ink);
+  font: 600 32px/1 var(--mono); letter-spacing: .05em; text-transform: uppercase; }
+.chip.white { background: var(--card); } .chip.coral { background: var(--coral); }
+
+h1, h2 { font-family: var(--display); font-weight: 800; letter-spacing: -.025em; text-wrap: balance; }
+h1 { font-size: calc(120px * var(--k)); line-height: .98; }
+h2 { font-size: calc(84px * var(--k)); line-height: 1.02; }
+mark { background: linear-gradient(transparent 12%, var(--lime) 12%, var(--lime) 92%, transparent 92%); color: inherit; padding: 0 .08em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.slide.lime mark { background: linear-gradient(transparent 12%, var(--card) 12%, var(--card) 92%, transparent 92%); }
+.slide.ink mark { background: none; color: var(--lime); }
+.sub { font-size: calc(44px * var(--k)); line-height: 1.3; color: var(--muted); text-wrap: pretty; }
+.slide.coral .sub, .slide.lime .sub { color: var(--ink); }
+.body { font-size: calc(44px * var(--k)); line-height: 1.32; text-wrap: pretty; }
+
+.card { background: var(--card); color: var(--ink); border: 5px solid var(--ink); border-radius: 28px; box-shadow: 10px 10px 0 var(--ink); padding: calc(36px * var(--k)) calc(40px * var(--k)); }
+.label { font: 600 30px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; margin-bottom: calc(18px * var(--k)); display: block; }
+.card .body { font-size: calc(42px * var(--k)); }
+
+/* hook */
+.hook .frame { justify-content: center; gap: calc(48px * var(--k)); }
+.swipe { position: absolute; right: 96px; bottom: 210px; display: inline-flex; align-items: center; gap: 14px; padding: 20px 30px; background: var(--coral);
+  border: 5px solid var(--ink); border-radius: 999px; box-shadow: 8px 8px 0 var(--ink); font: 800 40px/1 var(--display); }
+.hook .frame { bottom: 330px; }
+
+/* text-only slides sit in the middle of the sheet */
+.point .frame, .list .frame, .compare .frame { justify-content: center; }
+
+/* numbered point */
+.num { width: calc(150px * var(--k)); height: calc(150px * var(--k)); display: grid; place-items: center; background: var(--coral); border: 6px solid var(--ink);
+  border-radius: 34px; box-shadow: 10px 10px 0 var(--ink); font: 800 calc(92px * var(--k))/1 var(--display); }
+
+/* list */
+.items { display: flex; flex-direction: column; gap: calc(26px * var(--k)); }
+.item { display: flex; gap: calc(26px * var(--k)); align-items: flex-start; background: var(--card); border: 4px solid var(--ink); border-radius: 22px;
+  box-shadow: 7px 7px 0 var(--ink); padding: calc(28px * var(--k)) calc(32px * var(--k)); font-size: calc(42px * var(--k)); line-height: 1.25; }
+.item b { flex: none; width: calc(58px * var(--k)); height: calc(58px * var(--k)); display: grid; place-items: center; background: var(--lime); border: 4px solid var(--ink);
+  border-radius: 14px; font: 800 32px/1 var(--display); margin-top: calc(-4px * var(--k)); }
+
+/* compare */
+.card.bad { background: var(--card); } .card.good { background: var(--lime); }
+.card.bad .label::before { content: "✕ "; color: var(--coral); } .card.good .label::before { content: "✓ "; }
+
+/* statement */
+.statement .frame { justify-content: center; }
+.statement h1 { font-size: calc(104px * var(--k)); }
+
+/* pictures */
+.pic { position: relative; flex: 1 1 auto; min-height: 300px; background: var(--card); border: 5px solid var(--ink); border-radius: 24px; box-shadow: 10px 10px 0 var(--ink);
+  overflow: hidden; display: grid; place-items: center; }
+.frame > .pic { flex-shrink: 1; }
+.pic img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.pic .chip { position: absolute; left: 22px; bottom: 22px; box-shadow: 4px 4px 0 var(--ink); font-size: 30px; padding: 12px 18px; }
+.cap { font-size: calc(36px * var(--k)); line-height: 1.3; color: var(--muted); }
+.credit { font: 500 30px/1.25 var(--body); color: var(--muted); }
+.grid { flex: 1 1 auto; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; gap: 30px; flex-shrink: 1; }
+.grid.n3 > .pic:first-child { grid-column: span 2; }
+.grid .pic { min-height: 0; }
+.pair { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 34px; flex-shrink: 1; }
+
+/* call to action */
+.cta .frame { justify-content: center; gap: calc(46px * var(--k)); }
+.url { align-self: flex-start; display: inline-flex; align-items: center; gap: 18px; padding: 28px 38px; background: var(--ink); color: var(--lime);
+  border: 5px solid var(--ink); border-radius: 26px; box-shadow: 10px 10px 0 var(--coral); font: 800 calc(64px * var(--k))/1 var(--display); letter-spacing: -.02em; }
+.asks { display: flex; gap: 18px; flex-wrap: wrap; }
+.asks .chip { box-shadow: 4px 4px 0 var(--ink); }

@@ -1,0 +1,55 @@
+{
+ "_how": "The 'right hook' carousels (1 in 4). Each shows Archi Studio's own sample or test work only (images listed in social/images.json). The bot takes the first one not posted in the last 30 days. Add, reorder or set \"skip\": true freely.",
+ "topics": [
+  {
+   "key": "product-six-sheets-to-one-board",
+   "angle": "Before -> after: six loose, mismatched sheets of one project become one A1 jury board. Show the raw sheets, then the finished board, then two close-ups (plan, entrance view) side by side.",
+   "images": ["/sample/raw/sheet-1.jpg", "/sample/raw/sheet-3.jpg", "/sample/raw/sheet-4.jpg", "/sample/raw/sheet-6.jpg", "/sample/thumbs/board.jpg", "/sample/board/plan.jpg", "/sample/deck/s01-hero.jpg"]
+  },
+  {
+   "key": "product-plan-before-after",
+   "angle": "One drawing, before and after: a grey hand-rendered ground floor plan becomes a clean board plan (terracotta walls, soft trees). What changed and why it reads better from 2 metres away.",
+   "images": ["/sample/raw/sheet-6.jpg", "/sample/board/plan.jpg", "/sample/deck/s09-plan.jpg", "/sample/board/section.jpg"]
+  },
+  {
+   "key": "product-entrance-view",
+   "angle": "A line-drawn entrance view becomes the hero image of the board. Why every board needs one picture that tells the idea in two seconds.",
+   "images": ["/sample/raw/sheet-4.jpg", "/sample/deck/s01-hero.jpg", "/sample/deck/s13-closing.jpg", "/sample/thumbs/board.jpg"]
+  },
+  {
+   "key": "product-board-and-deck",
+   "angle": "Same drawings, two outputs: the A1 board and the matching 10-15 slide jury deck. Walk through a few deck slides (hero, site, plan, axonometric, closing).",
+   "images": ["/sample/thumbs/board.jpg", "/sample/deck/s01-hero.jpg", "/sample/deck/s04-site.jpg", "/sample/deck/s09-plan.jpg", "/sample/deck/s11-axo.jpg", "/sample/deck/s13-closing.jpg"]
+  },
+  {
+   "key": "product-polish-vs-transform",
+   "angle": "Polish ($6.49) or Transform ($9.34)? What each one does, in plain words, straight from the facts file. Who should pick which.",
+   "images": ["/sample/raw/sheet-6.jpg", "/sample/board/plan.jpg", "/sample/deck/s11-axo.jpg", "/sample/thumbs/board.jpg"]
+  },
+  {
+   "key": "product-test-river-pavilion",
+   "angle": "Test project: we fed public-domain drawings of the Farnsworth House into Archi Studio. This is the board it made ('River Pavilion'). Say clearly it is a test project based on a famous building.",
+   "images": ["/sample/gallery/k1-large.webp", "/sample/thumbs/board.jpg"]
+  },
+  {
+   "key": "product-how-it-works",
+   "angle": "How it works in four steps: upload your drawings, answer a few questions, pay once, get the board and deck in about 5 to 7 minutes, then edit in the browser. Honest about what it does not do.",
+   "images": ["/sample/raw/sheet-3.jpg", "/sample/thumbs/board.jpg", "/sample/deck/s01-hero.jpg"]
+  },
+  {
+   "key": "product-test-savings-hall",
+   "angle": "Test project: Otto Wagner's Postal Savings Bank in Vienna, from public-domain drawings, as an Archi Studio board ('Savings Hall'). Say clearly it is a test project.",
+   "images": ["/sample/gallery/k2-large.webp"]
+  },
+  {
+   "key": "product-model-photo",
+   "angle": "A model photo on a black background becomes a clean, softly lit board image. Then the model shots in the deck.",
+   "images": ["/sample/raw/sheet-5.jpg", "/sample/board/model-roof.jpg", "/sample/deck/s07-model-fabric.jpg", "/sample/deck/s01-hero.jpg"]
+  },
+  {
+   "key": "product-test-harbour-arts",
+   "angle": "Test project: the Sydney Opera House as an Archi Studio board ('Harbour Arts Centre'), from archive drawings and openly licensed photos. Say clearly it is a test project.",
+   "images": ["/sample/gallery/k3-large.webp"]
+  }
+ ]
+}
