@@ -2,7 +2,7 @@ name: Daily SEO guide
 
 on:
   schedule:
-    - cron: "23 3 * * *"   # every day, 03:23 UTC (08:53 IST)
+    - cron: "37 21 * * *"  # every day, 21:37 UTC = 03:07 IST, 16:37 New York, 13:37 California (owner asleep; US afternoon)
   workflow_dispatch:
     inputs:
       mode:
