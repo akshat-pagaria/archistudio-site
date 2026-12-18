@@ -12,8 +12,9 @@ Runs in GitHub Actions every day (.github/workflows/daily-guide.yml):
   4. check     code checks (structure, 1,200-1,800 words, FAQ, links resolve, prices, scope) + a second Claude
                review against seo/facts.md; on failure the writer fixes the listed problems (3 tries, then nothing
                is published)
-  5. publish   guides/index.html, sitemap.xml and llms.txt get the new guide; commit, push to main (GitHub Pages
-               deploys), ping IndexNow, email a summary
+  5. publish   guides/index.html and sitemap.xml get the new guide, tools/make_llms.py rebuilds llms.txt and
+               llms-full.txt; commit, push to main (GitHub Pages deploys), ping IndexNow (tools/indexnow.sh) once
+               the page is live, email a summary
 
     python3 seo/pipeline.py                 # the real thing (commits and pushes; CI only)
     python3 seo/pipeline.py --dry-run       # write + check + render only: no commit, push, IndexNow or email
@@ -673,32 +674,44 @@ def update_sitemap(slugs_lastmod: dict[str, str]) -> None:
     f.write_text(xml, encoding="utf-8")
 
 
-def update_llms(slug: str, title: str, desc: str) -> bool:
-    f = ROOT / "llms.txt"
-    if not f.exists():
-        return False
-    txt = f.read_text(encoding="utf-8")
-    if f"/guides/{slug}/" in txt:
-        return False
-    line = f"- [{title}]({SITE}/guides/{slug}/): {desc}"
-    if "\n\n## Optional" in txt:  # one line, at the end of the guides list
-        txt = txt.replace("\n\n## Optional", f"\n{line}\n\n## Optional", 1)
-    else:
-        txt = txt.rstrip("\n") + "\n" + line + "\n"
-    f.write_text(txt, encoding="utf-8")
-    return True
+def update_llms() -> list[str]:
+    """Rebuild /llms.txt and /llms-full.txt from the pages with the site's own tools/make_llms.py."""
+    tool = ROOT / "tools" / "make_llms.py"
+    if not tool.exists():
+        return []
+    r = subprocess.run([sys.executable, str(tool)], cwd=ROOT, capture_output=True, text=True)
+    if r.returncode != 0:
+        raise RuntimeError(f"tools/make_llms.py failed: {(r.stderr or r.stdout)[-500:]}")
+    return [f for f in ("llms.txt", "llms-full.txt") if git("status", "--porcelain", "--", f).strip()]
 
 
 # ------------------------------------------------------------------ publish
 
+def wait_live(url: str, minutes: int = 10) -> bool:
+    """GitHub Pages takes a minute or two after the push; IndexNow engines fetch the URL soon after a ping."""
+    deadline = dt.datetime.now() + dt.timedelta(minutes=minutes)
+    while dt.datetime.now() < deadline:
+        try:
+            http_get(url, timeout=20)
+            return True
+        except Exception:
+            subprocess.run(["sleep", "20"])
+    return False
+
+
 def indexnow(urls: list[str]) -> str:
+    """The site's own tools/indexnow.sh (key file at the root); a built-in ping if the script is missing."""
     keys = [p for p in ROOT.glob("*.txt") if re.fullmatch(r"[0-9a-f]{32}\.txt", p.name)]
     if not keys:
         return "IndexNow skipped (no key file at the root)"
-    key = keys[0].stem
+    live = "" if wait_live(urls[0]) else " (page not live yet when pinged)"
+    script = ROOT / "tools" / "indexnow.sh"
+    if script.exists():
+        r = subprocess.run(["sh", str(script), *urls], cwd=ROOT, capture_output=True, text=True)
+        return f"IndexNow (tools/indexnow.sh): {(r.stdout + r.stderr).strip().splitlines()[-1:] or ['no output']}{live}"
     status, _ = http_json("https://api.indexnow.org/indexnow",
-                          {"host": HOST, "key": key, "keyLocation": f"{SITE}/{keys[0].name}", "urlList": urls}, {})
-    return f"IndexNow HTTP {status}"
+                          {"host": HOST, "key": keys[0].stem, "keyLocation": f"{SITE}/{keys[0].name}", "urlList": urls}, {})
+    return f"IndexNow HTTP {status}{live}"
 
 
 def email(subject: str, text: str) -> None:
@@ -900,12 +913,10 @@ def main() -> int:
                          for k, v in guide_pages_before.items()
                          if k != f"guides/{slug}/index.html" and (ROOT / k).read_text(encoding="utf-8") != v)
     lastmods = {f"/guides/{slug}/": TODAY, "/guides/": TODAY}
-    llms = False
     if choice["mode"] == "refresh":
         topics.setdefault("refreshed", {})[slug] = TODAY
     else:
         update_guides_index(slug, info["title"], info["description"], choice["group"])
-        llms = update_llms(slug, info["title"], info["description"])
         hit = False
         for t in topics["items"]:
             if t["query"].lower() == choice["query"].lower():
@@ -915,6 +926,11 @@ def main() -> int:
             topics["items"].append({"query": choice["query"], "cluster": choice["cluster"], "status": "done",
                                     "slug": slug, "published": TODAY, "source": "planner"})
     update_sitemap(lastmods)
+    try:
+        llms = update_llms()
+    except Exception as e:
+        llms = []
+        log(e)
     TOPICS.write_text(json.dumps(topics, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 
     _, frag = read_draft(slug)
@@ -923,7 +939,7 @@ def main() -> int:
     summary = (f"{'Updated' if choice['mode'] == 'refresh' else 'New'} guide: {info['title']}\n{url}\n\n"
                f"Target query: {choice['query']}\nTitle tag: {meta.get('seo_title')}\nDescription: {info['description']}\n"
                f"Words: {n_words}\nLinked from: {', '.join(linked_from) or '-'}\n"
-               f"Index: guides/index.html, sitemap.xml{', llms.txt' if llms else ''}\n"
+               f"Index: guides/index.html, sitemap.xml{', ' + ', '.join(llms) if llms else ''}\n"
                "Checks: passed code checks and the editor review against seo/facts.md\n")
     if args.dry_run:
         log("DRY RUN: nothing committed, pushed, pinged or emailed. Summary:\n" + summary)
@@ -933,7 +949,7 @@ def main() -> int:
         return 0
 
     files = [f"guides/{slug}/index.html", "guides/index.html", "sitemap.xml", "seo/topics.json"] + \
-            [f"guides/{s}/index.html" for s in linked_from] + (["llms.txt"] if llms else [])
+            [f"guides/{s}/index.html" for s in linked_from] + llms
     draft.unlink(missing_ok=True)
     git("add", "--", *files)
     git("commit", "-m", f"{'Refresh' if choice['mode'] == 'refresh' else 'New'} guide: {info['title']}\n\n"

@@ -16,9 +16,9 @@ which publishes one new guide at `archistudioai.com/guides/<slug>/`:
    every link and image resolves, schema, and that nothing outside the draft and 2–3 link edits changed), then a
    second Claude pass reviews the page against `facts.md`. On failure the writer fixes the listed problems; after 3
    failed tries everything is put back, nothing is published, and you get an email.
-4. **Publish:** add the guide to `guides/index.html` (card + CollectionPage schema), `sitemap.xml` (with lastmod)
-   and `llms.txt` (one line); commit; push to `main` (GitHub Pages deploys); ping IndexNow (key file at the root);
-   email a summary.
+4. **Publish:** add the guide to `guides/index.html` (card + CollectionPage schema) and `sitemap.xml` (with lastmod);
+   rebuild `llms.txt` and `llms-full.txt` with `tools/make_llms.py`; commit; push to `main` (GitHub Pages deploys);
+   once the page is live, ping IndexNow with `tools/indexnow.sh`; email a summary.
 
 Claude runs through the Claude Code CLI (`claude -p`) on the Claude subscription, never an API key: the pipeline
 removes `ANTHROPIC_API_KEY` from the CLI's environment. Writer: Opus; planner and reviewer: Sonnet
@@ -46,7 +46,7 @@ removes `ANTHROPIC_API_KEY` from the CLI's environment. Writer: Opus; planner an
   prices change). It is the only source the writer and the reviewer trust.
 - **Pictures:** `images.json` lists the site's own pictures a guide may show, with what each one shows.
 - **Remove a bad guide:** delete `guides/<slug>/`, its card in `guides/index.html` (and its line in the
-  CollectionPage JSON-LD), its `<url>` in `sitemap.xml`, its line in `llms.txt`, the links to it from other guides;
-  commit.
+  CollectionPage JSON-LD), its `<url>` in `sitemap.xml`, the links to it from other guides;
+  run `python3 tools/make_llms.py`; commit.
 - **Local dry run** (uses your own `claude` login, no API money; leaves the files uncommitted for review):
   `python3 seo/pipeline.py --dry-run`, then `git checkout -- . && git clean -fd guides && rm -rf seo/drafts` to undo.
