@@ -51,7 +51,7 @@ Meta (JSON, double quotes, no HTML inside):
 - `og_alt`: leave as "A student's rough drawing sheets beside the finished A1 presentation board made from them".
 
 Body rules:
-- 1,200–1,800 words counting the lede, the body and the FAQ. Every section must earn its place; no padding.
+- Aim for 1,300–1,650 words counting the lede, the body and the FAQ (hard limits 1,100–1,950). Every section must earn its place; no padding.
 - The lede (`<p class="lede">`) answers the query directly in 2–3 sentences. A reader, or an AI assistant quoting
   one passage, who stops there has the answer. No "In this guide…".
 - At least 4 `<h2>` sections, `<h3>` inside them where useful. Never `<h1>`. Write headings as the questions or
