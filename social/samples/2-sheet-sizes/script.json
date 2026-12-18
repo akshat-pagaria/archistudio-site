@@ -1,0 +1,61 @@
+{
+ "title": "A1 vs 24 x 36: not the same shape",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Sheet sizes",
+   "title": "A1 and 24 × 36 look the same. They are *not the same shape*.",
+   "sub": "What that means before you scale your board."
+  },
+  {
+   "type": "list",
+   "title": "The four sizes you will meet",
+   "items": [
+    "A1: 594 × 841 mm, most of the world",
+    "A0: 841 × 1189 mm, finals and thesis",
+    "ARCH D: 24 × 36 in, the usual US board",
+    "ARCH E: 36 × 48 in, large US finals"
+   ]
+  },
+  {
+   "type": "point",
+   "title": "Different *proportions*",
+   "body": "Every A size is 1 : 1.414, so A1 scales cleanly to A0 or A3. ARCH D is 2 : 3: a bit larger than A1 and noticeably longer for its width.",
+   "tip": "Ask for the sheet size before you start. It costs nothing before and a lot after."
+  },
+  {
+   "type": "point",
+   "title": "Scale A1 up to 24 × 36",
+   "body": "Fit the 610 mm width and the board is only about 864 mm long. That leaves about 50 mm of the sheet empty.",
+   "tip_label": "Three fixes",
+   "tip": "Re-lay the grid. Or add a title band. Or keep the margin, on every board in the set."
+  },
+  {
+   "type": "compare",
+   "title": "Your scale bar vs your text",
+   "bad_label": "Breaks",
+   "bad": "Writing 1:100 on an A1 board. Print it at A3 and it is really 1:200.",
+   "good_label": "Stays true",
+   "good": "A graphic scale bar on every plan and section. It shrinks with the drawing."
+  },
+  {
+   "type": "point",
+   "title": "Set the file to the *real* size",
+   "body": "300 dpi is the safe target for images people look at closely: a full A1 is 7016 × 9933 px. Keep plans and sections as vectors so they stay sharp at any size.",
+   "tip": "If everything reads on an A3 check print, it will read at A1."
+  },
+  {
+   "type": "cta",
+   "title": "Board due soon?",
+   "body": "Turn the drawings you already have into an A1 board and a jury deck."
+  }
+ ],
+ "caption": "A1 and a 24 × 36 inch sheet look alike on a pin-up wall, but they are different shapes, and that catches people out the night before a review.\n\nA1 is 594 × 841 mm, with the 1 : 1.414 proportion every A size shares. 24 × 36 (ARCH D) is 2 : 3: slightly bigger and longer for its width. Scale an A1 layout to fill the width of ARCH D and you are left with about 50 mm of empty sheet.\n\nThree fixes: re-lay the grid for the new sheet, add a title band, or keep the deeper margin on every board in the set.\n\nAnd write scales as graphic scale bars, not \"1:100\". Printed at half size, the bar stays true and the text doesn't.\n\nWhich size does your school pin up on?\n\nSave this for your next pin-up.",
+ "x_text": "A1 and 24 × 36 look the same on the wall but aren't the same shape. Scale an A1 board to ARCH D's width and about 50 mm of sheet sits empty.",
+ "hashtags": [
+  "#architecturestudent",
+  "#presentationboard",
+  "#architecturejury",
+  "#archistudent"
+ ]
+}

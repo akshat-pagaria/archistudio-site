@@ -1,0 +1,65 @@
+{
+ "title": "Hand sketching: 5 skills, 15 minutes a day",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Sketching",
+   "title": "You don't need talent to sketch. You need *15 minutes* a day.",
+   "sub": "The five skills that make architectural sketches look sure of themselves."
+  },
+  {
+   "type": "point",
+   "title": "Draw lines from the *shoulder*",
+   "body": "Move your whole arm, not just the wrist. Let lines overshoot a little at corners: it looks deliberate and stops you hesitating.",
+   "tip": "Fill one page with parallel lines before every sketching session."
+  },
+  {
+   "type": "point",
+   "title": "Measure with your *pencil*",
+   "body": "Most sketches look wrong because of proportion, not technique. Hold the pencil at arm's length, close one eye and compare: a facade is about four doors wide.",
+   "tip": "Block in the big shapes lightly before any detail."
+  },
+  {
+   "type": "compare",
+   "title": "Perspective: pick the right one",
+   "bad_label": "One-point",
+   "bad": "Looking straight down a street or corridor. Every receding line meets one point on the horizon.",
+   "good_label": "Two-point",
+   "good": "Looking at a building's corner. Horizontals run to two points on the horizon; verticals stay vertical."
+  },
+  {
+   "type": "point",
+   "title": "Heads on the *horizon*",
+   "body": "When you are standing, the heads of standing people sit on the horizon line, near or far. Only their size changes. Leave out faces.",
+   "tip": "Fill a page with quick figures in a café, a few seconds each."
+  },
+  {
+   "type": "list",
+   "title": "Light and shade in 3 steps",
+   "items": [
+    "Pick three values: light, mid, dark",
+    "Hatch closer together for darker tone",
+    "Find the sun first, then cast the shadows"
+   ]
+  },
+  {
+   "type": "statement",
+   "text": "Little and often beats one *long Sunday session*.",
+   "sub": "Date every page. Never tear one out.",
+   "bg": "lime"
+  },
+  {
+   "type": "cta",
+   "title": "Jury coming up?",
+   "body": "Turn the sketches and drawings you already have into an A1 board and a jury deck."
+  }
+ ],
+ "caption": "Sketching isn't a talent you're born with. It's five skills you practise for fifteen minutes a day.\n\n1. Lines: draw from the shoulder, let corners overshoot.\n2. Proportion: measure with your pencil at arm's length and find a unit (a door, a person).\n3. Perspective: one-point down a street, two-point at a corner.\n4. People: standing heads sit on the horizon line, near or far.\n5. Light: three values, and find the sun before you draw a shadow.\n\nA soft pencil, a fineliner and a cheap A5 sketchbook are all you need. Date every page and don't tear any out: tutors like to see the whole book.\n\nWhich of the five do you skip?\n\nSave this for your next site visit.",
+ "x_text": "You don't need talent to sketch architecture. You need 15 minutes a day and five skills: lines, proportion, perspective, people, light.",
+ "hashtags": [
+  "#architecturestudent",
+  "#architecturesketch",
+  "#sketchbook",
+  "#archistudent"
+ ]
+}

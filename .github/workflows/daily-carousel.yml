@@ -1,0 +1,110 @@
+name: Daily carousel
+
+# One carousel a day to Instagram, the Facebook Page and X (each behind its own switch), plus weekly numbers.
+# Switches (repo -> Settings -> Secrets and variables -> Actions -> Variables): IG_ENABLED, FB_ENABLED, X_ENABLED = true.
+# With every switch off, the daily run does nothing. See social/README.md.
+
+on:
+  schedule:
+    - cron: "40 14 * * *"  # every day 14:40 UTC: 9:40 New York in winter (10:40 in summer), 14:40 London, 01:40 Sydney; the guide bot ran at 21:37 UTC the night before
+    - cron: "15 6 * * 1"   # Mondays 06:15 UTC: weekly insights -> social/insights.json
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "dry-run = write, render and check only (nothing posted); post = the real thing; insights; check-accounts"
+        type: choice
+        options: [dry-run, post, insights, check-accounts]
+        default: dry-run
+      kind:
+        description: "auto = 3 value carousels, then 1 product carousel"
+        type: choice
+        options: [auto, value, product]
+        default: auto
+      topic:
+        description: "optional topic key, e.g. guide:a1-sheet-layout-ideas or product-plan-before-after"
+        type: string
+        default: ""
+      only:
+        description: "post to these platforms only (comma list of ig,fb,x); empty = every platform that is switched on"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-carousel
+  cancel-in-progress: false
+
+jobs:
+  carousel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install tools
+        run: |
+          npm install -g @anthropic-ai/claude-code
+          pip install requests pillow playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Git identity
+        run: |
+          git config user.name "archistudio-carousel-bot"
+          git config user.email "archistudio-carousel-bot@users.noreply.github.com"
+
+      - name: Run
+        env:
+          # The Claude subscription (from `claude setup-token`). Never an Anthropic API key.
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+          SECRETS_PAT: ${{ secrets.SECRETS_PAT }}
+          IG_ENABLED: ${{ vars.IG_ENABLED }}
+          FB_ENABLED: ${{ vars.FB_ENABLED }}
+          X_ENABLED: ${{ vars.X_ENABLED }}
+          IG_LOGIN: ${{ vars.IG_LOGIN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
+          CAROUSEL_MEDIA_HOST: ${{ vars.CAROUSEL_MEDIA_HOST }}
+          CAROUSEL_EMAIL: ${{ vars.CAROUSEL_EMAIL }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          SEO_FROM: ${{ vars.SEO_FROM }}
+          ACTION: ${{ inputs.action || (github.event.schedule == '15 6 * * 1' && 'insights' || 'post') }}
+          KIND: ${{ inputs.kind || 'auto' }}
+          TOPIC: ${{ inputs.topic }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          case "$ACTION" in
+            insights)       python social/carousel.py insights ;;
+            check-accounts) python social/carousel.py check-accounts ;;
+            dry-run)        python social/carousel.py run --dry-run --kind "$KIND" ${TOPIC:+--topic "$TOPIC"} ;;
+            post)           python social/carousel.py run --kind "$KIND" ${TOPIC:+--topic "$TOPIC"} ${ONLY:+--only "$ONLY"} ;;
+          esac
+
+      - name: Keep the slides and captions
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: carousel
+          path: social/out/
+          if-no-files-found: ignore
