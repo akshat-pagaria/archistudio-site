@@ -74,9 +74,9 @@ the carousel bot's are. Nothing secret goes in here.
    switch to the start-frame method in `veo-prompt-template.md`.
 4. **ffmpeg** for `make_ad.sh`: already installed on this Mac. The cards in `assets/` are already built.
 
-**Which Google account.** Make videos on the **personal** account (Gemini Plus: Create video, and Flow with monthly
-credits). The college account has Create video and Flow switched off by the school; its Gemini can still make
-images, run the Skill and transcribe clips to check the words.
+**Which Google account (owner's rule, 19 Dec).** Make images, run the Skill and check words on the **XLRI college
+account**. The school has Create video and Flow switched off there, so videos are made in **Google Flow on the
+personal account** (monthly credits: 24 for an 8 s 720p clip, 8 at 360p). How the first two went: `samples/README.md`.
 
 ## Rules
 
