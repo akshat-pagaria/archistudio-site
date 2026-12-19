@@ -5,7 +5,7 @@
 #   social/ugc/build_cards.sh
 #
 # Makes, in social/ugc/assets/:
-#   end-card.png, end-card.mp4        2.5 s close: logo, archistudioai.com, "A1 board + jury deck from $6.49"
+#   end-card.png/.mp4, end-card-ai.*  3.5 s close: logo, four checked facts, archistudioai.com
 #   board-before.png, board-after.png  floating card: loose sheets -> the A1 board (make_ad.sh --board N)
 #   sketch-before.png, sketch-after.png floating card: pencil sketch -> hero view   (make_ad.sh --sketch N)
 #   site-home.jpg, screen-card.mp4     the live home page at phone width, scrolling from upload to board (--screen N)
@@ -24,9 +24,14 @@ shot() { # url out width height [transparent]
 }
 
 # 1. End card (opaque, 1080 x 1920) and its 2.5 s video with silent audio.
-shot "file://$HERE/cards/end-card.html" "$A/end-card.png" 1080 1920
-ffmpeg -v error -y -loop 1 -framerate 30 -t 2.5 -i "$A/end-card.png" -f lavfi -t 2.5 -i anullsrc=r=48000:cl=stereo \
-  -vf "scale=1080:1920,format=yuv420p" -c:v libx264 -preset medium -crf 18 -c:a aac -b:a 160k -shortest "$A/end-card.mp4"
+#    end-card: "Characters are fictional · video made with AI" (Reels with Lena or Theo).
+#    end-card-ai: "Video made with AI" only (founder, FAQ, tips and top-down Reels with no characters).
+for v in end-card:"" end-card-ai:"?fine=ai"; do
+  name=${v%%:*}; q=${v#*:}; q=${q//\"/}
+  shot "file://$HERE/cards/end-card.html$q" "$A/$name.png" 1080 1920
+  ffmpeg -v error -y -loop 1 -framerate 30 -t 3.5 -i "$A/$name.png" -f lavfi -t 3.5 -i anullsrc=r=48000:cl=stereo \
+    -vf "scale=1080:1920,format=yuv420p" -c:v libx264 -preset medium -crf 18 -c:a aac -b:a 160k -shortest "$A/$name.mp4"
+done
 
 # 2. Before / after cards, transparent PNGs (card + its offset shadow).
 for kind in board sketch; do

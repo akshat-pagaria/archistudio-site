@@ -17,7 +17,8 @@
 #                   silent "studio moment" clip (it has no words to find).
 #   --board N / --sketch N / --screen N
 #                   older style: float the card over the top of clip N for ~4 s instead of a split screen.
-#   --no-end        leave off the 2.5 s end card (logo, archistudioai.com, "A1 board + jury deck from $6.49").
+#   --no-end        leave off the 3.5 s end card (logo, four checked facts, archistudioai.com).
+#   --end-ai        use the end card without "characters are fictional" (Reels with no characters).
 #
 # Examples:
 #   make_ad.sh clip1.mp4 clip2.mp4 --tight --split 2:board -o ad-01.mp4     (selfie story)
@@ -31,7 +32,7 @@ set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
 ASSETS="$HERE/assets"
 PAPER="0xFFF6EA"
-OUT=""; BOARD=0; SKETCH=0; SCREEN=0; SPLIT_N=0; SPLIT_CARD=""; END=1; TIGHT=0; PARTS=()
+OUT=""; ENDF=end-card.mp4; BOARD=0; SKETCH=0; SCREEN=0; SPLIT_N=0; SPLIT_CARD=""; END=1; TIGHT=0; PARTS=()
 while [[ $# -gt 0 ]]; do
   case "$1" in
     -o) OUT="$2"; shift 2 ;;
@@ -40,13 +41,14 @@ while [[ $# -gt 0 ]]; do
     --screen) SCREEN="$2"; shift 2 ;;
     --split) SPLIT_N="${2%%:*}"; SPLIT_CARD="${2#*:}"; shift 2 ;;
     --no-end) END=0; shift ;;
+    --end-ai) ENDF=end-card-ai.mp4; shift ;;
     --tight) TIGHT=1; shift ;;
     -h|--help) sed -n 2,30p "$0"; exit 0 ;;
     *) PARTS+=("$1"); shift ;;
   esac
 done
 [[ ${#PARTS[@]} -ge 1 && -n "$OUT" ]] || { sed -n 2,30p "$0"; exit 1; }
-for f in end-card.mp4 board-before.png board-after.png sketch-before.png sketch-after.png screen-card.mp4; do
+for f in end-card.mp4 end-card-ai.mp4 board-before.png board-after.png sketch-before.png sketch-after.png screen-card.mp4; do
   [[ -f "$ASSETS/$f" ]] || { echo "Missing $ASSETS/$f: run social/ugc/build_cards.sh first"; exit 1; }
 done
 case "$SPLIT_CARD" in ""|board|sketch|screen) ;; *) echo "--split needs board, sketch or screen"; exit 1 ;; esac
@@ -130,6 +132,6 @@ for part in "${PARTS[@]}"; do
   ffmpeg -v error -y "${inputs[@]}" -filter_complex "$graph" -map "[v]" "${amap[@]}" -t "$dur" "${ENC[@]}" "$norm"
   echo "file '$norm'" >> "$LIST"
 done
-[[ "$END" == 1 ]] && echo "file '$ASSETS/end-card.mp4'" >> "$LIST"
+[[ "$END" == 1 ]] && echo "file '$ASSETS/$ENDF'" >> "$LIST"
 ffmpeg -v error -y -f concat -safe 0 -i "$LIST" "${ENC[@]}" -movflags +faststart "$OUT"
 echo "Made $OUT ($(ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUT" | cut -c1-5) s)"
