@@ -267,6 +267,8 @@ def text_checks(script: dict, topic: dict, posts: list[dict]) -> list[str]:
         errs.append(f"caption is {len(caption)} characters; need 400-1,400")
     if re.search(r"https?://|archistudioai\.com|#\w", caption):
         errs.append("caption must not contain links, the web address or hashtags (the bot adds them)")
+    if topic["kind"] == "value" and re.search(r"archi ?studio|jury board|jury deck|turn the drawings", caption, re.I):
+        errs.append("value carousels: the caption must not mention Archi Studio or the tool (the bot adds one line about it)")
     if not 20 <= len(x_text) <= 210:
         errs.append(f"x_text is {len(x_text)} characters; need up to 200")
     if re.search(r"https?://|#\w", x_text):

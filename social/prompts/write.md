@@ -58,7 +58,8 @@ Rules for the texts:
 - `caption`: 400-1,400 characters. First line repeats the hook in other words (it shows before "more"). Then the
   points in short lines, then one question that invites a comment (e.g. "Which one do you skip?"), then "Save this for
   your next jury." Do NOT add links, the website or hashtags: the bot appends the link with tracking, photo credits
-  and the hashtags itself.
+  and the hashtags itself. On value carousels the caption never mentions Archi Studio or the tool (no "Jury next
+  week?" line): the bot adds exactly one line about it, and a second one reads as spam.
 - `x_text`: ≤ 200 characters, one punchy line plus one useful line. No hashtags, no link (the bot adds the link).
 - `hashtags`: 3 to 5, lower case, relevant to architecture students (e.g. #architecturestudent #archistudent
   #architecturejury #presentationboard #architecturestudents). No banned or generic tags (#love, #instagood).
