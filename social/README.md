@@ -53,6 +53,7 @@ Repo → Settings → Secrets and variables → Actions.
 | Name | Kind | What |
 |---|---|---|
 | `IG_ENABLED`, `FB_ENABLED`, `X_ENABLED` | variables | `true` turns a platform on. All off = the daily run does nothing. |
+| `X_MODE` | variable | `browser`: no X API. GitHub makes the X post (4 slides + text, in the run's artifact) and your Mac posts it through Chrome (see *X through Chrome* below). Ignored if `X_ENABLED=true`. |
 | `META_PAGE_TOKEN` | secret | A Page token for the Archi Studio Page. It never expires, and one token posts to the Page and to its linked Instagram. |
 | `IG_TOKEN` | secret | Only if Instagram can't go through the Page: an Instagram Login token, like ig-queue (60 days; the Monday run refreshes it). |
 | `X_API_KEY`, `X_API_SECRET`, `X_ACCESS_TOKEN`, `X_ACCESS_SECRET` | secrets | X app keys for @archistudioai. |
@@ -115,6 +116,26 @@ Repo → Settings → Secrets and variables → Actions.
    write). Save all four with `gh secret set X_API_KEY …` and so on.
 4. Buy credits in the Developer Console, then set `X_ENABLED` = `true`.
 
+**X through Chrome (free; what runs today)**
+
+Like a courier who collects the day's drawings from the print shop: GitHub prints the post, your Mac carries it to X.
+
+1. Repo variable `X_MODE` = `browser` (leave `X_ENABLED` unset). The 14:40 UTC run then writes, renders and checks the
+   carousel as usual and puts the X version in the run's `carousel` artifact (`<date>/x/`: `x1-4.jpg`, `x.txt`, `x.json`).
+   If any check fails, nothing is made for X that day.
+2. A scheduled task in the Claude desktop app, **"Archi Studio: post today's carousel on X"**, runs at 21:50 IST
+   (16:20 UTC, 11:20 New York) while the Mac is on and the app is open. It:
+   - takes the shared Chrome-X lock (`~/.claude/locks/chrome-x`), so it never drives X while another session does;
+   - runs `x_poster.py next --to social/out/x-post` (a copy lives in `~/Library/Application Support/archistudio-carousel/`;
+     Chrome may only upload files from the task's own folder, so the slides are copied there) to fetch the
+     post with `gh`;
+   - in Chrome, switches X to @archistudioai, posts the 4 slides and the text in X's own composer (with X's
+     "Made with AI" label only when a slide shows an Archi Studio-made picture), then switches back to the account
+     that was active before. It never signs anyone out;
+   - records the run id and post link with `x_poster.py record` (`log.jsonl`), so a run is never posted twice.
+3. Mac off that day: the post is skipped (only runs younger than 20 hours count), never posted late or doubled up.
+4. After changing `x_poster.py`, copy it again: `cp social/x_poster.py ~/Library/Application\ Support/archistudio-carousel/`.
+
 **Profile links (apps only; the APIs can't set them)**
 - Instagram bio: `https://archistudioai.com/?ref=ig`
 - X profile: `https://archistudioai.com/?ref=x`
@@ -125,6 +146,7 @@ Repo → Settings → Secrets and variables → Actions.
 - **See tomorrow's kind of post without posting:** Run workflow → action `dry-run` (needs nothing but Claude). The
   slides are in the run's artifact.
 - **Pause everything:** set the three `*_ENABLED` variables to `false`, or Actions → Daily carousel → ⋯ → Disable.
+- **Pause X through Chrome:** turn off the scheduled task in the Claude app (Scheduled), or delete the `X_MODE` variable.
 - **Steer topics:**
   - Edit `product_topics.json`: reorder topics, add new ones, or set `"skip": true`.
   - Force one day's topic: Run workflow → topic `guide:<slug>` or a product key.
@@ -140,6 +162,6 @@ Repo → Settings → Secrets and variables → Actions.
 ## Files
 
 `carousel.py` (pick, write, check, post, insights), `render.py` (slides → JPEG + measurements), `platforms.py`
-(Instagram, Facebook, X APIs), `slides.css`, `prompts/`, `images.json` (the only pictures allowed),
+(Instagram, Facebook, X APIs), `x_poster.py` (the Mac side of X through Chrome), `slides.css`, `prompts/`, `images.json` (the only pictures allowed),
 `product_topics.json`, `state.json` (what was posted), `insights.json` (weekly numbers), `samples/` (the three
 sample carousels shown before launch).

@@ -1,7 +1,8 @@
 name: Daily carousel
 
 # One carousel a day to Instagram, the Facebook Page and X (each behind its own switch), plus weekly numbers.
-# Switches (repo -> Settings -> Secrets and variables -> Actions -> Variables): IG_ENABLED, FB_ENABLED, X_ENABLED = true.
+# Switches (repo -> Settings -> Secrets and variables -> Actions -> Variables): IG_ENABLED, FB_ENABLED, X_ENABLED = true,
+# or X_MODE = browser (GitHub makes the X post; social/x_poster.py on the Mac posts it through Chrome).
 # With every switch off, the daily run does nothing. See social/README.md.
 
 on:
@@ -43,7 +44,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.ref_name }}  # main for the daily run; a branch only when a test is started on it
           fetch-depth: 0
 
       - uses: actions/setup-python@v5
@@ -79,6 +80,9 @@ jobs:
           IG_ENABLED: ${{ vars.IG_ENABLED }}
           FB_ENABLED: ${{ vars.FB_ENABLED }}
           X_ENABLED: ${{ vars.X_ENABLED }}
+          # X_MODE=browser: make the X post (slides + text in the artifact) for the Mac to post through Chrome; no paid API
+          X_MODE: ${{ vars.X_MODE }}
+          CAROUSEL_BRANCH: ${{ github.ref_name }}
           IG_LOGIN: ${{ vars.IG_LOGIN }}
           IG_USER_ID: ${{ vars.IG_USER_ID }}
           FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}

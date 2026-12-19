@@ -68,6 +68,12 @@ def enabled(name: str) -> bool:
     return (os.environ.get(f"{name}_ENABLED") or "").strip().lower() in ("1", "true", "yes", "on")
 
 
+def x_browser() -> bool:
+    """X_MODE=browser: GitHub only makes the X post (slides + text in the run's artifact); a scheduled task on the
+    owner's Mac posts it through X's own composer in Chrome. Ignored when X_ENABLED (the paid API) is on."""
+    return (os.environ.get("X_MODE") or "").strip().lower() == "browser" and not enabled("X")
+
+
 # ------------------------------------------------------------------ Meta (Facebook Page + Instagram)
 
 class Meta:
