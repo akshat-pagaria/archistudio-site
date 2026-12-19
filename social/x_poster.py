@@ -5,7 +5,8 @@ GitHub makes the day's X post (4 slides + text, in the run's "carousel" artifact
 desktop app runs on the owner's Mac about 1.5 hours later. It uses this helper to fetch that post, then posts it
 through X's own composer in Chrome (Claude in Chrome), then records the post here so the same run is never posted twice.
 
-    python3 x_poster.py next [--branch main]     # prints JSON: the post to make, or {"skip": "<why>"}
+    python3 x_poster.py next [--branch main] [--to social/out/x-post]
+                                                   # prints JSON: the post to make, or {"skip": "<why>"}
     python3 x_poster.py record --run ID --url URL  # after posting (or --status failed --note "...")
     python3 x_poster.py lock --who carousel        # take the shared Chrome-X lock (exit 1 if someone else holds it)
     python3 x_poster.py unlock --who carousel
@@ -89,7 +90,11 @@ def cmd_next(a) -> int:
         if not found:
             continue  # dry run, checks failed, or X was not in browser mode
         info = json.loads(found[-1].read_text(encoding="utf-8"))
-        xdir = found[-1].parent
+        # Chrome may only upload files from the session's own folder: copy the slides there (social/out/ is git-ignored)
+        xdir = Path(a.to).resolve() / rid
+        xdir.mkdir(parents=True, exist_ok=True)
+        for n in info["images"]:
+            shutil.copy(found[-1].parent / n, xdir / n)
         return out({"run_id": rid, "run_url": f"https://github.com/{REPO}/actions/runs/{rid}", "date": info["date"],
                     "title": info.get("title"), "topic_key": info.get("topic_key"), "text": info["text"],
                     "images": [str(xdir / n) for n in info["images"]], "ai_images": bool(info.get("ai_images"))})
@@ -143,6 +148,7 @@ def main() -> int:
     sub = ap.add_subparsers(dest="cmd", required=True)
     n = sub.add_parser("next")
     n.add_argument("--branch", default="main")
+    n.add_argument("--to", default="social/out/x-post", help="where to copy the slides (inside the session's folder)")
     n.add_argument("--allow-second", action="store_true", help="test only: allow a second post the same day")
     r = sub.add_parser("record")
     r.add_argument("--run", required=True)

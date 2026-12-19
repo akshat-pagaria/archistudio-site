@@ -126,7 +126,8 @@ Like a courier who collects the day's drawings from the print shop: GitHub print
 2. A scheduled task in the Claude desktop app, **"Archi Studio: post today's carousel on X"**, runs at 21:50 IST
    (16:20 UTC, 11:20 New York) while the Mac is on and the app is open. It:
    - takes the shared Chrome-X lock (`~/.claude/locks/chrome-x`), so it never drives X while another session does;
-   - runs `x_poster.py next` (a copy lives in `~/Library/Application Support/archistudio-carousel/`) to fetch the
+   - runs `x_poster.py next --to social/out/x-post` (a copy lives in `~/Library/Application Support/archistudio-carousel/`;
+     Chrome may only upload files from the task's own folder, so the slides are copied there) to fetch the
      post with `gh`;
    - in Chrome, switches X to @archistudioai, posts the 4 slides and the text in X's own composer (with X's
      "Made with AI" label only when a slide shows an Archi Studio-made picture), then switches back to the account
