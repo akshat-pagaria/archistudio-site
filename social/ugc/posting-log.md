@@ -28,3 +28,7 @@ Days 2-5 (owner OK 19 Dec, "yes schedule them, hold reel 06"): all scheduled on 
 the last one (14) goes out 23 Dec, 11:30 pm. The owner watched 06 and decided not to post it.
 Every X post has X's "Made with AI" label switched on. Checked afterwards in X's scheduled list (12 posts) and in the
 Facebook Planner (20-23 Dec, three a day).
+
+Instagram (20 Dec): the old @archistudioai is disabled. The owner made a new account, **@archistudio.ai**, on their
+own email and set it up with Claude (name Archi Studio, bio, star logo). The website link still has to be added in
+the Instagram phone app (the web page can't set it). Nothing is posted there yet.
