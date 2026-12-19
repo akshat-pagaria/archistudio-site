@@ -1,4 +1,22 @@
 {
  "_how": "One row per day the bot posted (or tried to). Written by social/carousel.py; ids link to the posts.",
- "posts": []
+ "posts": [
+  {
+   "date": "2026-12-19",
+   "kind": "value",
+   "topic_key": "guide:how-to-make-an-architecture-presentation-board-in-photoshop",
+   "title": "Photoshop A1 board setup: canvas, grid, place, export",
+   "hook": "Most bad prints were set up wrong in the *first 5 minutes*.",
+   "slides": 9,
+   "platforms": {
+    "x": {
+     "made": "browser",
+     "images": 4,
+     "ai_images": false,
+     "run_id": "50505962264"
+    }
+   },
+   "run": "https://github.com/akshatpagariya909-svg/archistudio-site/actions/runs/50505962264"
+  }
+ ]
 }
