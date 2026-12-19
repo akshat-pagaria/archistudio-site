@@ -4,11 +4,12 @@ word-for-word the same in every prompt (that sameness is what keeps Lena looking
     python3 social/ugc/build_kit.py
 
 Writes:
-    social/ugc/ads.md                            10 ready ads: hook, lines, two paste-ready clip prompts, caption
+    social/ugc/ads.md                            10 ready Reels: hook, clip prompts, join command, caption
     social/ugc/skill/archistudio-ugc/SKILL.md    the Gemini Skill (upload once in Gemini: Customize > Skills)
 
 Edit the blocks or ADS below, then run it again. Don't hand-edit the two output files.
 Product facts come only from seo/facts.md. If the site changes, change facts.md first, then PRODUCT below.
+The formats and hooks follow research.md (what top architecture creators' Reels do, Dec 2026).
 """
 from __future__ import annotations
 
@@ -52,6 +53,16 @@ SELFIE_STYLE = (
     "unscripted delivery: tiny pauses, she glances away from the lens for a moment, one small dry smile. "
     "One continuous take."
 )
+SPLIT_FRAMING = (
+    "Framing: keep her head and shoulders in the upper half of the frame with a little space above her head; the "
+    "lower half can be her sweater and the desk."
+)
+MOMENT_STYLE = (
+    "Style: vertical 9:16 phone video propped on a desk or held by a friend a little way off, a candid moment, not a "
+    "selfie: she doesn't look at the camera for most of the clip. Small natural movements, phone auto-exposure, real "
+    "light from desk lamps or windows, a real lived-in place with a little clutter, not a set. Natural skin texture, "
+    "nothing airbrushed. One continuous take."
+)
 SKIT_STYLE = (
     "Style: vertical 9:16 phone video, propped up against a desk lamp or held by a friend, slightly off-level, "
     "real light, a real lived-in architecture studio or apartment, not a set. Natural skin texture, nothing "
@@ -60,6 +71,10 @@ SKIT_STYLE = (
 AUDIO_RULES = (
     "Audio: only the spoken lines, recorded on a phone mic in a room, faint room tone. No music. "
     "No subtitles, no captions, no on-screen text, no logos, no watermark."
+)
+MOMENT_AUDIO = (
+    "Audio: only natural room sound (paper, a pencil, a desk lamp's hum), recorded on a phone. Nobody speaks. "
+    "No music. No subtitles, no captions, no on-screen text, no logos, no watermark."
 )
 
 # How the call to action is spoken, so the voice says the site right ("archistudioai.com").
@@ -70,12 +85,11 @@ SETTINGS = {
               "foam and card models, rolls of yellow trace paper, desk lamps on, the rest of the studio dark behind her",
     "desk": "Lena's small apartment desk by a window at night, a warm desk lamp on, a cutting mat, pencil sketches "
             "and trace paper pinned to the wall behind her, a mug of cold coffee",
-    "floor": "Lena sitting cross-legged on her apartment floor at night, surrounded by loose sheets and sketches, "
-             "a desk lamp standing on the floor beside her",
+    "pinup": "a university architecture studio's pin-up wall late in the evening, cork boards, push pins, a few "
+             "sheets pinned up softly out of focus, desk lamps behind her",
     "hallway": "a school corridor in the morning outside a review room, a row of empty chairs, pin-up boards on the "
                "wall softly out of focus behind her",
-    "street": "Lena walking across a campus path between concrete and brick buildings in the early morning, overcast "
-              "daylight, a black drawing tube over her shoulder",
+    "street": "a campus path between concrete and brick buildings in the early morning, overcast daylight",
     "couch": "Lena on a worn couch in soft daylight, a knitted blanket, a closed silver laptop beside her, a mug on "
              "the side table",
     "cafe": "a window seat in a busy neighbourhood coffee shop in the morning, daylight, cups and people softly out "
@@ -84,202 +98,216 @@ SETTINGS = {
                "counter, a white card model on the table",
 }
 
-# What make_ad.sh can float over a clip (all made from real site pages and the real Law Garden sample).
-OVERLAYS = {
-    "board": "`--board {i}` (floats the real sample: loose sheets, then the A1 board Archi Studio made)",
-    "sketch": "`--sketch {i}` (floats the real sample: a pencil sketch, then the hero view Archi Studio made)",
-    "screen": "`--screen {i}` (floats the real archistudioai.com page scrolling from upload to finished board)",
+CARDS = {
+    "board": "the real sample's loose sheets, then the A1 board Archi Studio made from them",
+    "sketch": "the real sample's pencil sketch, then the hero view Archi Studio made from it",
+    "screen": "the live archistudioai.com home page, scrolling from \"Drop your sheets here\" down to the board",
+}
+
+FORMATS = {
+    "moment": "**Studio moment**: one silent clip of Lena doing something real, one big line of on-screen text, a "
+              "trending sound. The most-viewed format among architecture students, and the safest for AI (no lip-sync)",
+    "split": "**Split screen**: the real board or site fills the top half, Lena explains in the bottom half. Show It "
+             "Better's top format",
+    "story": "**Selfie story**: Lena talks to the camera in two clips; the second is a split screen with the real "
+             "board or site on top",
+    "skit": "**Skit**: Lena and her studio-mate Theo, one short line each",
 }
 
 # ---------------------------------------------------------------------------------------------------------------
-# The ten ads. Each clip is ~8 seconds: 15-22 spoken words, one setting, one action.
-# kind: "selfie" (Lena alone) or "skit" (Lena + Theo). props: which prop blocks the clip needs.
-# overlay: which real card make_ad.sh floats over this clip (or None). The overlay shows the real sample project,
-# never "Lena's board": lines while an overlay is up talk about what Archi Studio does, not "this is my board".
+# The ten Reels. kind: moment / split / story / skit. sells: False = a "jab" that sells nothing in the video.
+# parts: what make_ad.sh joins, in order: "clip" (a Gemini clip, in clips order) or "card:<kind>" (a real card,
+# 4.5 s, full screen). split: (clip number, card) for a split screen. text: on-screen text to add in Instagram,
+# one entry per part. The overlay or card always shows the real sample or site, never "Lena's board": while a board
+# card is up, lines say what Archi Studio does, never "this is my board".
 # ---------------------------------------------------------------------------------------------------------------
 
 ADS = [
     dict(
-        n=1, title="Jury at nine", kind="selfie", angle="Jury panic the night before",
-        on_screen="jury at 9am. board: not started", hashtags="#architecturestudent #archistudent #juryday",
+        n=1, title="Jury at nine", kind="story", sells=True, angle="Jury panic the night before",
+        parts=["clip", "clip"], split=(2, "board"), comment="BOARD",
+        text=["jury at 9am. board: not started", "(split screen, no text needed: the board is the text)"],
         clips=[
-            dict(setting="studio", props=["drawings"], overlay=None,
+            dict(setting="studio", props=["drawings"],
                  action="She leans close to the camera, exhausted, then tilts the phone to show the messy desk of "
                         "sketches and models behind her and tilts it back to her face.",
                  lines=[("Lena", "It's ten p.m., my jury is at nine, and my drawings are six separate files that "
                                  "have never met.")]),
-            dict(setting="studio", props=["laptop"], overlay="board",
+            dict(setting="studio", props=["laptop"],
                  action="Calmer now, she sits back next to her open laptop, points up toward the top of the frame, "
                         "then looks back at the lens with a small dry smile.",
                  lines=[("Lena", "About seven minutes after paying: an A one board and a jury deck from your "
                                  f"drawings. {SPOKEN_URL}.")]),
         ],
-        caption="Six loose files the night before jury, one A1 board and a matching jury deck about 7 minutes after "
-                "you pay. Your drawings, laid out: archistudioai.com",
+        caption="Six loose files the night before jury? Upload your plans, sections, sketches and model photos, answer "
+                "a few questions, and about 5 to 7 minutes after you pay you get an A1 board and a matching jury "
+                "deck. Still editable. Then check every label and go to sleep.",
+        hashtags="#archstudent #architecturestudent #juryday",
     ),
     dict(
-        n=2, title="Six files that never met", kind="selfie", angle="Messy drawings turning into a clean board",
-        on_screen="my whole project rn", hashtags="#architecturestudent #presentationboard #archistudent",
+        n=2, title="The model took three weeks", kind="moment", sells=True, angle="Hours go to the model, not the board",
+        parts=["clip", "card:board"], comment="BOARD",
+        text=["the model: three weeks", "the board: about seven minutes"],
         clips=[
-            dict(setting="floor", props=["drawings"], overlay=None,
-                 action="She holds the phone above her, showing the sheets spread around her on the floor, then "
-                        "brings it back to her face.",
-                 lines=[("Lena", "This is my entire project. Sketches, three plans, and a model photo I took on "
-                                 "my bedsheet.")]),
-            dict(setting="desk", props=["laptop"], overlay="board",
-                 action="Sitting at her desk, she points up toward the top of the frame, then nods slowly at the "
-                        "lens.",
-                 lines=[("Lena", "Upload all of it, answer a few questions, get one clean A one board back. "
-                                 f"{SPOKEN_URL}.")]),
+            dict(setting="studio", props=["drawings"],
+                 action="Late at night she leans over a small white card model and glues one tiny piece into place "
+                        "with tweezers, very carefully, then sits back slowly and just stares at it.",
+                 lines=[]),
         ],
-        caption="Plans, sections, sketches and model photos in. One A1 board and a jury deck out, still editable. "
-                "archistudioai.com",
+        caption="Spend the weeks on the model and the design. Archi Studio lays out the A1 board and the jury deck from "
+                "your own drawings and model photos, about 5 to 7 minutes after you pay. The card in this Reel is our "
+                "real sample project, shared with the student's permission.",
+        hashtags="#archstudent #architecturemodel #architectureschool",
     ),
     dict(
-        n=3, title="Who designed your board?", kind="selfie", angle="\"My tutor asked who designed my board\"",
-        on_screen="my tutor asked who designed my board", hashtags="#architecturestudent #architectureschool #jury",
+        n=3, title="Line weights at 3am", kind="moment", sells=False, angle="Jab: a joke students send to classmates",
+        parts=["clip"], comment="GUIDE",
+        text=["pov: it's 3am and you're arguing with yourself about line weights"],
         clips=[
-            dict(setting="hallway", props=[], overlay=None,
+            dict(setting="desk", props=["drawings"],
+                 action="She leans very close to a drawing with a fine pen, hesitates, pulls back, leans in again, "
+                        "then slowly lowers her forehead onto the desk and stays there.",
+                 lines=[]),
+        ],
+        caption="Line weights, the 3am version, so you can sleep:\n1. Heaviest line where the plan or section is cut.\n"
+                "2. Lighter for what you see beyond.\n3. Lightest for floor patterns and furniture.\n"
+                "4. Same poché on every drawing.\n5. One accent colour, used for one thing.\n"
+                "The full guide, How to present plans and sections, is free on archistudioai.com/guides",
+        hashtags="#archstudent #architecturestudent #architecturedrawing",
+    ),
+    dict(
+        n=4, title="Five guides before jury", kind="moment", sells=False, angle="Jab: a list people save",
+        parts=["clip"], comment="GUIDES",
+        text=["pov: you skipped three all-nighters with these 5 guides"],
+        clips=[
+            dict(setting="street", props=[],
+                 action="Lena walks calmly toward the studio building in the morning with a coffee in one hand and a "
+                        "black drawing tube over her shoulder, the camera following a little behind and beside her.",
+                 lines=[]),
+        ],
+        caption="Save this for the week before jury:\n"
+                "1. What jurors look for: one idea, drawings that prove it, an answer to the site.\n"
+                "2. Jury prep in 48 hours: freeze the design, finish drawings, lay out, plot early, rehearse, sleep.\n"
+                "3. How to lay out an A1 board: margins, a column grid, a reading order.\n"
+                "4. Photograph your model with a phone: plain backdrop, one low side light.\n"
+                "5. Fonts and colours for boards: one family, four sizes, one accent colour.\n"
+                "All free on archistudioai.com/guides",
+        hashtags="#archstudent #architectureschool #juryprep",
+    ),
+    dict(
+        n=5, title="Stop redrawing your hero view", kind="split", sells=True,
+        angle="Call-out hook, the result on screen (Transform)",
+        parts=["clip"], split=(1, "sketch"), comment="HERO",
+        text=["architecture students: stop redrawing your hero view at 3am"],
+        clips=[
+            dict(setting="desk", props=["laptop"],
+                 action="She talks to the camera, points up toward the top of the frame at the start, then shrugs.",
+                 lines=[("Lena", "Architecture students, stop redrawing your hero view at three a.m. Transform "
+                                 "redraws your sketch as a proper hero view.")]),
+        ],
+        caption="Transform ($9.34) makes up to 15 new images from your own drawings: a hero view, plans and sections "
+                "redrawn, diagrams in the same family. On screen: our real sample, a student's pencil sketch and the "
+                "hero view made from it, shared with permission.",
+        hashtags="#archstudent #architecturesketch #architecturestudent",
+    ),
+    dict(
+        n=6, title="But my board looks so empty", kind="moment", sells=True, angle="A student's own complaint, in quotes",
+        parts=["clip", "card:board"], comment="BOARD",
+        text=["\"but my board looks so empty\"", "loose sheets in. one A1 board out."],
+        clips=[
+            dict(setting="pinup", props=["drawings"],
+                 action="She pins one large, almost empty sheet to the cork board, steps back, tilts her head, and "
+                        "crosses her arms. The sheet stays softly out of focus.",
+                 lines=[]),
+        ],
+        caption="An empty board is usually a layout problem, not a design problem. Archi Studio lines up your plans, "
+                "sections, sketches and model photos on one A1 board with captions, labels, scale bars and north, "
+                "plus a matching jury deck. On screen: our real sample, shared with the student's permission.",
+        hashtags="#archstudent #presentationboard #architecturestudent",
+    ),
+    dict(
+        n=7, title="48 hours to jury", kind="split", sells=True, angle="The 48-hour jury plan",
+        parts=["clip"], split=(1, "screen"), comment="PLAN",
+        text=["48 hours to jury: the plan"],
+        clips=[
+            dict(setting="studio", props=["laptop"],
+                 action="Sitting at her studio desk, she points up toward the top of the frame, then counts on her "
+                        "fingers.",
+                 lines=[("Lena", "Forty-eight hours to jury. Day one: finish the drawings. Day two: upload "
+                                 "everything, then rehearse.")]),
+        ],
+        caption="48 hours to jury:\nDay 1: freeze the design. Finish the drawings. Stop redrawing the plan.\n"
+                "Day 2: lay out the board and deck, check every label, rehearse twice, sleep.\n"
+                "Archi Studio does the layout part from your drawings, about 5 to 7 minutes after you pay.",
+        hashtags="#archstudent #juryprep #architecturestudent",
+    ),
+    dict(
+        n=8, title="Who designed your board?", kind="story", sells=True, angle="\"My tutor asked who designed my board\"",
+        parts=["clip", "clip"], split=(2, "screen"), comment="BOARD",
+        text=["my tutor asked who designed my board", ""],
+        clips=[
+            dict(setting="hallway", props=[],
                  action="She films herself just outside the review room, eyebrows raised, glancing back at the door "
                         "once.",
                  lines=[("Lena", "My tutor just asked who designed my board. Like it was some kind of trick question.")]),
-            dict(setting="hallway", props=[], overlay="screen",
+            dict(setting="hallway", props=[],
                  action="She shrugs, points up toward the top of the frame, then looks straight into the lens.",
                  lines=[("Lena", "I did. I designed the building. Archi Studio just laid out my drawings. "
                                  f"{SPOKEN_URL}.")]),
         ],
-        caption="Your design, your drawings: Archi Studio only composes the board and the jury deck from them. "
-                "Check your school's rules on AI use. archistudioai.com",
+        caption="Your design, your drawings: Archi Studio only composes the A1 board and the jury deck from them. "
+                "Check your school's rules on AI use, and check every label before you present.",
+        hashtags="#archstudent #architectureschool #architecturestudent",
     ),
     dict(
-        n=4, title="The 48-hour jury plan", kind="selfie", angle="The 48-hour jury plan (a tip people save)",
-        on_screen="48 hours to jury: the plan", hashtags="#architecturestudent #juryprep #archistudent",
+        n=9, title="Is that allowed?", kind="skit", sells=True, angle="Studio skit the night before jury",
+        parts=["clip", "clip", "card:screen"], comment="BOARD",
+        text=["11pm in studio, jury at 9", "", "the honest answer: it's your design"],
         clips=[
-            dict(setting="street", props=[], overlay=None,
-                 action="She walks fast toward the studio building, filming herself, a little out of breath.",
-                 lines=[("Lena", "Forty-eight hours to jury. Day one: finish the drawings. Stop redrawing the plan "
-                                 "a fifth time.")]),
-            dict(setting="studio", props=["laptop"], overlay="screen",
-                 action="Sitting at her studio desk, she points up toward the top of the frame, then counts on her "
-                        "fingers.",
-                 lines=[("Lena", "Day two: don't spend it on layout. Upload everything, then rehearse. "
-                                 f"{SPOKEN_URL}.")]),
-        ],
-        caption="48 hours to jury? Day one: finish the drawings. Day two: let the layout go and rehearse. "
-                "Archi Studio composes the A1 board and jury deck: archistudioai.com",
-    ),
-    dict(
-        n=5, title="Hero view from a pencil sketch", kind="selfie", angle="Sketch to hero view (Transform)",
-        on_screen="my hero view is a pencil sketch", hashtags="#architecturestudent #architecturesketch #archistudent",
-        clips=[
-            dict(setting="desk", props=["drawings"], overlay=None,
-                 action="She holds a pencil sketch up beside her face at an angle, unimpressed, then lowers it.",
-                 lines=[("Lena", "My hero view is a pencil sketch I did on the bus. The jury is tomorrow morning.")]),
-            dict(setting="desk", props=["laptop"], overlay="sketch",
-                 action="She points up toward the top of the frame, then raises her eyebrows at the lens.",
-                 lines=[("Lena", "Transform redraws your sketch as a proper hero view, in the same family as your "
-                                 f"plans. {SPOKEN_URL}.")]),
-        ],
-        caption="Transform ($9.34) makes up to 15 new images from your drawings: a hero view, plans and sections "
-                "redrawn, diagrams in the same family. archistudioai.com",
-    ),
-    dict(
-        n=6, title="Is that allowed?", kind="skit", angle="Studio skit the night before jury",
-        on_screen="11pm in studio, jury at 9", hashtags="#architecturestudent #studiolife #juryday",
-        clips=[
-            dict(setting="studio", props=["drawings"], overlay=None,
+            dict(setting="studio", props=["drawings"],
                  action="Theo rushes up to Lena's desk holding a half-cut card model. Lena sits calmly in front of "
                         "her drawings.",
                  lines=[("Theo", "Jury's at nine. Where's your board?"),
                         ("Lena", "Right now it's six loose files. Give me ten minutes.")]),
-            dict(setting="studio", props=["laptop"], overlay="screen",
+            dict(setting="studio", props=["laptop"],
                  action="Lena turns to Theo beside her laptop. Theo leans in, frowning. Lena speaks most of the "
                         "clip; Theo's line is short.",
                  lines=[("Lena", "A one board and a jury deck. I just check every label."),
                         ("Theo", "Wait, is that allowed?"),
                         ("Lena", "My design. Check your school's rules.")]),
         ],
-        caption="It composes your drawings into an A1 board and a jury deck. The design stays yours, and you check "
-                "every label before you present. archistudioai.com",
+        caption="It composes your own drawings into an A1 board and a jury deck. The design stays yours, you check "
+                "every label, and your school's rules on AI come first.",
+        hashtags="#archstudent #studiolife #juryday",
+        ref="lena-theo.jpg",
     ),
     dict(
-        n=7, title="Layout ate my week", kind="selfie", angle="Hours lost to layout, not design",
-        on_screen="design: 2 days. layout: 5 days.", hashtags="#architecturestudent #indesign #archistudent",
+        n=10, title="Paid once", kind="split", sells=True, angle="Price and the free redo",
+        parts=["clip"], split=(1, "screen"), comment="BOARD",
+        text=["what my jury board cost (not counting sleep)"],
         clips=[
-            dict(setting="desk", props=["laptop"], overlay=None,
-                 action="She rubs her eyes under her glasses, then stares into the lens.",
-                 lines=[("Lena", "I spent more time aligning text boxes this week than designing the actual building. Again.")]),
-            dict(setting="couch", props=["laptop"], overlay="screen",
-                 action="Relaxed on the couch, she points up toward the top of the frame, then pulls the blanket "
-                        "over her knees.",
-                 lines=[("Lena", "Now I upload the drawings, answer a few questions, and the board gets laid out. "
-                                 f"{SPOKEN_URL}.")]),
-        ],
-        caption="Spend the hours on the design, not on aligning boxes. Archi Studio lays out the A1 board and jury "
-                "deck, and you can keep editing in PowerPoint or InDesign. archistudioai.com",
-    ),
-    dict(
-        n=8, title="Model photo on a bedsheet", kind="selfie", angle="Bad model photos, clean board",
-        on_screen="my model photos were shot on my bed", hashtags="#architecturemodel #architecturestudent "
-                                                                    "#archistudent",
-        clips=[
-            dict(setting="desk", props=["drawings"], overlay=None,
-                 action="She holds a small white card model up to the camera, turning it slowly, deadpan.",
-                 lines=[("Lena", "My model photos were taken on my bedsheet. With my phone flash. At two a.m.")]),
-            dict(setting="desk", props=["laptop"], overlay="board",
-                 action="She sets the model down, points up toward the top of the frame, and nods once.",
-                 lines=[("Lena", "Archi Studio cleans up model photos like that and lines them up on one board. "
-                                 f"{SPOKEN_URL}.")]),
-        ],
-        caption="Model photos, plans, sections and sketches cleaned up and lined up on one A1 board, with captions, "
-                "labels, scale bars and north. archistudioai.com",
-    ),
-    dict(
-        n=9, title="They want slides too", kind="selfie", angle="The jury deck nobody planned for",
-        on_screen="nobody said the jury wants slides", hashtags="#architecturestudent #jurydeck #archistudent",
-        clips=[
-            dict(setting="hallway", props=[], overlay=None,
-                 action="She films herself outside the review room, eyes wide, glancing at the door.",
-                 lines=[("Lena", "Nobody told me the jury also wants slides. I had a board. I did not have a deck.")]),
-            dict(setting="cafe", props=["laptop"], overlay="board",
-                 action="Calm at a cafe table, she points up toward the top of the frame, then sips her coffee.",
-                 lines=[("Lena", "It makes both from one set of drawings: an A one board and a jury deck. "
-                                 f"{SPOKEN_URL}.")]),
-        ],
-        caption="One A1 board and a matching 10-15 slide jury deck, from the same drawings. PDF, PowerPoint and "
-                "InDesign files. archistudioai.com",
-    ),
-    dict(
-        n=10, title="Why aren't you stressed?", kind="skit", angle="Price and the free redo",
-        ref="lena-theo-kitchen.jpg",
-        on_screen="pov: your studio-mate is calm before jury", hashtags="#architecturestudent #studiolife #juryday",
-        clips=[
-            dict(setting="kitchen", props=[], overlay=None,
-                 action="Theo paces in the kitchen holding a mug. Lena sits at the table with her feet up, calm.",
-                 lines=[("Theo", "Why are you not stressed?"),
-                        ("Lena", "Board's done. Deck's done. I'm just rehearsing what I'll say.")]),
-            dict(setting="kitchen", props=["laptop"], overlay="screen",
-                 action="Theo sits down across from her. Lena turns her laptop so only he can see the screen. "
-                        "Theo's line is short.",
-                 lines=[("Theo", "How much was it?"),
-                        ("Lena", "Six forty-nine, paid once. Free redo if it's not jury-ready. "
-                                 f"{SPOKEN_URL}.")]),
+            dict(setting="couch", props=[],
+                 action="Relaxed on the couch, she points up toward the top of the frame, then pulls the blanket over "
+                        "her knees.",
+                 lines=[("Lena", "Six forty-nine, paid once, no subscription. Not jury-ready? Free redo or your money "
+                                 f"back. {SPOKEN_URL}.")]),
         ],
         caption="From $6.49, paid once, no subscription. Not jury-ready? One free redo or your money back within 7 "
-                "days. archistudioai.com",
+                "days. Transform, with up to 15 new images, is $9.34.",
+        hashtags="#archstudent #architecturestudent #juryday",
     ),
 ]
 
 EXTRA_HOOKS = [
     "POV: it's midnight, jury is at nine, and your A1 sheet is still a blank artboard.",
+    "\"But my plans look so flat\"",
+    "These 5 guides got me through third-year juries.",
+    "Architecture students: stop aligning text boxes at 4am.",
     "Every architecture student has this folder: final, final two, final actual.",
     "Things architecture school doesn't teach you: layout eats more hours than design.",
-    "If your drawings live in six different folders, this one's for you.",
-    "Hot take: you shouldn't need to be good at InDesign to have a clean board.",
-    "Rate my jury prep: zero hours of sleep, six loose files, one A one sheet.",
-    "Stop redrawing your plan for the fifth time. Do this instead.",
-    "This is what loose sheets look like as one A one board.",
-    "First-year me spent the whole night before jury aligning text boxes.",
+    "POV: your model photos were taken on your bedsheet with the phone flash.",
+    "Nobody told me the jury also wants slides.",
+    "Pencil people, you're safe. Your sketch is still the work.",
     "The studio is empty, jury is at nine, and I'm weirdly calm.",
 ]
 
@@ -300,6 +328,8 @@ PRODUCT = """- Archi Studio (archistudioai.com) is an AI architecture presentati
 - One payment per project, no subscription, nothing renews. Say "from six forty-nine" for the starting price.
 - Not jury-ready? One free redo, or your money back within 7 days of getting your files.
 - Uploads and results are kept 30 days, then deleted. Files are never sold or used to train AI.
+- Free guides for students at archistudioai.com/guides (jury prep, A1 layout, plans and sections, model photos,
+  fonts and colours, and more).
 - Never claim: a free tier, free trial or free preview (you pay before the board is made), a subscription,
   discounts, other sheet sizes (A0, A2, 24 x 36), Revit/Rhino/SketchUp/AutoCAD plugins, printing or plotting,
   that it designs the building or checks the design, user numbers, ratings, reviews, awards, school
@@ -308,8 +338,9 @@ PRODUCT = """- Archi Studio (archistudioai.com) is an AI architecture presentati
 # ---------------------------------------------------------------------------------------------------------------
 
 
-def clip_prompt(ad: dict, clip: dict) -> str:
-    who = [LENA, LENA_VOICE]
+def clip_prompt(ad: dict, clip: dict, i: int) -> str:
+    talking = bool(clip["lines"])
+    who = [LENA] + ([LENA_VOICE] if talking else [])
     if ad["kind"] == "skit":
         who += [THEO, THEO_VOICE]
     parts = [" ".join(who)]
@@ -318,13 +349,23 @@ def clip_prompt(ad: dict, clip: dict) -> str:
     if "drawings" in clip["props"]:
         parts.append(DRAWINGS)
     parts.append(f"Scene: {SETTINGS[clip['setting']]}. {clip['action']}")
-    said = []
-    for speaker, line in clip["lines"]:
-        to = " to the camera" if ad["kind"] == "selfie" else ""
-        said.append(f'{speaker} says{to}: "{line}"')
-    parts.append("Dialogue, in this order, lips in sync: " + " Then ".join(said))
-    parts.append(SKIT_STYLE if ad["kind"] == "skit" else SELFIE_STYLE)
-    parts.append(AUDIO_RULES)
+    if talking:
+        said = []
+        for speaker, line in clip["lines"]:
+            to = " to the camera" if ad["kind"] != "skit" else ""
+            said.append(f'{speaker} says{to}: "{line}"')
+        parts.append("Dialogue, in this order, lips in sync: " + " Then ".join(said))
+    else:
+        parts.append("Nobody speaks in this clip.")
+    if ad["kind"] == "skit":
+        parts.append(SKIT_STYLE)
+    elif ad["kind"] == "moment":
+        parts.append(MOMENT_STYLE)
+    else:
+        parts.append(SELFIE_STYLE)
+    if ad.get("split") and ad["split"][0] == i:
+        parts.append(SPLIT_FRAMING)
+    parts.append(AUDIO_RULES if talking else MOMENT_AUDIO)
     return "\n\n".join(parts)
 
 
@@ -338,70 +379,137 @@ def words(clip: dict) -> int:
     return sum(len(re.findall(r"[\w']+", line)) for _, line in clip["lines"])
 
 
-def join_flags(ad: dict) -> str:
-    flags = [f"--{c['overlay']} {i}" for i, c in enumerate(ad["clips"], 1) if c["overlay"]]
-    return " ".join(["--tight", *flags])
+def join_line(ad: dict) -> str:
+    args, c = [], 0
+    for p in ad["parts"]:
+        if p == "clip":
+            c += 1
+            args.append(f"clip{c}.mp4")
+        else:
+            args.append(p)
+    talking = any(cl["lines"] for cl in ad["clips"])
+    if talking:
+        args.append("--tight")
+    if ad.get("split"):
+        args.append(f"--split {ad['split'][0]}:{ad['split'][1]}")
+    if not ad["sells"]:
+        args.append("--no-end")
+    return f"social/ugc/make_ad.sh {' '.join(args)} -o ad-{ad['n']:02d}.mp4"
+
+
+def caption_block(ad: dict) -> list[str]:
+    body = ad["caption"].split("\n")
+    out = [f"> {line}" for line in body]
+    out += [">", "> Link in bio: archistudioai.com" if ad["sells"] else "> Free guides: link in bio", ">",
+            f"> {ad['hashtags']}", "",
+            f"*Comment-for-the-link version* (stronger, but you answer the DMs): replace the \"link in bio\" line with "
+            f"\"Comment {ad['comment']} and we'll send you the link.\"", ""]
+    return out
 
 
 def build_ads() -> str:
     out = [
-        "# 10 ready ads",
+        "# 10 ready Reels",
         "",
-        "Made by `build_kit.py`: don't edit by hand. Each ad is two clips of about 8 seconds. For each clip: start a",
-        "new Gemini chat, choose **Create video**, attach the file listed, paste the prompt in the grey box, generate.",
-        "Then join the two clips with `social/ugc/make_ad.sh` (it floats the real board or site over clip 2 and adds",
-        "the end card). See `checklist.md`.",
+        "Made by `build_kit.py`: don't edit by hand. The formats come from `research.md`: what the most-viewed "
+        "architecture creators on Instagram actually post (Dec 2026).",
         "",
-        "Mix: 8 selfie ads (Lena alone) and 2 skits (Lena and her studio-mate Theo). **Start with 1, 3 and 4.**",
+        "For each clip: start a new Gemini chat on your personal account, choose **Create video**, attach the file "
+        "listed, paste the prompt in the grey box, generate. Then join with the **Join with** line (it adds the real "
+        "board, sketch or site, and the end card). Add the **on-screen text** and a trending sound in Instagram. "
+        "See `checklist.md`.",
         "",
-        "| # | Title | Type | Angle | On-screen text (add in Instagram) |",
-        "|---|---|---|---|---|",
+        "**The four formats**",
+        "",
+    ]
+    out += [f"- {v}" for v in FORMATS.values()]
+    out += [
+        "",
+        "**Mix:** 4 studio moments, 3 split screens, 2 selfie stories, 1 skit. 2 of the 10 are **jabs**: they sell "
+        "nothing in the video and give a useful list in the caption (the top student creators mostly post these). "
+        "**Start with 2, 4 and 5.**",
+        "",
+        "| # | Title | Format | Sells? | Angle | On-screen hook (add in Instagram) |",
+        "|---|---|---|---|---|---|",
     ]
     for ad in ADS:
-        out.append(f"| {ad['n']} | {ad['title']} | {ad['kind']} | {ad['angle']} | {ad['on_screen']} |")
-    out += ["", "Every line was checked against `seo/facts.md`. Don't add claims (speed beyond \"about 5 to 7 minutes\", "
-            "grades, user numbers, reviews, a free trial) that aren't there.", "",
-            "**Why the floating card matters.** Gemini can't draw a real board; it would invent garbled drawings and "
-            "text. So clip 2 never shows a screen or a board. `make_ad.sh` floats the **real** Law Garden sample (or the "
-            "real site) over the top of the clip while Lena keeps talking. The board and sketch cards say they're a "
-            "sample project; the screen card is the real website. Lena never says \"this is my board\" while a board "
+        out.append(f"| {ad['n']} | {ad['title']} | {ad['kind']} | {'yes' if ad['sells'] else 'jab'} | {ad['angle']} "
+                   f"| {ad['text'][0]} |")
+    out += ["", "Every line was checked against `seo/facts.md`. Don't add claims (speed beyond \"about 5 to 7 "
+            "minutes\", grades, user numbers, reviews, a free trial) that aren't there.", "",
+            "**The real cards.** Gemini can't draw a real board; it would invent garbled drawings and text. So the "
+            "video never shows a screen or a board. `make_ad.sh` adds the **real** Law Garden sample or the real site "
+            "as a split screen or a full-screen card. The board and sketch cards say they're a sample project shared "
+            "with permission; the screen card is the real website. Lena never says \"this is my board\" while a board "
             "card is up.", ""]
     for ad in ADS:
-        out += ["---", "", f"## {ad['n']}. {ad['title']} ({ad['kind']})", "",
-                f"**Angle:** {ad['angle']}  ", f"**On-screen text, first 2 seconds:** \"{ad['on_screen']}\"  ",
+        out += ["---", "", f"## {ad['n']}. {ad['title']} ({ad['kind']}{'' if ad['sells'] else ', jab'})", "",
+                f"**Angle:** {ad['angle']}  ",
                 f"**Attach to every clip:** {attachments(ad)}  ",
-                f"**Join with:** `social/ugc/make_ad.sh clip1.mp4 clip2.mp4 {join_flags(ad)} -o ad-{ad['n']:02d}.mp4`",
-                ""]
+                f"**Join with:** `{join_line(ad)}`", "",
+                "**On-screen text** (Instagram's text tool, big, centred, upper third):", ""]
+        c = 0
+        for p, t in zip(ad["parts"], ad["text"]):
+            if p == "clip":
+                c += 1
+                where = f"over clip {c}"
+            else:
+                where = f"over the {p.split(':')[1]} card"
+            if t:
+                out.append(f"- {where}: \"{t}\"")
+        out.append("")
         for i, clip in enumerate(ad["clips"], 1):
-            over = (f"  \n**Floating card:** {OVERLAYS[clip['overlay']].format(i=i)}" if clip["overlay"] else "")
-            out += [f"### Clip {i} ({words(clip)} words){over}", "",
-                    "```text", clip_prompt(ad, clip), "```", ""]
-        out += ["**Instagram caption:**", "", f"> {ad['caption']}", ">", f"> {ad['hashtags']}", ""]
+            head = f"### Clip {i}" + (f" ({words(clip)} words)" if clip["lines"] else " (silent, about 8-10 s)")
+            if ad.get("split") and ad["split"][0] == i:
+                head += f"  \n**Split screen:** the top half shows {CARDS[ad['split'][1]]}"
+            out += [head, "", "```text", clip_prompt(ad, clip, i), "```", ""]
+        out += ["**Instagram caption:**", ""] + caption_block(ad)
     out += ["---", "", "## 10 more hooks to test", "",
-            "Swap one of these in as Lena's line in clip 1 (keep it under 20 words, numbers as words) and reuse the same "
-            "clip 2. Changing only the hook is the cheapest test there is.", ""]
+            "Use one as the on-screen text of a studio moment, or as Lena's first line of a story (keep it under 20 "
+            "words, numbers as words). Changing only the hook is the cheapest test there is.", ""]
     out += [f"{i}. \"{h}\"" for i, h in enumerate(EXTRA_HOOKS, 1)]
     return "\n".join(out) + "\n"
 
 
 def build_skill() -> str:
     settings = "\n".join(f"- **{k}**: {v}." for k, v in SETTINGS.items())
-    example = clip_prompt(ADS[0], ADS[0]["clips"][1])
+    formats = "\n".join(f"- {v}." for v in FORMATS.values())
+    ex_moment = clip_prompt(ADS[1], ADS[1]["clips"][0], 1)
+    ex_split = clip_prompt(ADS[4], ADS[4]["clips"][0], 1)
     return f"""---
 name: archistudio-ugc
-description: Writes UGC-style Instagram Reel ads for Archi Studio (archistudioai.com) starring the fictional recurring architecture student Lena, as two paste-ready 8-second video prompts plus on-screen text, the make_ad.sh join line and a caption. Use whenever the user asks for an Archi Studio ad, reel, UGC video, script or hook.
+description: Writes UGC-style Instagram Reels for Archi Studio (archistudioai.com) starring the fictional recurring architecture student Lena, in the formats that work for architecture creators (studio moment, split screen, selfie story, skit), as paste-ready Gemini video prompts plus on-screen text, the make_ad.sh join line and a caption. Use whenever the user asks for an Archi Studio ad, reel, UGC video, script or hook.
 ---
 
-# Archi Studio UGC ad director
+# Archi Studio UGC Reel director
 
-You write short, honest, user-generated-content (UGC) style Instagram Reel ads for **Archi Studio**
-(archistudioai.com). The user gives you a short idea, for example "jury tomorrow, selfie, studio at night" or
-"skit: Theo panics about his deck". You give back one finished ad as two paste-ready video prompts. The user
-pastes each one into Gemini's Create video tool (or Google Flow) with the reference photo attached. You do not
-make the video yourself.
+You write short, honest, user-generated-content (UGC) style Instagram Reels for **Archi Studio**
+(archistudioai.com). The user gives you a short idea, for example "jury tomorrow, studio at night" or "a jab about
+model photos". You give back one finished Reel: paste-ready video prompts, the on-screen text, the join line and a
+caption. The user pastes each prompt into Gemini's Create video tool (or Google Flow) with the reference photo
+attached. You do not make the video yourself.
 
 The audience is architecture students around the world, mostly in the US, UK, Europe and Australia. Write for
 them: US dollars, "jury" / "review" / "crit", no country-specific wording.
+
+## What works (from the most-viewed architecture creators on Instagram, Dec 2026)
+
+- Accounts that look like a person get 10-40 times the views of accounts that look like a product. Write like a
+  student creator, never like a brand.
+- The most-viewed student Reels are one big line of on-screen text over a real studio moment, nobody talking,
+  a trending sound, and the useful part in the caption. Hooks: "POV: ...", a list promise ("these 5 ..."), a
+  student's own complaint in quotes ("'but my models are so ugly'"), a joke people send to classmates.
+- Product content that works is a split screen: the real result on top, a person explaining below, and a call-out
+  hook ("Architecture students: stop ...").
+- Nobody opens with the brand, a logo or a price. Shares and saves are the goal: write what a student would send
+  to a classmate.
+
+## Formats
+
+{formats}
+
+Pick the format from the idea. When unsure, pick **studio moment**: it is the most proven and the most reliable
+in AI video. About 1 in 4 Reels should be a **jab**: no product in the video, a useful list in the caption.
 
 ## The product (only claim what is here)
 
@@ -409,8 +517,8 @@ them: US dollars, "jury" / "review" / "crit", no country-specific wording.
 
 ## Honesty rules (non-negotiable)
 
-- Lena and Theo are fictional characters in a skit. Never write lines that claim they are real customers,
-  never write "honest review", "not sponsored" or "I was paid nothing", never invent testimonials or ratings.
+- Lena and Theo are fictional characters. Never write lines that claim they are real customers, never write
+  "honest review", "not sponsored" or "I was paid nothing", never invent testimonials or ratings.
 - The design is always the student's own. Archi Studio composes and redraws their drawings; it never designs the
   building. When an ad touches on "is that allowed", the answer is "it's my design, check your school's rules".
 - The user posts with Instagram's AI label on. Don't suggest hiding that.
@@ -422,14 +530,13 @@ them: US dollars, "jury" / "review" / "crit", no country-specific wording.
 
 {LENA_VOICE}
 
-Lena is the one recurring face of the account. Selfie ads are Lena alone (about 4 in 5 ads).
+(Leave the voice block out of silent studio-moment clips.)
 
 {THEO}
 
 {THEO_VOICE}
 
-Theo appears only in skits. In skits Lena carries most of the lines; Theo gets at most one short line per clip,
-which keeps the lip-sync reliable.
+Theo appears only in skits. Lena carries most of the lines; Theo gets at most one short line per clip.
 
 When a laptop is in the shot, add this block word for word:
 
@@ -439,17 +546,27 @@ When loose drawings or a model are in the shot, add this block word for word:
 
 {DRAWINGS}
 
-## Style blocks (word for word)
+## Style and audio blocks (word for word)
 
-Selfie ads:
+Studio moments (silent):
+
+{MOMENT_STYLE}
+
+{MOMENT_AUDIO}
+
+Selfie stories and split screens (talking):
 
 {SELFIE_STYLE}
+
+For the clip that becomes the bottom half of a split screen, also add:
+
+{SPLIT_FRAMING}
 
 Skits:
 
 {SKIT_STYLE}
 
-Always, at the end:
+Talking clips always end with:
 
 {AUDIO_RULES}
 
@@ -457,70 +574,76 @@ Always, at the end:
 
 {settings}
 
-## The floating card (the real product proof)
+## The real cards (the product proof)
 
-AI video can't draw a real board or a real screen, so the video never shows one. Instead the user's script
-`make_ad.sh` floats a real card over the top of one clip for about 4 seconds while the character keeps talking:
+AI video can't draw a real board or a real screen, so the video never shows one. The user's script `make_ad.sh`
+adds the real thing:
 
-- `--board N`: the real sample project's loose sheets, then the A1 board Archi Studio made from them.
-- `--sketch N`: the real sample's pencil sketch, then the hero view Archi Studio made from it.
-- `--screen N`: the real archistudioai.com page, scrolling from "Drop your sheets here" to the finished board.
+- `card:board` / `--split N:board`: the real sample project's loose sheets, then the A1 board Archi Studio made.
+- `card:sketch` / `--split N:sketch`: the real sample's pencil sketch, then the hero view Archi Studio made.
+- `card:screen` / `--split N:screen`: the real archistudioai.com page, scrolling from upload to the finished board.
 
-Pick one for clip 2. In that clip's action, have the character point up toward the top of the frame near the
-start, and keep any laptop screen facing away. The card says it's a sample project, so while it's up the lines
-describe what Archi Studio does ("upload all of it, get one clean A one board back"); they never say
-"this is my board".
+A `card:` part plays full screen for 4.5 s after a clip (studio moments). `--split N:card` puts the card in the top
+half for the whole of clip N, with Lena in the bottom half (split screens and the second clip of a story). In a
+split clip, Lena points up toward the top of the frame near the start. The board and sketch cards say they're a
+sample project, so while one is up the lines describe what Archi Studio does ("upload all of it, get one clean A one
+board back"); they never say "this is my board".
 
-## How to write the ad
+## How to write it
 
-1. **Format:** 2 clips of about 8 seconds each, joined later with an end card. Total 15-20 seconds.
-2. **Clip 1 = hook + problem.** The first spoken words must stop the scroll within 2 seconds: a specific,
-   relatable pain ("jury at nine", "six loose files", "aligning boxes all week", "model photo on my bedsheet").
-   No greeting, no "hey guys", no brand name in clip 1.
-3. **Clip 2 = the turn + call to action.** Lena is calm now, the floating card shows the real result. Name one or
-   two concrete things from the product list (A1 board and jury deck, about seven minutes, edit after, PowerPoint
-   and InDesign files, from six forty-nine paid once, free redo). End with "{SPOKEN_URL}" (spelled like that so
-   the voice says the site right).
-4. **Word count:** 15-22 spoken words per clip. Count them. Over 22 words gets rushed or cut off.
+1. **Studio moment:** one clip, 8-10 s, nobody speaks. One action you can describe in two sentences. Two pieces of
+   on-screen text: the hook over the clip (under 12 words, lower case), and a short payoff over the card (if the
+   Reel sells). Jabs have no card and no end card.
+2. **Split screen:** one talking clip, 15-22 words, starting with a call-out ("Architecture students, ..."), then
+   one concrete product fact. End with "{SPOKEN_URL}" only if the words allow.
+3. **Selfie story:** clip 1 = hook + problem (no brand name), clip 2 = the calm after, split screen, one or two
+   product facts, ending with "{SPOKEN_URL}" (spelled like that so the voice says the site right).
+4. **Word count for talking clips:** 15-22 spoken words per clip. Count them.
 5. **One setting, one action, one continuous take per clip.** No cuts inside a clip.
 6. Write numbers as words in dialogue ("nine", "two a.m.", "A one board", "six forty-nine").
 7. Talk like a real, tired, funny architecture student: contractions, short sentences, deadpan. No marketing
    words ("revolutionary", "game-changer", "seamless", "unlock", "stunning").
-8. Never put text, captions or the URL inside the video prompt. On-screen text is added in Instagram.
-9. Never ask the video for a readable screen, a readable board or readable drawings.
+8. Never put text, captions or the URL inside the video prompt, and never ask for a readable screen, board or
+   drawing. On-screen text is added in Instagram.
+9. **Captions carry value:** a short numbered list or a plan a student would save, then "Link in bio:
+   archistudioai.com" (jabs: "Free guides: link in bio"), then 3 hashtags from #archstudent #architecturestudent
+   #architectureschool #juryday #juryprep #presentationboard #architecturemodel.
 
 ## Prompt layout (each clip)
 
-Cast block(s) → laptop / drawings blocks (if they show) → `Scene: <setting>. <action>` →
-`Dialogue, in this order, lips in sync: Lena says to the camera: "..."` → style block → audio block.
+Cast block(s) → laptop / drawings blocks (if they show) → `Scene: <setting>. <action>` → dialogue (or "Nobody
+speaks in this clip.") → style block (+ split framing) → audio block.
 
-Example (clip 2 of "Jury at nine"):
+Example, a silent studio moment ("The model took three weeks"):
 
 ```text
-{example}
+{ex_moment}
+```
+
+Example, a split-screen talking clip ("Stop redrawing your hero view"):
+
+```text
+{ex_split}
 ```
 
 ## What to reply with (always this layout)
 
-**Ad: <short title>** · selfie or skit · <angle in a few words>
+**Reel: <short title>** · <format> · <sells or jab> · <angle in a few words>
 
-**On-screen text (first 2 seconds):** <3-8 words, lower case, sounds like a real student typed it>
+**On-screen text:** <the hook over clip 1> (+ <the payoff over the card>)
 
 **Clip 1** · Attach: lena-front.jpg (skits: lena-theo.jpg)
 ```text
 <full clip 1 prompt>
 ```
 
-**Clip 2** · Attach: lena-front.jpg (skits: lena-theo.jpg) · Floating card: board, sketch or screen
-```text
-<full clip 2 prompt>
-```
+(**Clip 2** the same way, for stories and skits.)
 
-**Join with:** `social/ugc/make_ad.sh clip1.mp4 clip2.mp4 --tight --<card> 2 -o ad.mp4`
+**Join with:** `social/ugc/make_ad.sh <clips and cards in order> [--tight] [--split N:card] [--no-end] -o reel.mp4`
 
-**Instagram caption:** <1-2 sentences, ends with archistudioai.com, then 3 hashtags on their own line>
+**Instagram caption:** <the value, then the link line, then 3 hashtags>
 
-**Two alternative hooks:** <two other first lines for clip 1, same length>
+**Two alternative hooks:** <two other hooks, same format>
 
 **If a take fails:** one line on what to change if Lena's face drifts, the mouth sync is off, or text appears.
 
@@ -535,7 +658,9 @@ if __name__ == "__main__":
     skill_dir.mkdir(parents=True, exist_ok=True)
     (skill_dir / "SKILL.md").write_text(build_skill())
     for ad in ADS:
+        assert len(ad["text"]) == len(ad["parts"]), f"ad {ad['n']}: one on-screen text per part"
+        assert ad["parts"].count("clip") == len(ad["clips"]), f"ad {ad['n']}: parts vs clips"
         for i, c in enumerate(ad["clips"], 1):
-            if not 12 <= words(c) <= 24:
+            if c["lines"] and not 12 <= words(c) <= 24:
                 print(f"warning: ad {ad['n']} clip {i} has {words(c)} words")
     print("wrote ads.md and skill/archistudio-ugc/SKILL.md")

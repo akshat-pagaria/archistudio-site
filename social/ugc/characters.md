@@ -121,7 +121,7 @@ paper around them. Vertical 9:16, looks like a frame from a phone propped agains
 texture, real lived-in studio. No readable text anywhere, no watermark.
 ```
 
-For kitchen skits (ad 10), make a second one, `refs/lena-theo-kitchen.jpg`, with the same prompt but "in a small
+For a kitchen skit later, make a second one, `refs/lena-theo-kitchen.jpg`, with the same prompt but "in a small
 shared student kitchen in the evening, warm overhead light; she sits at the table with her feet up, he holds a mug".
 
 ---
