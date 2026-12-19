@@ -39,20 +39,22 @@ on-screen text and a sound in Instagram → post with the AI label on. Checklist
 `/social/` is kept out of search (`robots.txt`), but files in this repo are public on GitHub and on the site, as
 the carousel bot's are. Nothing secret goes in here.
 
-## Decisions (19 Dec 2026, for the owner to confirm)
+## Decisions (19 Dec 2026)
+
+**Owner's choice, 19 Dec:** Lena as the face, dry and deadpan tone. The other rows are proposals until you say otherwise.
 
 | Choice | Decision | Why |
 |---|---|---|
 | Formats | **4 studio moments, 3 split screens, 2 selfie stories, 1 skit** | Studio moments are the most-viewed student format and need no lip-sync (where AI video fails most). Split screens are the format that shows a product and still performs |
 | Jabs | **2 of 10 Reels sell nothing** in the video; the caption gives a useful list from our guides | The top student creators mostly post value, not pitches; jabs build the account that the sales Reels need |
-| Cast | **One recurring face**: Lena, 23, third-year architecture student. Black bob with a fringe, round glasses, black sweater. Theo, her studio-mate, for skits | Reads as "architecture student" in half a second. One face is far easier to keep the same, and a person beats a product |
+| Cast | **Chosen by the owner:** one recurring face, Lena, 23, third-year architecture student. Black bob with a fringe, round glasses, black sweater. Theo, her studio-mate, for skits | Reads as "architecture student" in half a second. One face is far easier to keep the same, and a person beats a product |
 | Length | **10–20 s**: one or two ~8–10 s clips, a 4.5 s card if the Reel sells, a 2.5 s end card | One Gemini clip is ~8–10 s |
 | Product proof | **The real thing, never AI-drawn**: the Law Garden sample (sheets → A1 board, sketch → hero view) or the live site, as a split screen or a full-screen card | AI can't draw a real board or screen. The card says "Real sample… shared with permission" |
 | Whose work | **Lena never says the sample is hers.** While a board card is up, the words describe what Archi Studio does | The sample is a real student's project |
 | On-screen text | **Added in Instagram**, big, lower case, in the upper third | Native text looks like a creator, not an ad; the hook is the text in studio moments |
 | Sound | Talking clips: the voice. Studio moments: a trending sound added in Instagram | That's what the top Reels do |
 | AI disclosure | **Instagram's AI label on, always**, and the end card says "Characters are fictional · video made with AI". Characters never claim to be real customers | Instagram keeps undisclosed realistic AI out of recommendations since Dec 2026. The end-card line is extra; drop it from `cards/end-card.html` if you don't want it |
-| Tone | **Dry, deadpan, tired student.** No marketing words | Matches how the top student creators talk |
+| Tone | **Chosen by the owner: dry, deadpan, tired student.** No marketing words | Matches how the top student creators talk |
 | Voice | English, General American accent, made with the video | Global, mostly Western audience |
 | Call to action | **"Link in bio: archistudioai.com"** in the caption; spoken "Archi Studio A I dot com" in some talking clips. Every caption also has a **"Comment BOARD and we'll send you the link"** version | Comment-for-the-link is the strongest call to action in this niche (Show It Better: ~1,900 comments a Reel), but you'd have to answer the DMs, so it's off until you say yes |
 | Honesty angle | **The design stays the student's.** "I designed the building. Archi Studio just laid out my drawings." "My design. Check your school's rules." | True, and it answers the first objection |
