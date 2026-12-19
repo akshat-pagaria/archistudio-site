@@ -119,7 +119,12 @@ def catalog() -> dict[str, dict]:
 
 def posted(posts: list[dict]) -> list[dict]:
     """Posts that reached at least one platform (dry runs and failed days don't count)."""
-    return [p for p in posts if any("id" in v for v in (p.get("platforms") or {}).values())]
+    return [p for p in posts if any(reached(v) for v in (p.get("platforms") or {}).values())]
+
+
+def reached(v: dict) -> bool:
+    """A platform counts once it has a post id, or (X in browser mode) once the post was made for the Mac to send."""
+    return "id" in v or v.get("made") == "browser"
 
 
 def slide_images(s: dict) -> list[str]:
@@ -505,11 +510,49 @@ def post_all(on: dict[str, bool], files: list[Path], script: dict, caps: dict[st
     return results
 
 
+def uses_ai_images(script: dict) -> bool:
+    """True when a slide shows a picture Archi Studio made (sample 'after' boards, test boards): X's 'Made with AI' label."""
+    cat = catalog()
+    return any(cat.get(x, {}).get("stage") in ("after", "test board") for s in script["slides"] for x in slide_images(s))
+
+
+def make_x(script: dict, files: list[Path], caps: dict[str, str], topic: dict, out: Path) -> dict:
+    """X in browser mode: put the 4 slides and the text in out/x/ (part of the run's 'carousel' artifact).
+    social/x_poster.py on the owner's Mac picks it up and posts it through X's composer in Chrome."""
+    xdir = out / "x"
+    xdir.mkdir(exist_ok=True)
+    names = []
+    for i, f in enumerate(x_images(script, files), 1):
+        shutil.copy(f, xdir / f"x{i}.jpg")
+        names.append(f"x{i}.jpg")
+    (xdir / "x.txt").write_text(caps["x"], encoding="utf-8")
+    info = {"date": TODAY, "run_id": os.environ.get("GITHUB_RUN_ID", "local"), "topic_key": topic["key"],
+            "title": script.get("title"), "text": caps["x"], "images": names, "ai_images": uses_ai_images(script)}
+    save(xdir / "x.json", info)
+    return {"made": "browser", "images": len(names), "ai_images": info["ai_images"], "run_id": info["run_id"]}
+
+
+def push_state() -> None:
+    """Push the state commit to the branch this run checked out (main for the daily run; a test branch for a test)."""
+    branch = os.environ.get("CAROUSEL_BRANCH") or "main"
+    for _ in range(3):
+        try:
+            gp.git("pull", "--rebase", "origin", branch)
+            gp.git("push", "origin", f"HEAD:{branch}")
+            return
+        except subprocess.CalledProcessError as e:
+            log("push failed, retrying:", (e.stderr or "")[-300:])
+    raise RuntimeError(f"could not push to {branch}")
+
+
 # ------------------------------------------------------------------ commands
 
 def summary_md(topic: dict, script: dict, caps: dict, results: dict, problems: list[str]) -> str:
     lines = [f"## Carousel {TODAY}: {script.get('title', topic['key'])}", f"Kind: {topic['kind']} · topic `{topic['key']}`", ""]
     for k, v in results.items():
+        if v.get("made") == "browser":
+            lines.append(f"- **{k}**: made for the Mac to post through Chrome ({v.get('images')} slides)")
+            continue
         lines.append(f"- **{k}**: " + (v.get("url") or v.get("id", "") if "id" in v else f"FAILED: {v.get('error')}"))
     if problems:
         lines += ["", "**Checks failed:**"] + [f"- {p}" for p in problems]
@@ -521,12 +564,13 @@ def cmd_run(a) -> int:
     state = load(STATE, {"posts": []})
     posts = state["posts"]
     on = switches()
+    browser = pf.x_browser()
     only = set((a.only or "ig,fb,x").split(","))
     if not a.dry_run:
-        if not any(on.values()):
-            log("No platform is switched on (IG_ENABLED / FB_ENABLED / X_ENABLED). Nothing to do.")
+        if not any(on.values()) and not (browser and "x" in only):
+            log("No platform is switched on (IG_ENABLED / FB_ENABLED / X_ENABLED, or X_MODE=browser). Nothing to do.")
             return 0
-        done_today = {k for p in posted(posts) if p["date"] == TODAY for k, v in p["platforms"].items() if "id" in v}
+        done_today = {k for p in posted(posts) if p["date"] == TODAY for k, v in p["platforms"].items() if reached(v)}
         if done_today and not a.force and (not a.only or only & done_today):
             log(f"Already posted today ({TODAY}) to {sorted(done_today)}. To retry a platform that failed, "
                 f"use --only with just that platform (it gets a fresh carousel), or --force.")
@@ -570,6 +614,8 @@ def cmd_run(a) -> int:
     results: dict = {}
     if not problems and not a.dry_run:
         results = post_all(on, files, script, caps, f"{TODAY}-{os.environ.get('GITHUB_RUN_ID', 'local')}", only)
+        if browser and "x" in only:
+            results["x"] = make_x(script, files, caps, topic, out)
         posts.append({"date": TODAY, "kind": kind, "topic_key": topic["key"], "title": script.get("title"),
                       "hook": script["slides"][0].get("title"), "slides": len(files), "platforms": results,
                       "run": gp.run_url()})
@@ -577,7 +623,7 @@ def cmd_run(a) -> int:
         if gp.IN_CI:
             gp.git("add", str(STATE))
             gp.git("commit", "-m", f"Carousel {TODAY}: {script.get('title', topic['key'])[:60]}", check=False)
-            gp.push_with_retry()
+            push_state()
     save(out / "report.json", {"date": TODAY, "kind": kind, "topic": topic["key"], "problems": problems, "results": results,
                                "switches": on, "dry_run": a.dry_run})
     md = summary_md(topic, script or {}, caps, results, problems)
