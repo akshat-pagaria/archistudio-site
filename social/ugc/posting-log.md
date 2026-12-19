@@ -17,7 +17,7 @@ Times are India time (IST). Day 1 follows the plan in `series.md` (1 pm, 5 pm, 9
 | 12 Fonts and colours for boards | Scheduled 23 Dec, 3:30 am | Scheduled 23 Dec, 3:30 am | Not posted |
 | 13 FAQ: is it allowed? | Scheduled 23 Dec, 7:30 am | Scheduled 23 Dec, 7:30 am | Not posted |
 | 14 What architecture students watched most | Scheduled 23 Dec, 11:30 pm | Scheduled 23 Dec, 11:30 pm | Not posted |
-| 06 Why I built Archi Studio (founder) | Held for the owner's review | Held | Not posted |
+| 06 Why I built Archi Studio (founder) | Not posting (owner's decision, 19 Dec) | Not posting | Not posting |
 
 How: X's own composer (Schedule button); Facebook via Meta Business Suite, Create Reel, with Archi Studio picked in
 the page menu (so the Facebook profile stays on Read On Kindle). Every caption says the video is made with AI, and
@@ -25,6 +25,6 @@ Lena posts say she is fictional. X scheduled posts: x.com/compose/post/unsent/sc
 
 Days 2-5 (owner OK 19 Dec, "yes schedule them, hold reel 06"): all scheduled on X and Facebook, three a day at
 11:30 pm, 3:30 am and 7:30 am IST (1 pm, 5 pm, 9 pm US Eastern). Because 06 is held, 07-14 each moved up one slot, so
-the last one (14) goes out 23 Dec, 11:30 pm. The next free slot, for 06 if the owner approves it, is 24 Dec, 3:30 am.
+the last one (14) goes out 23 Dec, 11:30 pm. The owner watched 06 and decided not to post it.
 Every X post has X's "Made with AI" label switched on. Checked afterwards in X's scheduled list (12 posts) and in the
 Facebook Planner (20-23 Dec, three a day).
