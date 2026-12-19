@@ -7,7 +7,7 @@ name: Daily carousel
 
 on:
   schedule:
-    - cron: "40 14 * * *"  # every day 14:40 UTC: 9:40 New York in winter (10:40 in summer), 14:40 London, 01:40 Sydney; the guide bot ran at 21:37 UTC the night before
+    - cron: "17 10 * * *"  # every day 10:17 UTC (15:47 IST). GitHub often starts scheduled runs hours late (4 h on 19 Dec 2026), so this leaves ~6 h before the Mac posts to X at 21:50 IST. Off the hour, where GitHub is busiest.
     - cron: "15 6 * * 1"   # Mondays 06:15 UTC: weekly insights -> social/insights.json
   workflow_dispatch:
     inputs:

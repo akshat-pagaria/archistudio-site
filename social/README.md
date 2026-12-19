@@ -1,6 +1,6 @@
 # Daily carousel bot (Instagram, Facebook Page, X)
 
-Every day at **14:40 UTC** (9:40 am New York in winter, 10:40 in summer; 2:40 pm London) GitHub Actions
+Every day at **10:17 UTC** (3:47 pm IST; GitHub may start it hours late) GitHub Actions
 (`.github/workflows/daily-carousel.yml`) runs `social/carousel.py`. It makes **one carousel** and posts it to every
 platform that is switched on.
 
@@ -95,7 +95,7 @@ Repo → Settings → Secrets and variables → Actions.
 6. **Test (posts nothing):** Actions → *Daily carousel* → Run workflow → action `check-accounts`. It should
    print the Page's name and `archistudioai`.
 7. **Switch on:** Variables → `FB_ENABLED` = `true`, `IG_ENABLED` = `true`.
-   - The next 14:40 UTC run posts. Or post now: Run workflow → action `post`.
+   - The next 10:17 UTC run posts. Or post now: Run workflow → action `post`.
    - Check the first post from a logged-out browser. If only you can see the Facebook post, the app is in
      Development mode. Fix: App settings → Basic → Privacy policy URL `https://archistudioai.com/privacy/` →
      switch the app to **Live**. Your own Page and account need no App Review.
@@ -120,7 +120,7 @@ Repo → Settings → Secrets and variables → Actions.
 
 Like a courier who collects the day's drawings from the print shop: GitHub prints the post, your Mac carries it to X.
 
-1. Repo variable `X_MODE` = `browser` (leave `X_ENABLED` unset). The 14:40 UTC run then writes, renders and checks the
+1. Repo variable `X_MODE` = `browser` (leave `X_ENABLED` unset). The 10:17 UTC run then writes, renders and checks the
    carousel as usual and puts the X version in the run's `carousel` artifact (`<date>/x/`: `x1-4.jpg`, `x.txt`, `x.json`).
    If any check fails, nothing is made for X that day.
 2. A scheduled task in the Claude desktop app, **"Archi Studio: post today's carousel on X"**, runs at 21:50 IST
