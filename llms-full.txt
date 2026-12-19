@@ -1017,7 +1017,7 @@ These programs are the best fit for boards: real page sizes, styles, linked imag
 
 ### In Illustrator
 
-Set one artboard per board at the real size, draw guides for margins and columns (Object › Path › Split into Grid on a rectangle the size of your margin area is a quick way to make column guides), and save character and paragraph styles. Illustrator is comfortable for diagram-heavy boards; keep large photographs linked rather than embedded so files stay manageable.
+Set one artboard per board at the real size, draw guides for margins and columns (Object › Path › Split into Grid on a rectangle the size of your margin area is a quick way to make column guides), and save character and paragraph styles. Illustrator is comfortable for diagram-heavy boards; keep large photographs linked rather than embedded so files stay manageable. If you build boards in Photoshop instead, follow this Photoshop board workflow.
 
 ### In PowerPoint, Keynote or Google Slides
 
@@ -1238,7 +1238,7 @@ Line weights and text shrink too. A 0.18 mm line on A1 becomes 0.09 mm at A3, wh
 
 ## Pixels: setting up the file
 
-If you build the board in InDesign, Illustrator, Affinity, Photoshop or a slide tool, set the document to the real sheet size, not a screen size. Then think about the images placed in it:
+If you build the board in InDesign, Illustrator, Affinity, Photoshop or a slide tool, set the document to the real sheet size, not a screen size (here is how to set up an A1 board in Photoshop). Then think about the images placed in it:
 
 - 300 dpi at final size is the safe target for images that people will look at closely. A full A1 sheet at 300 dpi is 7016 × 9933 pixels; A0 is 9933 × 14043; a 24 × 36 inch sheet is 7200 × 10800.
 - 150 dpi at final size is usually enough for large photographs and renders seen from a step or two away, and keeps files manageable. A full A1 sheet at 150 dpi is 3508 × 4967 pixels.
@@ -1819,7 +1819,7 @@ Divide the area inside the margins into columns, with a gutter (a small gap) bet
 
 Then add rows. Divide the usable height into equal bands with the same gutter, and you have a modular grid: a set of boxes that every drawing, diagram and block of text snaps to. A drawing can span one module or six, but its edges land on grid lines. Not every module needs filling.
 
-Most layout software (InDesign, Illustrator, Affinity Publisher, even PowerPoint with guides) can draw columns and rows for you. Set them once, lock them, and stop thinking about them.
+Most layout software (InDesign, Illustrator, Affinity Publisher, even PowerPoint with guides) can draw columns and rows for you. Set them once, lock them, and stop thinking about them. If you work in Photoshop, see how to make an architecture presentation board in Photoshop.
 
 ## Decide the reading order before the sizes
 
@@ -2091,6 +2091,156 @@ Yes to group work, as long as you state clearly what you did yourself. Non-archi
 ### Should my architecture portfolio be a PDF or printed?
 
 Send a PDF unless the school or firm asks otherwise, kept within its file size limit and designed to read well on a screen. A printed copy is useful to take to an interview, where you can talk the reader through it.
+
+
+---
+
+Source: https://archistudioai.com/guides/how-to-make-an-architecture-presentation-board-in-photoshop/
+Updated: 2026-12-19
+
+# How to make an architecture presentation board in Photoshop: A1 setup to print
+
+To make an architecture presentation board in Photoshop, create a 594 × 841 mm canvas at 150 to 300 pixels per inch in RGB, draw a column grid with View > New Guide Layout, place every drawing as a smart object at its true scale, group the layers by board area, and save a copy as a Photoshop PDF at full size. Most boards that print badly were set up badly in the first five minutes, not designed badly.
+
+By Akshat Pagaria, architect · Updated 19 December 2026
+
+## Is Photoshop the right tool for a board?
+
+Photoshop is a good choice when the board is mostly images: renders, rendered plans, collages, sketches and model photos. It is weaker with lots of text and crisp CAD linework, which InDesign keeps as vectors. A whole board in Photoshop works if you respect three things: canvas resolution, the scale of placed drawings, and file size. The steps below are built around them.
+
+## Step 1: Set up the A1 canvas at print resolution
+
+Set the canvas in millimetres and pixels per inch, never in pixels alone. A canvas typed in as pixels at 72 ppi has the wrong physical size, so every type size and placed drawing on it comes out wrong.
+
+- Set your rulers to millimetres: Edit > Preferences > Units & Rulers (Windows) or Photoshop > Settings > Units & Rulers (macOS), Rulers: Millimeters.
+
+- Go to File > New. Width 594 mm, Height 841 mm for portrait (swap them for landscape). Check the brief first; a 24 × 36 inch sheet is a different shape (see sheet sizes compared).
+
+- Resolution: pick from the table below, in Pixels/Inch.
+
+- Color Mode: RGB Color, 8 bit. Background: White.
+
+- Click the save icon beside the document name to keep it as a preset, so every board in the set matches.
+
+A1 canvas sizes at common print resolutions
+
+| Resolution | A1 in pixels (portrait) | One flat RGB layer, uncompressed | When to use it
+
+| 150 ppi | 3508 × 4967 | about 52 MB | Image-heavy boards seen from a step away; older laptops
+
+| 200 ppi | 4677 × 6622 | about 93 MB | A sensible middle for most studio boards
+
+| 300 ppi | 7016 × 9933 | about 209 MB | Fine linework and small text read up close; needs a strong machine
+
+Every layer adds to that size, so a 300 ppi board with forty layers gets heavy fast. If Photoshop warns that the file is over 2 GB, save it as a Large Document Format (.psb) file instead of .psd.
+
+## Step 2: Draw the grid with New Guide Layout
+
+Photoshop draws a full column and row grid for you in one dialog, so there is no need to drag guides by hand.
+
+- Go to View > New Guide Layout and tick Preview.
+
+- Columns: tick it, Number 4 (portrait) or 6 (landscape), Gutter 10 mm.
+
+- Rows: tick it, Number 6, Gutter 10 mm.
+
+- Margin: tick it, 25 mm on Top, Left, Bottom and Right.
+
+- Click OK, then View > Lock Guides so a stray drag doesn't move them, and make sure View > Snap is on.
+
+Why those numbers, and how to choose a reading order and a hero image, is covered in how to lay out an A1 architecture board. Sketch the layout on paper before you place anything.
+
+## Step 3: Place drawings as smart objects, at scale
+
+Bring every drawing in with File > Place Embedded (or Place Linked), never by copy and paste. Placing makes a smart object, which you can resize as often as you like without losing quality, because Photoshop keeps the original inside it.
+
+Before you start, open Edit > Preferences > General and untick Resize Image During Place, so a large file is not quietly shrunk to fit the canvas. Then:
+
+- Plans, sections and elevations: export them from CAD or Revit as PDF at the scale you want on the board, and place the PDF. It comes in as a vector smart object, so lines stay sharp. After placing, the Options bar should read 100% for W and H. Check the scale bar against the ruler with the Ruler tool before you move on.
+
+- Renders and photos: export them big enough. Multiply the frame width in inches by your ppi: a render filling a 268 mm frame at 200 ppi needs about 2110 pixels across. A smart object keeps quality when you shrink it, not when you enlarge it past its original pixels.
+
+- Linked or embedded: Place Linked keeps the board file small and updates when you re-export a render; use Layer > Smart Objects > Update All Modified Content. Embed everything (right-click the layer, Embed Linked) before you send the file anywhere, or the images go missing.
+
+To crop an image into a grid box, draw a rectangle on the grid, put the image layer above it and use Layer > Create Clipping Mask. You can move the image inside the box later without redrawing anything.
+
+## Step 4: Organise layers so you can still change things late at night
+
+Group layers by area of the board, and name every group, so you can find, hide and move a whole block at once. Select layers and press Ctrl+G (Cmd+G on a Mac) to group them. A structure that works:
+
+- 01 Title and concept
+
+- 02 Hero
+
+- 03 Plans, 04 Sections, 05 Diagrams, 06 Process
+
+- 07 Captions and scale bars
+
+- 99 Background
+
+Keep captions in their own group so you can check all the text at once, and keep line drawings set to the Multiply blend mode when they sit on a tone, so their white background disappears.
+
+## Step 5: Type and colour mode
+
+Type in Photoshop follows the canvas size, so on a correctly set A1 canvas a 14 pt caption prints at 14 pt. A reasonable start is body text at 14 to 18 pt and captions no smaller than about 10 pt, in one type family (more in fonts and colours for presentation boards). Keep type as live type layers; never rasterise it.
+
+Stay in RGB unless your print shop asks for CMYK. Many large-format print shops take RGB files and convert them on their own printer; ask yours. To preview how colours will shift, use View > Proof Setup > Working CMYK, then toggle View > Proof Colors. Bright greens and blues are the colours most likely to dull, so look at them first.
+
+## Step 6: Export a print-ready PDF
+
+Keep the layered file, and send the print shop a flattened PDF made from a copy.
+
+- File > Save a Copy, Format: Photoshop PDF.
+
+- In the Save Adobe PDF dialog, choose the High Quality Print preset.
+
+- Untick Preserve Photoshop Editing Capabilities, which makes the PDF much smaller.
+
+- Open the PDF yourself, check it is 594 × 841 mm, then print an A3 check before the full plot.
+
+## Worked example: a housing block on portrait A1
+
+Say your project is a mid-rise housing block, 48 m long and 16 m deep, with a jury on Friday. You set a portrait A1 canvas at 200 ppi (4677 × 6622 px) and a New Guide Layout of 4 columns and 6 rows with 10 mm gutters and 25 mm margins. That gives columns about 128 mm wide and rows about 123 mm tall.
+
+The hero render spans all four columns and the top two rows: 544 × 257 mm. At 200 ppi it needs about 4280 pixels across, so you render at 4500 pixels wide rather than your usual 1920. The ground and typical floor plans come from CAD as PDFs at 1:200, where 48 m becomes 240 mm, so each fits across two columns (267 mm) side by side. The long section, also 1:200, runs under them. Diagrams take single modules in the bottom row, and one module stays empty beside the title.
+
+On Thursday you change the facade colour. The render was placed linked, so you re-export it, run Update All Modified Content, and the board updates. You embed everything, save a PDF, print at A3, find the plan captions are 8 pt, set them to 10 pt, and plot.
+
+## The mistakes that ruin prints, and the fixes
+
+- The canvas was made at 72 ppi. Text and drawings come out the wrong size. Fix: check Image > Image Size shows 594 × 841 mm at your chosen ppi before you place anything.
+
+- Soft, blurry renders. A small image was stretched to fill a big box. Fix: re-export it at the pixel width the box needs.
+
+- Plans no longer at 1:100 or 1:200. Resize Image During Place shrank them, or someone scaled them to fit. Fix: re-place at 100% and measure the scale bar.
+
+- Hairlines vanish on the plot. A 0.1 mm line is less than one pixel at 200 ppi. Fix: keep the thinnest lines at about 0.15 to 0.2 mm, or place drawings as vector PDFs.
+
+- Colours print dull or dark. Screens are brighter than paper. Fix: soft-proof, lighten dark renders a little, and ask for a test strip.
+
+- Images missing at the print shop. Linked files weren't embedded. Fix: send a PDF, not the .psd.
+
+If you have the drawings but not the time to compose them, Archi Studio, our tool, places your own drawings on an A1 board and gives you the files as PDF, PowerPoint and InDesign to keep editing. The checks above still apply to whatever you print.
+
+Your next step: make the preset and the guide layout now, before the drawings are finished, and place drafts as linked smart objects. For arrangements to try on that grid, see eight A1 sheet layout ideas.
+
+## Questions students ask
+
+### What resolution should an A1 board be in Photoshop?
+
+Between 150 and 300 pixels per inch at the real size of 594 × 841 mm. 200 ppi is a sensible middle for most studio boards, giving 4677 × 6622 pixels in portrait. Use 300 ppi if the board has fine linework or small text that people will read up close, and your computer can handle the file.
+
+### Should I use RGB or CMYK for an architecture board?
+
+Work in RGB unless your print shop asks for CMYK, because many large-format printers convert RGB files themselves. Use View, Proof Setup and Proof Colors to preview how colours will shift on paper. Bright greens and blues usually change the most.
+
+### Is Photoshop or InDesign better for architecture boards?
+
+Photoshop suits image-heavy boards with renders, collages and rendered plans. InDesign suits boards with a lot of text and CAD linework, because it keeps type and placed PDFs as vectors and its files stay small. Many students render drawings in Photoshop and assemble the board in InDesign.
+
+### How do I keep my plans to scale in Photoshop?
+
+Export the plan from CAD as a PDF at the scale you want, turn off Resize Image During Place in the General preferences, and place the PDF with File, Place Embedded. Check that the transform reads 100% and measure the scale bar with the Ruler tool. Never stretch a plan to fill a box.
 
 
 ---

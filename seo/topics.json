@@ -4,10 +4,12 @@
   {
    "query": "how to make an architecture presentation board in photoshop",
    "cluster": "boards",
-   "status": "pending",
+   "status": "done",
    "priority": 3,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "slug": "how-to-make-an-architecture-presentation-board-in-photoshop",
+   "published": "2026-12-19"
   },
   {
    "query": "how to make an architecture presentation board in indesign",
@@ -568,6 +570,62 @@
    "priority": 2,
    "source": "seed",
    "added": "2026-12-18"
+  },
+  {
+   "query": "how to render architecture plan in photoshop",
+   "cluster": "drawings",
+   "status": "pending",
+   "priority": 2,
+   "source": "signals",
+   "added": "2026-12-19"
+  },
+  {
+   "query": "architecture sheet numbering standards",
+   "cluster": "studio-skills",
+   "status": "pending",
+   "priority": 2,
+   "source": "signals",
+   "added": "2026-12-19"
+  },
+  {
+   "query": "architecture portfolio table of contents",
+   "cluster": "portfolio-career",
+   "status": "pending",
+   "priority": 2,
+   "source": "signals",
+   "added": "2026-12-19"
+  },
+  {
+   "query": "architecture portfolio website examples",
+   "cluster": "portfolio-career",
+   "status": "pending",
+   "priority": 2,
+   "source": "signals",
+   "added": "2026-12-19"
+  },
+  {
+   "query": "how to render architecture with ai",
+   "cluster": "software-ai",
+   "status": "pending",
+   "priority": 2,
+   "source": "signals",
+   "added": "2026-12-19"
+  },
+  {
+   "query": "architecture site analysis symbols",
+   "cluster": "diagrams",
+   "status": "pending",
+   "priority": 2,
+   "source": "signals",
+   "added": "2026-12-19"
+  },
+  {
+   "query": "architecture jury outfit what to wear",
+   "cluster": "juries-thesis",
+   "status": "pending",
+   "priority": 2,
+   "source": "signals",
+   "added": "2026-12-19"
   }
  ],
  "refreshed": {}
