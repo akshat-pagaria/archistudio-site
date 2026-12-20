@@ -70,10 +70,12 @@
   {
    "query": "how to print an a1 architecture sheet",
    "cluster": "boards",
-   "status": "pending",
+   "status": "done",
    "priority": 3,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "slug": "how-to-print-an-a1-architecture-sheet",
+   "published": "2026-12-19"
   },
   {
    "query": "what dpi for architecture presentation boards",
@@ -621,6 +623,46 @@
   },
   {
    "query": "architecture jury outfit what to wear",
+   "cluster": "juries-thesis",
+   "status": "pending",
+   "priority": 2,
+   "source": "signals",
+   "added": "2026-12-19"
+  },
+  {
+   "query": "architecture presentation board template free download",
+   "cluster": "boards",
+   "status": "pending",
+   "priority": 2,
+   "source": "signals",
+   "added": "2026-12-19"
+  },
+  {
+   "query": "architecture jury sheet template",
+   "cluster": "boards",
+   "status": "pending",
+   "priority": 2,
+   "source": "signals",
+   "added": "2026-12-19"
+  },
+  {
+   "query": "architecture sheet numbering and naming conventions",
+   "cluster": "studio-skills",
+   "status": "pending",
+   "priority": 2,
+   "source": "signals",
+   "added": "2026-12-19"
+  },
+  {
+   "query": "architecture portfolio template indesign",
+   "cluster": "portfolio-career",
+   "status": "pending",
+   "priority": 2,
+   "source": "signals",
+   "added": "2026-12-19"
+  },
+  {
+   "query": "what to wear to an architecture jury",
    "cluster": "juries-thesis",
    "status": "pending",
    "priority": 2,

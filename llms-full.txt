@@ -502,7 +502,7 @@ Before sending:
 - Ask the shop about their margins, paper and any colour settings they prefer.
 - Keep copies of the final PDFs on a USB stick and in cloud storage.
 
-Check the plots when you collect them, while there is still time to reprint.
+Check the plots when you collect them, while there is still time to reprint. For bleed, colour mode, paper and print settings, see how to print an A1 architecture sheet.
 
 ## Day 2, afternoon: rehearse
 
@@ -1808,7 +1808,7 @@ Choose the orientation from your drawings, not from habit. A long site section, 
 
 Set the margin first. Around 20 to 25 mm on every side is a sensible start for A1. Some people leave a slightly deeper margin at the bottom so the content doesn't look as if it is sliding off the sheet. Everything goes inside the margin, including the title, your name and the project number.
 
-The margin isn't wasted paper. When your board is pinned next to twenty others, a clean, even border is what makes it look finished. Ask your print shop about the plotter's unprintable edge too; some machines clip a few millimetres, and you don't want to find that out on the morning of the jury.
+The margin isn't wasted paper. When your board is pinned next to twenty others, a clean, even border is what makes it look finished. Ask your print shop about the plotter's unprintable edge too; some machines clip a few millimetres, and you don't want to find that out on the morning of the jury. Our guide on printing an A1 architecture sheet covers margins, bleed and plotting at actual size.
 
 ## Pick a column grid you will actually use
 
@@ -2188,7 +2188,7 @@ Stay in RGB unless your print shop asks for CMYK. Many large-format print shops 
 
 ## Step 6: Export a print-ready PDF
 
-Keep the layered file, and send the print shop a flattened PDF made from a copy.
+Keep the layered file, and send the print shop a flattened PDF made from a copy. Paper, bleed and print settings are covered in how to print an A1 architecture sheet.
 
 - File > Save a Copy, Format: Photoshop PDF.
 
@@ -2570,6 +2570,146 @@ For a design studio board, usually four to six: a context map, movement, sun and
 ### Can I use Google Maps images in my site analysis?
 
 It is safer to redraw your base map. Map screenshots are usually covered by the provider's terms. OpenStreetMap data is free to use with the credit "© OpenStreetMap contributors", and a redrawn base map also lets you control what it shows.
+
+
+---
+
+Source: https://archistudioai.com/guides/how-to-print-an-a1-architecture-sheet/
+Updated: 2026-12-19
+
+# How to print an A1 architecture sheet: PDF, bleed, colour, paper and proofing
+
+To print an A1 architecture sheet, export a PDF at exactly 594 × 841 mm with fonts and images embedded, check it at 100% zoom, print an A3 proof, then ask the print shop to plot it at actual size (never "fit to page") on the paper you choose. Add a 3 mm bleed only if colour or images run to the edge of the sheet, and stay in RGB unless the shop asks for CMYK.
+
+By Akshat Pagaria, architect · Updated 19 December 2026
+
+## Step 1: Export a PDF at the real A1 size
+
+Send the print shop a PDF whose page is 594 × 841 mm (portrait) or 841 × 594 mm (landscape), not your working file. A PDF carries its own fonts and images and fixes the physical size, so nobody at the counter has to guess.
+
+- InDesign: File > Export, Format: Adobe PDF (Print). Pick the preset your shop recommends, or High Quality Print if they have no preference. On the General tab, tick View PDF after Exporting.
+
+- Photoshop: File > Save a Copy, Format: Photoshop PDF, preset High Quality Print, and untick Preserve Photoshop Editing Capabilities to keep the file small. The Photoshop board guide covers the canvas set-up that has to come first.
+
+- Illustrator, Affinity, PowerPoint or a CAD layout: export or save as PDF, not Print to PDF through a desktop printer driver. A printer driver may only offer office paper sizes and quietly shrink the board to fit.
+
+- Open the PDF in Acrobat or another reader and check the page size (in Acrobat, File > Properties shows it). If it says A4, Letter or 210 × 297, go back and fix the document size.
+
+If the brief asks for 24 × 36 inches rather than A1, the shape is different and the board needs re-laying, not stretching; see A1, A0 and 24 × 36 sheet sizes compared.
+
+## Step 2: Decide on bleed and margins
+
+Most student boards need no bleed at all, because they keep a white margin all round. Bleed is extra artwork beyond the trim edge, so that when the sheet is cut there is no thin white line where a colour or image should meet the edge.
+
+- White border all round (the usual case): export at 594 × 841 mm with no bleed. Keep a margin of about 20 to 25 mm, and ask the shop about the plotter's unprintable edge; many plotters cannot print right to the edge of the paper.
+
+- An image or a colour band touching the edge: extend it 3 mm past the trim on those sides. Adobe gives 3 mm as the typical bleed, set in File > Document Setup > Bleed and Slug, and some shops ask for more. When you export, open the Marks and Bleeds tab and tick Crop Marks and Use Document Bleed Settings. The shop prints on a slightly bigger sheet and trims to A1.
+
+A1 fits on the plotter rolls print shops commonly stock: its short side, 594 mm, is just under a 24 inch (610 mm) roll, and its long side, 841 mm, fits across a 36 inch (914 mm) roll. A bleed of 3 mm on each side still fits on a 24 inch roll, but crop marks may not; ask before you add them.
+
+## Step 3: Get the colour mode right
+
+Keep the board in RGB unless your print shop asks for CMYK. Many large-format shops take RGB files and convert them on their own printer, and converting yourself without knowing their printer can dull colours twice. Ask one question at the counter: "RGB or CMYK, and do you have a profile you want me to use?"
+
+To see roughly how colours will shift on paper, use soft proofing. In Photoshop, View > Proof Setup > Working CMYK, then toggle View > Proof Colors. Bright greens, saturated blues and glowing sky gradients change the most. Paper is never as bright as a backlit screen, so dark renders often print muddy. Lift the shadows slightly before you export.
+
+## Step 4: Choose the paper
+
+Choose the paper by what is on the board: plain bond for linework, coated matte for renders and colour, and photo paper only when the brief or the jury needs a glossy finish. Ask the shop what they actually stock; names vary from shop to shop.
+
+Common plotter papers for an A1 architecture board
+
+| Paper | Good for | Watch out for
+
+| Plain bond | Line drawings, check prints, boards that are mostly white | Ink soaks in, so large dark areas and renders look flat and can ripple
+
+| Coated matte | Most presentation boards: renders, colour plans, diagrams | Costs more than bond; still curls if rolled tightly overnight
+
+| Satin or photo paper | Image-led boards, competition panels, final reviews | Glare under gallery lights; scratches and fingerprints show
+
+| Mounted on foam board | Boards that stand on an easel or must stay flat | Takes extra time; hard to fix a mistake once mounted
+
+## Step 5: Proof at A3 before you plot
+
+An A3 print is exactly half of A1 in each direction, so it shows the whole board cheaply and catches most problems before the expensive plot. Print the PDF at A3 using Fit, pin it up, step back two metres, and check what you see first, whether the captions can be read up close, and whether anything is missing.
+
+Remember that the A3 proof is at half scale: a plan at 1:100 on the board measures as 1:200 on the proof. Graphic scale bars stay true; written scales do not.
+
+For line weights, also look at one area at full size, either on screen at 100% zoom or as an A3 crop printed at Actual Size. A 0.1 mm line that looks crisp on a monitor can vanish on a plot. Keep the thinnest lines at about 0.15 to 0.2 mm.
+
+## Step 6: Print at actual size
+
+When the board is plotted, the print scaling must be Actual Size, or 100%. In the Acrobat print dialog, Page Sizing & Handling offers Fit, Actual Size, Shrink Oversize Pages and Custom Scale; only Actual Size prints the board without resizing it. "Fit" shrinks the board to the printable area, so it comes out a few percent small and every drawing is slightly off scale.
+
+On a school plotter, select the A1 paper size or roll in the dialog itself. At a shop, write "A1, actual size, no scaling, [paper]" on the order. When you collect it, measure a scale bar with a ruler before you leave.
+
+## Worked example: a community centre on landscape A1
+
+Say your board is a community centre on landscape A1, built in InDesign, with a 25 mm white margin, except for a terracotta band behind the title that runs off the left edge. You set a 3 mm bleed in Document Setup and stretch the band 3 mm past the edge.
+
+You export with High Quality Print, tick Crop Marks and Use Document Bleed Settings, and check the PDF: 841 × 594 mm trim, the band running into the bleed, fonts embedded. The A3 proof shows two problems. The captions under the 1:200 site plan, set at 8 pt, can barely be read on the proof; you raise them to 10 pt. And the dusk render has gone almost black; you lift the shadows and export again.
+
+At the shop you ask for RGB, coated matte, actual size, trimmed to the crop marks. You measure the 10 m scale bar under the plan before paying: 50 mm, as it should be at 1:200.
+
+## When it goes wrong: causes and fixes
+
+- The board came out smaller than A1, with a white edge all round. It was printed with Fit or Shrink Oversize Pages. Reprint at Actual Size.
+
+- A thin white line where the colour should reach the edge. No bleed, or bleed set in the document but not ticked on export. Add 3 mm and tick Use Document Bleed Settings.
+
+- Text replaced by a different font. Fonts weren't embedded. Export a PDF with a print preset and check File > Properties > Fonts.
+
+- An image missing or low resolution. A linked file wasn't found, or a small image was stretched. Relink or embed, and re-export images at the size the frame needs.
+
+- Colours dull or dark. Screen brightness, or an unplanned CMYK conversion. Soft-proof, lighten the shadows, and ask the shop which mode they want.
+
+- Hairlines missing. Lines were thinner than the plotter can draw. Thicken the thinnest pen weights and re-export.
+
+## Pre-print checklist
+
+- PDF page is 594 × 841 mm (or 841 × 594 mm), plus bleed only if something runs to the edge.
+
+- Fonts embedded; all images present and sharp at 100% zoom.
+
+- Colour mode agreed with the shop; dark renders lightened after soft-proofing.
+
+- Thinnest lines at about 0.15 mm or more; every plan and section has a scale bar.
+
+- A3 proof printed, read from two metres and corrected.
+
+- Paper chosen, the same for every board in the set.
+
+- File named clearly, for example Surname_CommunityCentre_A1_board1.pdf, with copies on a USB stick and in cloud storage.
+
+- Order says "actual size, no scaling"; a scale bar measured on collection.
+
+Plot the day before the jury, not the morning of it: print shops near architecture schools are busiest before reviews, and a wrong plot needs time to redo. The 48-hour jury plan builds that time in.
+
+If you have the drawings but the board itself isn't composed yet, Archi Studio, our tool, sets your own drawings on an A1 board and gives you the files as PDF, PowerPoint and InDesign. It doesn't print or plot, so every check above still applies before you go to the shop.
+
+Your next step: open your board's PDF, check the page size, and print an A3 proof. Fix what it shows tonight, and plot tomorrow.
+
+## Questions students ask
+
+### Do I need bleed for an A1 architecture board?
+
+Only if an image or a colour runs to the edge of the sheet. Boards with a white margin all round need no bleed. If something does touch the edge, extend it 3 mm past the trim and export with crop marks, unless your shop asks for a different amount.
+
+### Should an A1 board be printed in RGB or CMYK?
+
+Send RGB unless your print shop asks for CMYK, because many large-format printers convert RGB files themselves. Ask the shop which they prefer. Soft-proof in Photoshop first to see which colours will shift, usually bright greens and blues.
+
+### How do I print an A1 PDF to scale?
+
+Print it at Actual Size, or 100%, never Fit or Shrink Oversize Pages, and select the A1 paper size or roll in the print dialog itself. Check that the PDF page is 594 × 841 mm before printing. Measure a scale bar on the finished print to confirm.
+
+### What paper is best for an architecture presentation board?
+
+Coated matte paper suits most boards with renders and colour, because the ink sits on the surface instead of soaking in. Plain bond is fine for line drawings and check prints. Use the same paper for every board in a set.
+
+### Can I print an A1 sheet on an A3 or A4 printer?
+
+Yes, at reduced size or in tiles. Printing at A3 with Fit gives a half-size proof, where every drawing is at half its scale. Tiling, with the Poster option in Acrobat's print dialog, splits the board over several sheets that you trim and join, which is fine for checking but rarely clean enough for a jury.
 
 
 ---
