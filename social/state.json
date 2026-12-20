@@ -17,6 +17,23 @@
     }
    },
    "run": "https://github.com/akshatpagariya909-svg/archistudio-site/actions/runs/50505962264"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "value",
+   "topic_key": "guide:how-to-print-an-a1-architecture-sheet",
+   "title": "Printing an A1 board: 7 checks before the print shop",
+   "hook": "\"Fit to page\" puts every drawing on your A1 *off scale*.",
+   "slides": 9,
+   "platforms": {
+    "x": {
+     "made": "browser",
+     "images": 4,
+     "ai_images": false,
+     "run_id": "50645310019"
+    }
+   },
+   "run": "https://github.com/akshatpagariya909-svg/archistudio-site/actions/runs/50645310019"
   }
  ]
 }
