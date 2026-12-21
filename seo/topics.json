@@ -14,10 +14,12 @@
   {
    "query": "how to make an architecture presentation board in indesign",
    "cluster": "boards",
-   "status": "pending",
+   "status": "done",
    "priority": 3,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "slug": "how-to-make-an-architecture-presentation-board-in-indesign",
+   "published": "2026-12-21"
   },
   {
    "query": "how to make an architecture presentation board in illustrator",
@@ -668,6 +670,22 @@
    "priority": 2,
    "source": "signals",
    "added": "2026-12-19"
+  },
+  {
+   "query": "architecture sheet template free download a1",
+   "cluster": "boards",
+   "status": "pending",
+   "priority": 2,
+   "source": "signals",
+   "added": "2026-12-21"
+  },
+  {
+   "query": "architecture thesis book template",
+   "cluster": "juries-thesis",
+   "status": "pending",
+   "priority": 2,
+   "source": "signals",
+   "added": "2026-12-21"
   }
  ],
  "refreshed": {}

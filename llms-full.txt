@@ -1819,7 +1819,7 @@ Divide the area inside the margins into columns, with a gutter (a small gap) bet
 
 Then add rows. Divide the usable height into equal bands with the same gutter, and you have a modular grid: a set of boxes that every drawing, diagram and block of text snaps to. A drawing can span one module or six, but its edges land on grid lines. Not every module needs filling.
 
-Most layout software (InDesign, Illustrator, Affinity Publisher, even PowerPoint with guides) can draw columns and rows for you. Set them once, lock them, and stop thinking about them. If you work in Photoshop, see how to make an architecture presentation board in Photoshop.
+Most layout software (InDesign, Illustrator, Affinity Publisher, even PowerPoint with guides) can draw columns and rows for you. Set them once, lock them, and stop thinking about them. If you work in Photoshop, see how to make an architecture presentation board in Photoshop. In InDesign, follow how to make an architecture presentation board in InDesign.
 
 ## Decide the reading order before the sizes
 
@@ -2091,6 +2091,148 @@ Yes to group work, as long as you state clearly what you did yourself. Non-archi
 ### Should my architecture portfolio be a PDF or printed?
 
 Send a PDF unless the school or firm asks otherwise, kept within its file size limit and designed to read well on a screen. A printed copy is useful to take to an interview, where you can talk the reader through it.
+
+
+---
+
+Source: https://archistudioai.com/guides/how-to-make-an-architecture-presentation-board-in-indesign/
+Updated: 2026-12-21
+
+# How to make an architecture presentation board in InDesign: A1 setup to PDF
+
+To make an architecture presentation board in InDesign, create a 594 × 841 mm print document with margins, columns and bleed set in the New Document dialog, put the grid and title strip on a parent page, place every drawing with File > Place so it stays linked at its true scale, and set all text with paragraph styles. Then run the Preflight panel, package the file, and export an Adobe PDF (Print) at full size.
+
+By Akshat Pagaria, architect · Updated 21 December 2026
+
+## Why build an architecture board in InDesign?
+
+InDesign is the right tool when a board mixes CAD linework, renders and text. It keeps type and placed PDFs as vectors, and it links images instead of copying them in, so the file stays small and updates when you re-export a drawing. You don't edit pixels in it: retouch in Photoshop (or see making a board in Photoshop if the board is mostly images), then assemble in InDesign.
+
+## Step 1: Set up an A1 document with margins and bleed
+
+Set the real sheet size, the grid and the bleed in one dialog before you place anything, because changing them later shifts every frame.
+
+- File > New > Document, and choose the Print tab.
+
+- Units: Millimetres. Width 594 mm, Height 841 mm for portrait (841 × 594 for landscape). Check the brief first; some schools ask for 24 × 36 inches, which is a different shape.
+
+- Pages: one per board in the set, so all boards share styles and grids. Untick Facing Pages; boards are separate sheets, not a book.
+
+- Columns: 4 for portrait (6 for landscape), Column Gutter 10 mm.
+
+- Margins: 25 mm on all four sides.
+
+- Expand Bleed and Slug. Enter 3 mm only if colour or an image will run off the edge; for a white border all round, leave it at 0. You can change it later in File > Document Setup (Adobe's bleed tutorial shows both places).
+
+- Click Create.
+
+## Step 2: Build the grid and title strip on a parent page
+
+Anything that repeats on every board goes on the parent page (called the master page before InDesign 2022), so you draw it once and every sheet follows.
+
+- Open Window > Pages and double-click A-Parent at the top of the panel.
+
+- Layout > Create Guides. Rows: Number 6, Gutter 10 mm. Columns: 0, because the document already has them. Fit Guides to: Margins. Tick Preview, then OK. On portrait A1 you now have a modular grid of boxes about 128 mm wide.
+
+- Draw the title strip along the top or bottom: project title, your name, studio, board number. For the number, use Type > Insert Special Character > Markers > Current Page Number, so board 1 of 3 numbers itself.
+
+- View > Grids & Guides > Lock Guides, and make sure Snap to Guides is ticked in the same menu.
+
+On a board page, parent items are locked; Ctrl+Shift+click one (Cmd+Shift+click on a Mac) to override it on that board only. Why these grid numbers work, and how to choose a reading order and a hero image, is in how to lay out an A1 architecture board.
+
+## Step 3: Place linked drawings at true scale
+
+Bring every drawing in with File > Place (Ctrl+D or Cmd+D), never by copying and pasting. A placed file stays linked to the original, and the Links panel can report its resolution; a pasted image can do neither.
+
+What to export before placing, by drawing type
+
+| Drawing | Export it as | Check after placing
+
+| Plans, sections, elevations | Vector PDF from CAD or Revit, at the board scale | Scale reads 100% in the Control panel; scale bar measures true
+
+| Renders and photos | PSD, TIFF or high-quality JPG, big enough for the frame | Effective PPI in the Links panel is at least 150
+
+| Diagrams | PDF or AI from Illustrator | Line weights still match the drawings beside them
+
+- Plans at scale: export the plan as a PDF at 1:100 or 1:200, tick Show Import Options in the Place dialog, and choose Crop to: Art or Trim so the frame hugs the drawing. Click once on the page instead of dragging a box; a single click places it at 100%. Then never resize it to fit.
+
+- Renders in frames: draw a frame on the grid, place the render into it, and use Object > Fitting > Fill Frame Proportionally. Double-click to move the image inside the frame.
+
+- Updating: when you re-export a render under the same name, the Links panel (Window > Links) shows a warning triangle. Select it and choose Update Link. To see the real quality on screen, use View > Display Performance > High Quality Display.
+
+Effective PPI is the image's resolution at its placed size: enlarging a render lowers it, and below about 150 an A1 print looks soft.
+
+## Step 4: Set text with paragraph and character styles
+
+Paragraph styles make every caption and heading on every board identical, and let you change them all at once. Open Window > Styles > Paragraph Styles, click Create New Style, and double-click it to set the font, size and spacing under Basic Character Formats. A set that works on A1:
+
+- Title: about 60 to 72 pt, bold.
+
+- Heading: 24 pt, bold.
+
+- Body: 14 pt, left aligned, Hyphenation unticked.
+
+- Caption: 10 pt, never smaller.
+
+Use character styles (Window > Styles > Character Styles) for small changes inside a paragraph, such as a bold first word in each caption. Keep to one type family; fonts and colours for presentation boards explains how to choose it and why four sizes are enough.
+
+## Step 5: Preflight, package and export the PDF
+
+Preflight catches missing links, missing fonts and overset text before the print shop does. Check the Preflight dot at the bottom of the document window: green is clean, red has errors.
+
+- Window > Output > Preflight. Click each error, then the page number, to jump to it. Overset text shows as a red plus on the frame; enlarge the frame or cut words.
+
+- From the Preflight panel menu choose Define Profiles, add a profile, and under Images and Objects tick Image Resolution with a minimum of 150 for colour images. Select it as the profile, and low-resolution renders show as errors.
+
+- File > Package collects the InDesign file, its linked images and fonts into one folder. Do this before you move to a lab or plotting computer.
+
+- File > Export, Format: Adobe PDF (Print). Use the preset your print shop recommends, or High Quality Print if they have none. Under Marks and Bleeds, tick Crop Marks and Use Document Bleed Settings only if you set a bleed.
+
+- Open the PDF, check the page is 594 × 841 mm, and print an A3 proof.
+
+Adobe's document checklist shows these checks with screenshots. For paper, colour mode and plotting at actual size, see how to print an A1 architecture sheet.
+
+## Worked example: a library on landscape A1
+
+Say your project is a neighbourhood library, 36 × 24 m, with two landscape boards due on Monday. You create one document with two pages, 841 × 594 mm, 6 columns, 10 mm gutters and 25 mm margins, and no bleed. On the parent page you add 4 rows. That gives modules about 124 mm wide and 129 mm tall.
+
+The hero render spans three columns and two rows: about 391 × 267 mm. Your 3000 pixel render placed there shows an effective PPI of about 195 in the Links panel, which is fine. The ground floor plan comes from CAD as a PDF at 1:200, so 36 m becomes 180 mm and 24 m becomes 120 mm; one click places it at 100%, two columns wide and one row tall. The long section, also 1:200, sits under it.
+
+On Sunday your tutor asks for a change at the entrance. You re-export the plan PDF under the same name and click Update Link. Preflight flags an overset caption and a site photo at 96 PPI. You trim the caption, swap in a larger photo, package, export and proof at A3.
+
+## Common mistakes, and the fixes
+
+- The document is A4 or Letter. A default preset was used. Fix: File > Document Setup, 594 × 841 mm, before placing anything.
+
+- Plans off scale. The frame was dragged to fit a box. Fix: select the plan, set the scale to 100% in the Control panel and re-measure the scale bar.
+
+- Images missing at the print shop. Only the .indd file was sent. Fix: send the PDF, and use File > Package for anyone who needs the working file.
+
+- Captions all slightly different. Text was formatted by hand. Fix: apply the paragraph styles, then Clear Overrides in the Paragraph Styles panel.
+
+- A thin white line at the edge. Colour stopped at the trim. Fix: add 3 mm bleed, extend the colour to the red bleed guide, and tick Use Document Bleed Settings on export.
+
+If you have the drawings but not the time to lay them out, Archi Studio, our tool, sets your own drawings on an A1 board and gives you the files as PDF, PowerPoint and InDesign, so you can open the layout and carry on with the steps above. Check every drawing, label and scale bar before you print.
+
+Your next step: make the document and parent page tonight, even if the drawings aren't finished, and place drafts as links. When the final drawings land, update the links, preflight, and export.
+
+## Questions students ask
+
+### What size should an A1 board be in InDesign?
+
+Set the document to 594 × 841 mm for portrait or 841 × 594 mm for landscape, using the Print tab of the New Document dialog with units in millimetres. Add a 3 mm bleed only if colour or an image runs to the edge of the sheet. Check the exported PDF page size before printing.
+
+### Should I use InDesign or Photoshop for an architecture board?
+
+Use InDesign when the board has CAD linework and a fair amount of text, because it keeps both as vectors and links images instead of embedding them. Use Photoshop for image-heavy boards and for rendering and retouching. Many students prepare images in Photoshop and assemble the board in InDesign.
+
+### How do I keep plans to scale in InDesign?
+
+Export the plan from CAD as a PDF at the board scale, such as 1:100 or 1:200. Place it with File, Place and click once on the page rather than dragging a frame, so it comes in at 100%. Never resize it afterwards, and measure the scale bar on the printed board.
+
+### Which PDF preset should I use for printing an A1 board?
+
+Use the preset your print shop recommends. If they have none, High Quality Print is a sensible default for large-format plotting. Tick crop marks and document bleed only if your board has bleed, and open the PDF to check its size before sending it.
 
 
 ---
