@@ -2,21 +2,21 @@
 
 Times are India time (IST). Day 1 follows the plan in `series.md` (1 pm, 5 pm, 9 pm US Eastern).
 
-| Reel | X @archistudioai | Facebook page (Archi Studio) | Instagram |
+| Reel | X @archistudioai | Facebook page (Archi Studio) | Instagram @archistudio.ai |
 |---|---|---|---|
 | 01 The model took three weeks | Posted 19 Dec, 8:48 pm | Posted 19 Dec, 8:49 pm | Not posted: @archistudioai still suspended (appeal) |
-| 02 Six drawings, zero layout | Scheduled 20 Dec, 3:30 am | Scheduled 20 Dec, 3:30 am | Not posted |
-| 03 What jurors look for | Scheduled 20 Dec, 7:30 am (X "Made with AI" label on) | Scheduled 20 Dec, 7:30 am | Not posted |
-| 04 FAQ: what do I upload? | Scheduled 20 Dec, 11:30 pm | Scheduled 20 Dec, 11:30 pm | Not posted |
-| 05 Stop redrawing your hero view | Scheduled 21 Dec, 3:30 am | Scheduled 21 Dec, 3:30 am | Not posted |
-| 07 Pencil sketch to hero view | Scheduled 21 Dec, 7:30 am | Scheduled 21 Dec, 7:30 am | Not posted |
-| 08 48 hours to jury | Scheduled 21 Dec, 11:30 pm | Scheduled 21 Dec, 11:30 pm | Not posted |
-| 09 FAQ: can I edit it after? | Scheduled 22 Dec, 3:30 am | Scheduled 22 Dec, 3:30 am | Not posted |
-| 10 Spend the hours on the model | Scheduled 22 Dec, 7:30 am | Scheduled 22 Dec, 7:30 am | Not posted |
-| 11 Why aren't you panicking? | Scheduled 22 Dec, 11:30 pm | Scheduled 22 Dec, 11:30 pm | Not posted |
-| 12 Fonts and colours for boards | Scheduled 23 Dec, 3:30 am | Scheduled 23 Dec, 3:30 am | Not posted |
-| 13 FAQ: is it allowed? | Scheduled 23 Dec, 7:30 am | Scheduled 23 Dec, 7:30 am | Not posted |
-| 14 What architecture students watched most | Scheduled 23 Dec, 11:30 pm | Scheduled 23 Dec, 11:30 pm | Not posted |
+| 02 Six drawings, zero layout | Scheduled 20 Dec, 3:30 am | Scheduled 20 Dec, 3:30 am | Scheduled 22 Dec, 11:30 pm |
+| 03 What jurors look for | Scheduled 20 Dec, 7:30 am (X "Made with AI" label on) | Scheduled 20 Dec, 7:30 am | Scheduled 23 Dec, 3:30 am |
+| 04 FAQ: what do I upload? | Scheduled 20 Dec, 11:30 pm | Scheduled 20 Dec, 11:30 pm | Scheduled 23 Dec, 7:30 am |
+| 05 Stop redrawing your hero view | Scheduled 21 Dec, 3:30 am | Scheduled 21 Dec, 3:30 am | Scheduled 23 Dec, 11:30 pm |
+| 07 Pencil sketch to hero view | Scheduled 21 Dec, 7:30 am | Scheduled 21 Dec, 7:30 am | Scheduled 24 Dec, 3:30 am |
+| 08 48 hours to jury | Scheduled 21 Dec, 11:30 pm | Scheduled 21 Dec, 11:30 pm | Scheduled 24 Dec, 7:30 am |
+| 09 FAQ: can I edit it after? | Scheduled 22 Dec, 3:30 am | Scheduled 22 Dec, 3:30 am | Scheduled 24 Dec, 11:30 pm |
+| 10 Spend the hours on the model | Scheduled 22 Dec, 7:30 am | Scheduled 22 Dec, 7:30 am | Scheduled 25 Dec, 3:30 am |
+| 11 Why aren't you panicking? | Scheduled 22 Dec, 11:30 pm | Scheduled 22 Dec, 11:30 pm | Scheduled 25 Dec, 7:30 am |
+| 12 Fonts and colours for boards | Scheduled 23 Dec, 3:30 am | Scheduled 23 Dec, 3:30 am | Scheduled 25 Dec, 11:30 pm |
+| 13 FAQ: is it allowed? | Scheduled 23 Dec, 7:30 am | Scheduled 23 Dec, 7:30 am | Scheduled 26 Dec, 3:30 am |
+| 14 What architecture students watched most | Scheduled 23 Dec, 11:30 pm | Scheduled 23 Dec, 11:30 pm | Scheduled 26 Dec, 7:30 am |
 | 06 Why I built Archi Studio (founder) | Not posting (owner's decision, 19 Dec) | Not posting | Not posting |
 
 How: X's own composer (Schedule button); Facebook via Meta Business Suite, Create Reel, with Archi Studio picked in
@@ -32,3 +32,9 @@ Facebook Planner (20-23 Dec, three a day).
 Instagram (20 Dec): the old @archistudioai is disabled. The owner made a new account, **@archistudio.ai**, on their
 own email and set it up with Claude (name Archi Studio, bio, star logo). The website link still has to be added in
 the Instagram phone app (the web page can't set it). Nothing is posted there yet.
+
+Instagram schedule (owner OK 21 Dec): @archistudio.ai was made a professional account and connected to the Archi
+Studio Facebook page (owner did this in the phone app). The 12 Reels above are scheduled in Business Suite with
+"Post to" set to Instagram only, one day behind X and Facebook, three a day from 22 Dec 11:30 pm to 26 Dec 7:30 am IST.
+Business Suite has no Instagram "AI label" switch, so the AI disclosure is in every caption and on each end card.
+Reel 01 is not scheduled on Instagram (not asked). Checked in the Planner: 12 Instagram posts, 22-26 Dec.
