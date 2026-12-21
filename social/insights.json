@@ -1,0 +1,52 @@
+{
+ "updated": "2026-12-21",
+ "how": "reach = IG accounts reached + FB people reached; saved = IG saves; shares = IG + FB shares. Averages per post by kind. 'top' feeds the writer.",
+ "by_kind": {
+  "value": {
+   "reach": 0.0,
+   "saved": 0.0,
+   "shares": 0.0,
+   "posts": 2
+  }
+ },
+ "top": [
+  {
+   "date": "2026-12-19",
+   "title": "Photoshop A1 board setup: canvas, grid, place, export",
+   "kind": "value",
+   "topic_key": "guide:how-to-make-an-architecture-presentation-board-in-photoshop",
+   "reach": 0,
+   "saved": 0,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Printing an A1 board: 7 checks before the print shop",
+   "kind": "value",
+   "topic_key": "guide:how-to-print-an-a1-architecture-sheet",
+   "reach": 0,
+   "saved": 0,
+   "shares": 0
+  }
+ ],
+ "posts": [
+  {
+   "date": "2026-12-19",
+   "kind": "value",
+   "topic_key": "guide:how-to-make-an-architecture-presentation-board-in-photoshop",
+   "title": "Photoshop A1 board setup: canvas, grid, place, export",
+   "saved": 0,
+   "shares": 0,
+   "reach": 0
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "value",
+   "topic_key": "guide:how-to-print-an-a1-architecture-sheet",
+   "title": "Printing an A1 board: 7 checks before the print shop",
+   "saved": 0,
+   "shares": 0,
+   "reach": 0
+  }
+ ]
+}
