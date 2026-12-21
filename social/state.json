@@ -34,6 +34,23 @@
     }
    },
    "run": "https://github.com/akshatpagariya909-svg/archistudio-site/actions/runs/50645310019"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "value",
+   "topic_key": "guide:how-to-make-an-architecture-presentation-board-in-indesign",
+   "title": "InDesign A1 board: linked drawings that survive late changes",
+   "hook": "Plan changed last night? Fix your board in *one click*.",
+   "slides": 8,
+   "platforms": {
+    "x": {
+     "made": "browser",
+     "images": 4,
+     "ai_images": false,
+     "run_id": "50884532764"
+    }
+   },
+   "run": "https://github.com/akshatpagariya909-svg/archistudio-site/actions/runs/50884532764"
   }
  ]
 }
