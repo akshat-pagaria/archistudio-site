@@ -4,7 +4,7 @@ Times are India time (IST). Day 1 follows the plan in `series.md` (1 pm, 5 pm, 9
 
 | Reel | X @archistudioai | Facebook page (Archi Studio) | Instagram @archistudio.ai |
 |---|---|---|---|
-| 01 The model took three weeks | Posted 19 Dec, 8:48 pm | Posted 19 Dec, 8:49 pm | Not posted: @archistudioai still suspended (appeal) |
+| 01 The model took three weeks | Posted 19 Dec, 8:48 pm | Posted 19 Dec, 8:49 pm | Scheduled 21 Dec, 11:30 pm |
 | 02 Six drawings, zero layout | Scheduled 20 Dec, 3:30 am | Scheduled 20 Dec, 3:30 am | Scheduled 22 Dec, 11:30 pm |
 | 03 What jurors look for | Scheduled 20 Dec, 7:30 am (X "Made with AI" label on) | Scheduled 20 Dec, 7:30 am | Scheduled 23 Dec, 3:30 am |
 | 04 FAQ: what do I upload? | Scheduled 20 Dec, 11:30 pm | Scheduled 20 Dec, 11:30 pm | Scheduled 23 Dec, 7:30 am |
@@ -37,4 +37,6 @@ Instagram schedule (owner OK 21 Dec): @archistudio.ai was made a professional ac
 Studio Facebook page (owner did this in the phone app). The 12 Reels above are scheduled in Business Suite with
 "Post to" set to Instagram only, one day behind X and Facebook, three a day from 22 Dec 11:30 pm to 26 Dec 7:30 am IST.
 Business Suite has no Instagram "AI label" switch, so the AI disclosure is in every caption and on each end card.
-Reel 01 is not scheduled on Instagram (not asked). Checked in the Planner: 12 Instagram posts, 22-26 Dec.
+Checked in the Planner: 12 Instagram posts, 22-26 Dec.
+Reel 01 added on 21 Dec (Archi Studio session's request, quoting the owner: "please decide the reels and start posting"):
+Instagram only, 21 Dec 11:30 pm IST (1 pm US East), so Instagram posting starts tonight. Checked in the Planner.
