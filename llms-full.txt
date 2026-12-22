@@ -508,7 +508,7 @@ Check the plots when you collect them, while there is still time to reprint. For
 
 Rehearse the presentation out loud, standing up, with a timer, at least twice. Start with the one-sentence idea, then walk through the board in order. If you overrun, cut, don't speed up.
 
-Then write down the five questions you'd least like to be asked, and answer each in a sentence or two. Usually you already know where the project is weak; preparing an honest answer is better than hoping nobody notices. Jury presentation tips covers handling questions.
+Then write down the five jury questions you'd least like to be asked, and answer each in a sentence or two. Usually you already know where the project is weak; preparing an honest answer is better than hoping nobody notices. Jury presentation tips covers handling questions.
 
 ## Day 2, evening: pack and sleep
 
@@ -826,7 +826,7 @@ The conversation after your talk is where most of the learning happens, and it i
 - Don't defend everything. If a juror spots a real weakness, agreeing with it and suggesting a fix shows more design maturity than arguing.
 - Ask a friend to write notes. You won't remember the useful comments afterwards, and you will be too busy listening to write.
 
-Disagreement between jurors is normal. You don't need to settle it; you need to understand both views.
+Disagreement between jurors is normal. You don't need to settle it; you need to understand both views. For sample answers by topic, see common architecture jury questions and how to answer them.
 
 ## Practise out loud, with a timer
 
@@ -862,6 +862,194 @@ Usually nothing: both are reviews of your project by tutors and invited guests. 
 ### Should I use slides or only the board?
 
 Follow what your school expects. If there is a screen, a short deck that follows the board's order helps everyone see the drawing you are talking about; see how to structure a jury deck.
+
+
+---
+
+Source: https://archistudioai.com/guides/architecture-jury-questions-and-answers/
+Updated: 2026-12-22
+
+# Common architecture jury questions and how to answer them, drawing by drawing
+
+The most common architecture jury questions are about seven things: your concept, the site, the programme, the plan and section, the structure, the climate, and access for everyone. Answer each one the same way: give the decision in one sentence, point to the drawing that shows it, then give the reason. If you don't know, say so and say how you would find out.
+
+By Akshat Pagaria, architect · Updated 22 December 2026
+
+## How do you answer any jury question?
+
+Answer in four short steps, and stop talking after the fourth.
+
+- Hear the whole question. If it is unclear, check it: "Do you mean the entrance or the whole ground floor?"
+
+- Say the decision. "The entrance is on the side lane, not the main road."
+
+- Touch the drawing. Put a finger on the exact spot in the plan or section.
+
+- Give the reason, and the cost if there was one. "It is quieter and safer for children, but it is harder to find, so the porch projects to the corner."
+
+The sample answers below come from one invented project: a two-storey, 1,200 square metre public library in a hot climate, on a corner plot with a busy road to the west, a quiet lane to the south and one old tree. Swap in your own facts; don't learn the lines.
+
+## Concept: "What is your idea, and where can I see it?"
+
+Concept questions ask you to connect one idea to real decisions. Expect these:
+
+- What is your concept in one sentence?
+
+- Where is that in the plan?
+
+- Why this form and not a simpler one?
+
+What the juror is testing: whether the idea shaped the building or was added afterwards.
+
+Sample answer: "The library is a reading room around a tree. Here on the ground floor plan, the courtyard sits where the tree already stands, and every public room opens onto it. A plain block would have been cheaper, but the tree would have gone."
+
+If you don't have an answer: don't invent a theory. Say, "The form came first and the idea became clear later. The part that shows it best is this courtyard. The east wing doesn't follow it yet."
+
+## Site: "Why is the building here, and why does it face this way?"
+
+Site questions ask what you did because of this place. Expect these:
+
+- Why is the entrance on this side?
+
+- What did your site analysis change in the design?
+
+- What happens at the boundary, and who are the neighbours?
+
+What the juror is testing: whether your analysis led to a decision or only filled a sheet.
+
+Sample answer: "The west road is loud, so the entrance is here on the south lane, where children already walk to school. You can see it on the site plan: the porch meets their route."
+
+If you don't have an answer: say what you observed and what you didn't. "I only visited in the morning, so I don't know how the lane works at night. I would go back in the evening before fixing the lighting and the gate."
+
+## Programme: "Who uses this, and why is that room there?"
+
+Programme questions check that the rooms, their sizes and their neighbours make sense for real users. Expect these:
+
+- Who is this for, and how do they move through it?
+
+- Why are these two functions next to each other?
+
+- Where are the toilets, storage and service entrance?
+
+What the juror is testing: whether you have walked through the building in your head as a visitor, and again as staff.
+
+Sample answer: "The children's room is on the ground floor beside the courtyard because it is noisy and needs to open outside. The quiet reading room is above the book stacks, not above the children."
+
+If you don't have an answer: admit the gap and place it. "I haven't drawn enough storage. It could take this bay beside the staff room, which would shorten the office."
+
+## Plan and section: "Take me through the building"
+
+Plan and section questions test whether you can read your own drawings and whether they agree. Expect these:
+
+- Where was this section cut, and why there?
+
+- What is the floor-to-floor height?
+
+- Does that stair fit?
+
+What the juror is testing: whether you know the size of things, and whether the building exists in three dimensions.
+
+Sample answer: "The floor-to-floor height is 4.2 metres. The stair has 28 risers of 150 millimetres in two equal flights, so with 300 millimetre goings each flight is 3.9 metres long. Here it is in the plan, and here in the section."
+
+If you don't have an answer: measure it in front of them. Use the scale bar, give the figure, and say if it looks wrong. Our guide to presenting plans and sections covers the cut lines and scale bars that make this easy.
+
+## Structure: "How does it stand up?"
+
+Structure questions ask you to follow the load from the roof to the ground. Expect these:
+
+- What is the structural system, and why that material?
+
+- How far does this span?
+
+- What holds up that cantilever?
+
+What the juror is testing: whether the structure was part of the design. In most studio juries they want a believable principle, not a calculation.
+
+Sample answer: "It is a reinforced concrete frame. The beams span 9 metres across the reading room, with columns every 6 metres along it. In the section, those columns continue down through the book stacks to the ground."
+
+If you don't have an answer: separate what you know from what you guessed. "The load goes from this beam to these two columns. The beam depth is my estimate, and I would check it with a structural engineer."
+
+## Climate: "What happens at three o'clock in summer?"
+
+Climate questions ask how sun, air and rain changed the building. Expect these:
+
+- Which way is north, and what does the west side do?
+
+- How is this room lit and ventilated?
+
+- Where does the rainwater go?
+
+What the juror is testing: whether the arrows on your diagram match openings in your drawings. A blue ventilation arrow passing through a solid wall is easy to spot.
+
+Sample answer: "The west side gets low afternoon sun, so I put the stair and stores there as a buffer. The reading room takes its main light from the courtyard. In the section, air can enter from the courtyard side and leave through these high windows opposite."
+
+If you don't have an answer: name the test. "I haven't checked the courtyard in midsummer. I would run a sun study for the longest day, at noon and at three, and deepen the overhang if needed."
+
+## Access and safety: "How does a wheelchair user get in?"
+
+Access questions ask whether everyone can arrive, move around and get out. Expect these:
+
+- Is the step-free route the main route or a back door?
+
+- How does someone who can't use the stair reach the upper floor?
+
+- How do people escape in a fire?
+
+What the juror is testing: whether you thought about access while designing, and whether the numbers fit.
+
+Sample answer: "The ground floor is 450 millimetres above the lane. The ramp is 1 in 12, so it is 5.4 metres long plus landings, and it arrives at the same door as the steps. The lift is here, beside the main stair."
+
+That slope is the steepest the US Access Board's ramp guide gives for a ramp run. Your own country's code may differ, so check it and say which one you used.
+
+If you don't have an answer: don't guess a regulation. "I haven't checked the escape distances against the code. The second stair is here, and that is the first thing I would test."
+
+## What do you say when you don't know or didn't design it?
+
+Say which kind of gap it is, because each one needs a different answer.
+
+| The situation | What to say
+
+| You haven't tested it | "I haven't tested that. I would check it with a larger section or a model."
+
+| You didn't design that part | "I haven't resolved the roof edge. What matters is that it stays thin. My next drawing would be a 1:20 detail."
+
+| A teammate designed it | "My teammate led that part. As I understand it, the aim was this. They can add the detail."
+
+| The juror has found a real mistake | "You're right, those two drawings disagree. The section is correct, and the plan needs changing."
+
+## Which answers go wrong, and how do you fix them?
+
+Most weak answers fail because they leave the drawings behind.
+
+- "I liked the shape." Taste gives the juror nothing to discuss. Add what the shape does: shades, frames, turns people towards something.
+
+- "My tutor told me to." It is your project. Say, "It came up in a review, I tested it, and I kept it because…"
+
+- The two-minute answer. Nerves fill silence. Stop after the reason and let the juror ask more.
+
+- Answering only the surface question. "Why no windows here?" may really be about a dark room. Answer the worry too.
+
+## How should you practise before the jury?
+
+Practise with your drawings on the wall, not with a script. Pick one question from each of the seven groups, answer it aloud in under 30 seconds, and touch the drawing that proves it. Where your hand has nowhere to go, you have found a missing drawing. The checklist of what architecture jurors look for helps you find weak spots.
+
+If your drawings are scattered across files, bring them together first. Lay out the board yourself, or use Archi Studio, our tool, which sets your own drawings on an A1 board with a matching 10–15 slide jury deck. It uses AI, so check your school's rules and every drawing, label and scale bar.
+
+Next, ask a classmate to put the seven questions to you in random order. Then rehearse the talk itself with our jury presentation tips.
+
+## Questions students ask
+
+### What questions are asked in an architecture thesis jury?
+
+Expect the usual design questions plus ones about the research: why this topic, what you found, and which design decision came from it. Prepare one clear pair, a finding and the drawing it changed. Also be ready to say what the thesis doesn't cover.
+
+### How long should an answer to a juror be?
+
+Aim for a few short sentences, usually under 30 seconds. Give the decision, point to the drawing, give the reason and stop. If the juror wants more, they will ask.
+
+### Can you disagree with a juror?
+
+Yes, if you have a reason you can show in a drawing. Say what you understood, explain what you tried and why you kept your version, and stay open to the other view. If the juror is right, agree and say what you would change.
 
 
 ---
@@ -3134,7 +3322,7 @@ Check yourself: stand three metres from a print of your board and ask a friend w
 
 Much of a jury's judgement is formed in the conversation after your talk. Jurors probe weak points on purpose, not to embarrass you but to see how you think. A student who says "you're right, the north rooms will be dark; I'd test a light well here" shows more than one who defends everything.
 
-Check yourself: write down the five questions you'd most hate to be asked and answer each one aloud in two sentences. Ask a classmate to play a tough juror for ten minutes.
+Check yourself: write down the five questions you'd most hate to be asked and answer each one aloud in two sentences. Ask a classmate to play a tough juror for ten minutes, using these common jury questions and sample answers.
 
 ## Using the checklist
 
