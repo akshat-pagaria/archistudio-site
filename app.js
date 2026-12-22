@@ -1664,7 +1664,7 @@
   /* ---------------------------------------------------------- landing page: archistudioai.com */
   function lnav() {
     return '<header class="top lnav"><a class="logo" href="#home" data-act="home"><i aria-hidden="true">✦</i>Archi Studio</a><nav class="llinks hide-phone" aria-label="Page">' +
-      [['how', 'How it works'], ['get', 'What you get'], ['pricing', 'Pricing'], ['faq', 'FAQ']].map(([id, t]) => '<a href="#' + id + '" data-act="sec" data-id="' + id + '">' + t + '</a>').join('') + '</nav><span class="spacer"></span>' +
+      [['how', 'How it works'], ['get', 'What you get'], ['pricing', 'Pricing'], ['faq', 'FAQ']].map(([id, t]) => '<a href="#' + id + '" data-act="sec" data-id="' + id + '">' + t + '</a>').join('') + '<a href="tools/">All tools</a></nav><span class="spacer"></span>' +
       '<button class="btn small on" data-act="start">' + (PAYWALL ? 'Start' : 'Start free') + '</button>' + SHAREBTN + '</header>';
   }
   const PH = (t) => '<span class="ph">[' + t + ']</span>';
@@ -1925,7 +1925,7 @@
   };
 
   /* the legal pages are real pages (terms/, privacy/, refund/), made from studio/legal/*.md */
-  const LEGALLINKS = '<a class="link" href="terms/">Terms</a> · <a class="link" href="privacy/">Privacy</a> · <a class="link" href="refund/">Refund policy</a> · <a class="link" href="pricing/">Pricing</a> · <a class="link" href="guides/">Guides</a> · <a class="link" href="about/">About</a>';
+  const LEGALLINKS = '<a class="link" href="terms/">Terms</a> · <a class="link" href="privacy/">Privacy</a> · <a class="link" href="refund/">Refund policy</a> · <a class="link" href="pricing/">Pricing</a> · <a class="link" href="guides/">Guides</a> · <a class="link" href="tools/">All tools</a> · <a class="link" href="about/">About</a>';
   const FOOTLINE = 'Archi Studio is run by Akshat Pagaria · 302, Shantinath Residency, Beawar, Rajasthan, India · hello@findgreatarchitecture.com · Payments handled by Dodo Payments, our merchant of record';
   const lfoot = () => '<footer class="lfoot wrap"><a class="logo" href="#home" data-act="home"><i aria-hidden="true">✦</i>Archi Studio</a><p>' + FOOTLINE + '</p><p class="row">' + LEGALLINKS + '</p>' +
     '' + (DEMO ? '' : '<a class="link" href="?demo=1#home">Try the demo with a sample project</a>') + '</footer>';
