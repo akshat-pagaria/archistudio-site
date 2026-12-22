@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Site analysis for architecture students · Archi Studio</title>
+<meta name="claude:search" content="The Archi Studio site analysis page: a student types an address, outlines the plot on a map, answers two questions and pays once for an argued A3 site analysis pack (sun and shadow, wind, walking, noise, views, opportunities and constraints) as PDF, SVG and DXF. Cream paper, ink outlines and hard shadows, with sample sheets at the top.">
+<meta name="description" content="Type an address, outline your plot and get an argued A3 site analysis from open map, terrain and climate data: sun and shadow, wind, walking, noise, views, opportunities and constraints. PDF, SVG and DXF.">
+<!-- Not launched: the owner removes this line at launch (and adds the page to sitemap.xml and the nav). -->
+<meta name="robots" content="noindex,nofollow">
+<!-- The API address. Empty: the same address as this page (the laptop preview). At launch: the Modal web URL. -->
+<meta name="sitepack-api" content="https://akshatpagariya909--site-analysis-web.us-east.modal.run">
+<link rel="canonical" href="https://archistudioai.com/site-analysis/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Archi Studio">
+<meta property="og:title" content="Site analysis for architecture students · Archi Studio">
+<meta property="og:description" content="Type an address, outline your plot and get an argued A3 site analysis: sun and shadow, wind, walking, noise, views, opportunities and constraints.">
+<meta property="og:url" content="https://archistudioai.com/site-analysis/">
+<meta property="og:image" content="https://archistudioai.com/site-analysis/samples/london-opportunities.webp">
+<meta name="theme-color" content="#FFF6EA">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=JetBrains+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="../app.css?v=3c2bdedf">
+<link rel="stylesheet" href="../share.css?v=641a6eaf">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="sa.css?v=11">
+<script src="../share.js?v=ba595bf9" defer></script>
+<script src="../analytics.js"></script>
+</head>
+<body data-screen="site-home">
+<header class="top lnav"><a class="logo" href="../"><i aria-hidden="true">✦</i>Archi Studio</a><span class="spacer"></span><a class="btn small ghost" href="../tools/">All tools</a><a class="btn small on" href="#make" data-act="top-start">Start</a></header>
+<main class="land">
+
+<section class="lhero wrap sa-hero">
+  <div class="lcopy">
+    <h1 class="lh1"><span class="kicker">Site analysis · for architecture students</span><span class="huge">Any address. <span class="hl">Crit-ready site analysis.</span></span></h1>
+    <p class="lede">Outline your plot and get argued A3 sheets on sun, shadow, wind, walking, noise, views and the landmarks around you. Each one ends in a design move you can defend.</p>
+    <form class="sa-heroq" id="heroq" role="search">
+      <label class="sr" for="hq">Site address</label>
+      <input id="hq" class="input" type="text" maxlength="200" autocomplete="street-address" placeholder="Type an address, or paste a map link">
+      <button type="submit" class="btn primary" data-act="hero-start">Start</button>
+    </form>
+    <ul class="sa-chips" aria-label="What you get">
+      <li class="price"><b>US$<span data-price>7.99</span></b><span>one payment</span></li>
+      <li><b>16</b><span>A3 sheets</span></li>
+      <li><b>3 min</b><span>to make</span></li>
+      <li><b>PDF</b><span>+ SVG and DXF</span></li>
+    </ul>
+  </div>
+  <figure class="sa-desk" aria-label="Three sheets from a sample pack pinned up: Doon Street, South Bank, London">
+    <button type="button" class="sa-sheet s3" data-open="london-shadows" tabindex="-1" aria-hidden="true"><img src="samples/london-shadows-sm.webp" width="640" height="453" alt=""></button>
+    <button type="button" class="sa-sheet s2" data-open="london-culture" tabindex="-1" aria-hidden="true"><img src="samples/london-culture-sm.webp" width="640" height="453" alt=""></button>
+    <button type="button" class="sa-sheet s1" data-open="london-opportunities"><img src="samples/london-opportunities.webp" width="1400" height="990" alt="Sample sheet: opportunities and constraints, South Bank, London" fetchpriority="high"></button>
+    <figcaption>Real sample · South Bank, London</figcaption>
+  </figure>
+</section>
+
+<section class="wrap sa-band" id="inside">
+  <div class="sa-head">
+    <h2 class="big">Every sheet makes a point</h2>
+    <p class="lede">A measured map, the finding in one line, and the design move it leads to. Real sheets from two sample sites: a dense London block and a Dutch village by the water.</p>
+  </div>
+  <div class="sa-viewer">
+    <div class="sa-rail" role="tablist" aria-label="Sample sheets" id="rail"></div>
+    <div class="sa-stage">
+      <button type="button" class="sa-big" id="big" data-open=""><img id="big-img" src="samples/london-opportunities.webp" width="1400" height="990" alt=""></button>
+      <div class="sa-claim">
+        <p class="kicker" id="big-k"></p>
+        <p class="sa-find" id="big-find"></p>
+        <p class="sa-move"><b id="big-mlab">Design move</b><span id="big-move"></span></p>
+      </div>
+    </div>
+  </div>
+  <div class="sa-row">
+    <a class="btn" href="samples/sample-crit-pack-london.pdf" target="_blank" rel="noopener" data-act="sample-pdf">Open the whole sample crit pack (PDF, 1 MB)</a>
+    <p class="sa-small">The full pack adds figure-ground, topography, walking times and sources. Every sheet credits its data.</p>
+  </div>
+</section>
+
+<section class="wrap sa-make" id="make">
+  <div class="sa-head">
+    <h2 class="big">Make your pack</h2>
+    <p class="lede">Five short steps. Your answers stay in this browser until you pay.</p>
+  </div>
+  <nav class="steps" aria-label="Steps" id="steps"></nav>
+
+  <div class="card sa-step" id="s-address" data-step="1">
+    <div class="field"><label for="q" class="biglabel">Where is the site?</label>
+      <p class="sa-small">Start typing and pick from the list, like a maps app. A Google Maps link or coordinates work too.</p>
+      <div class="sa-inline"><input id="q" class="input" type="text" autocomplete="street-address" maxlength="200" placeholder="Type an address, or paste a map link"><button type="button" class="btn" id="find" data-act="find">Find</button></div>
+    </div>
+    <ul class="sa-results" id="results" aria-live="polite"></ul>
+    <p class="err" id="e-address" role="alert"></p>
+  </div>
+
+  <div class="card sa-step" id="s-plot" data-step="2" hidden>
+    <div class="sa-plothead">
+      <div><p class="biglabel sa-lab">Outline the plot</p><p class="sa-small">Tap each corner of the plot in turn. Three corners or more, up to 25 ha.</p></div>
+      <div class="sa-tools"><button type="button" class="btn small" id="undo" data-act="undo">Undo</button><button type="button" class="btn small" id="clear" data-act="clear">Clear</button></div>
+    </div>
+    <div id="map" class="sa-map" role="application" aria-label="Map: tap the corners of the plot"></div>
+    <div class="sa-plotfoot">
+      <p id="area" class="sa-area" aria-live="polite">No corners yet.</p>
+      <div class="sa-row"><button type="button" class="btn ghost" data-back="1">Back</button><button type="button" class="btn primary" id="plot-next" data-act="plot-next" disabled>This is my plot</button></div>
+    </div>
+    <p class="err" id="e-plot" role="alert"></p>
+  </div>
+
+  <div class="card sa-step" id="s-q" data-step="3" hidden>
+    <div class="field"><p class="biglabel sa-lab" id="use-l">What will you design here?</p>
+      <p class="sa-small">It points the opportunities and design moves at your brief. It never changes the measurements.</p>
+      <div class="opts" id="uses" role="radiogroup" aria-labelledby="use-l"></div>
+    </div>
+    <div class="sa-two">
+      <div class="field"><label for="title">Project title on the sheets (optional)</label><input id="title" class="input" type="text" maxlength="80" placeholder="e.g. Riverside Library, Studio 3"></div>
+      <div class="field"><label for="email">E-mail for your receipt</label><input id="email" class="input" type="email" autocomplete="email" maxlength="254" placeholder="you@school.edu"></div>
+    </div>
+    <div class="sa-row"><button type="button" class="btn ghost" data-back="2">Back</button><button type="button" class="btn primary" id="q-next" data-act="q-next">Review</button></div>
+    <p class="err" id="e-q" role="alert"></p>
+  </div>
+
+  <div class="card sa-step" id="s-pay" data-step="4" hidden>
+    <div class="sa-pay">
+      <div class="sa-summary">
+        <p class="kicker">Your site</p>
+        <h3 class="h3" id="sum-place"></h3>
+        <dl id="sum"></dl>
+        <button type="button" class="link" data-back="1">Change the site</button>
+      </div>
+      <div class="sa-buy">
+        <p class="sa-total"><span>Site Analysis Pack</span><b>US$<span data-price>7.99</span></b></p>
+        <ul class="sa-ticks">
+          <li>9-sheet crit pack and 16-sheet full pack, A3 PDF</li>
+          <li>Every drawing as SVG and DXF layers, and the text as Markdown</li>
+          <li>Ready in about 3 minutes; your link works for 14 days</li>
+          <li>If we can't make your pack, you get a full refund</li>
+        </ul>
+        <button type="button" class="btn primary sa-paybtn" id="pay" data-act="pay">Pay US$<span data-price>7.99</span></button>
+        <p class="sa-small">Payments by Dodo Payments, our merchant of record. Checkout shows the price in your currency, with any tax, before you pay.</p>
+        <p class="sa-test" id="testnote" hidden>Laptop preview: this checkout is a stand-in and no money moves.</p>
+      </div>
+    </div>
+    <p class="err" id="e-pay" role="alert"></p>
+  </div>
+
+  <div class="card sa-step" id="s-run" data-step="5" hidden>
+    <div class="sa-runhead">
+      <span class="shuf m" aria-hidden="true" id="shuf"><i></i><i></i><i></i><i></i></span>
+      <div><h3 class="h3" id="run-h">Making your pack</h3><p class="sa-small" id="run-sub">This takes about 3 minutes. You can close this page: your link below brings you back.</p></div>
+    </div>
+    <ol class="sa-stages" id="stages"></ol>
+    <div class="sa-files" id="files" hidden></div>
+    <p class="sa-resume" id="resume"></p>
+    <p class="err" id="e-run" role="alert"></p>
+  </div>
+</section>
+
+<section class="wrap sa-band sa-honest">
+  <div class="sa-head"><h2 class="big">What it measures, and what it can't</h2></div>
+  <div class="sa-cols">
+    <div class="card">
+      <h3 class="h3">Measured for your plot</h3>
+      <ul>
+        <li>Sun paths and shadows on the winter, equinox and summer days, from the buildings and terrain around you</li>
+        <li>Wind roses from the nearest weather station's hourly records, and measured temperatures</li>
+        <li>Walking times on the real street network, with the nearest stops and stations</li>
+        <li>Building heights, land use, figure-ground, slope and views</li>
+        <li>Modelled traffic noise along each edge of the plot</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 class="h3">Check these yourself</h3>
+      <ul>
+        <li>Planning rules, ownership and heritage status: not in open data</li>
+        <li>Trees: not counted in the shade, so real shade can be greater</li>
+        <li>Heights where the map has none are estimated, and the sheets say so</li>
+        <li>Noise is a model, not a measurement</li>
+        <li>Open map data is good in Europe and North America and thinner in some places</li>
+      </ul>
+    </div>
+  </div>
+  <p class="sa-small">Map data © OpenStreetMap contributors (ODbL); address search by Photon (komoot) and Nominatim. Terrain from open elevation tiles; climate from NOAA station records and the EU's PVGIS. Each sheet credits its sources.</p>
+</section>
+
+<section class="wrap narrow2 stext sa-faq" id="faq">
+  <h2>Questions</h2>
+  <h3>Which places work?</h3>
+  <p>Anywhere OpenStreetMap covers well: most of Europe, North America, Australia and big cities elsewhere. Remote or thinly mapped places give thinner sheets.</p>
+  <h3>What if something goes wrong?</h3>
+  <p>If we can't make your pack, for example because a free map service is down, you get a full refund automatically; you don't need to ask. If a sheet is wrong, email hello@findgreatarchitecture.com within 7 days with your order link and we'll fix it or refund you. <a class="link" href="../refund/">Refund policy</a></p>
+  <h3>Can I keep editing?</h3>
+  <p>Yes. Every drawing comes as SVG (Illustrator, Inkscape, Affinity) and DXF (AutoCAD, Rhino, ArchiCAD) layers, and the words as Markdown.</p>
+  <h3>Is it written by AI?</h3>
+  <p>The measurements are computed from open data. Claude, an AI model, writes the argument on each sheet from those measurements only, and the pack says what to check on site.</p>
+  <h3>What happens to my data?</h3>
+  <p>We keep your address, plot outline and e-mail with the pack for 14 days so your link works, then delete them. See the <a href="../privacy/">Privacy Policy</a>.</p>
+</section>
+
+<footer class="lfoot wrap"><a class="logo" href="../"><i aria-hidden="true">✦</i>Archi Studio</a><p>Archi Studio is run by Akshat Pagaria · 302, Shantinath Residency, Beawar, Rajasthan, India · hello@findgreatarchitecture.com · Payments handled by Dodo Payments, our merchant of record</p><p class="row"><a class="link" href="../pricing/">Pricing</a> · <a class="link" href="../guides/">Guides</a> · <a class="link" href="../tools/">All tools</a> · <a class="link" href="../terms/">Terms</a> · <a class="link" href="../privacy/">Privacy</a> · <a class="link" href="../refund/">Refund policy</a> · <a class="link" href="../about/">About</a></p>
+</footer>
+</main>
+
+<dialog class="sa-zoom" id="zoom"><form method="dialog"><button class="btn small sa-x" aria-label="Close">Close</button></form><img id="zoom-img" alt=""><p id="zoom-cap"></p></dialog>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="sa.js?v=6"></script>
+<script src="../track.js?v=2f7dccc1"></script>
+</body>
+</html>
