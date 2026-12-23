@@ -295,7 +295,7 @@ Another example: a building 60 m by 25 m is 600 × 250 mm at 1:100, wider than a
 - One enlarged part, such as a 1:20 wall section, if the brief asks for detail.
 - Scaled drawings placed first, because their size is fixed; the rest fits around them, as in laying out an A1 board.
 
-The scale also decides how much to draw: at 1:200 a wall is one heavy line or a thin band; at 1:50 it shows its layers. Line weights change with it, as presenting plans and sections explains.
+The scale also decides how much to draw: at 1:200 a wall is one heavy line or a thin band; at 1:50 it shows its layers. Line weights change with it, as presenting plans and sections explains. So does texture, if you are rendering the floor plan in Photoshop.
 
 ## Scale bars, and why they matter
 
@@ -2436,7 +2436,7 @@ By Akshat Pagaria, architect · Updated 19 December 2026
 
 ## Is Photoshop the right tool for a board?
 
-Photoshop is a good choice when the board is mostly images: renders, rendered plans, collages, sketches and model photos. It is weaker with lots of text and crisp CAD linework, which InDesign keeps as vectors. A whole board in Photoshop works if you respect three things: canvas resolution, the scale of placed drawings, and file size. The steps below are built around them.
+Photoshop is a good choice when the board is mostly images: renders, rendered floor plans, collages, sketches and model photos. It is weaker with lots of text and crisp CAD linework, which InDesign keeps as vectors. A whole board in Photoshop works if you respect three things: canvas resolution, the scale of placed drawings, and file size. The steps below are built around them.
 
 ## Step 1: Set up the A1 canvas at print resolution
 
@@ -2727,7 +2727,7 @@ The accent then becomes a thread the jury follows across the board. Pick a colou
 
 ## People, trees and furniture
 
-Entourage gives scale and life, but it is the easiest way to clutter a drawing. Use line-only figures and trees in the lightest weight, so they sit behind the architecture. Put people where they explain how a space is used, not in every room. Furniture should show what a room is for; a few key pieces are usually enough.
+Entourage gives scale and life, but it is the easiest way to clutter a drawing. Use line-only figures and trees in the lightest weight, so they sit behind the architecture. Put people where they explain how a space is used, not in every room. Furniture should show what a room is for; a few key pieces are usually enough. If you are adding floor textures and shadows too, see how to render a floor plan in Photoshop.
 
 ## Make every drawing match
 
@@ -3129,6 +3129,194 @@ Sometimes. Many studios accept a change to the programme if you can explain why 
 ### How do I know if my design meets the brief?
 
 Keep a checklist of every requirement and an areas table comparing the brief's areas with your design's, and update both before each review. Read the assessment criteria before the final jury and make sure each one is answered by a drawing or a sentence on your board.
+
+
+---
+
+Source: https://archistudioai.com/guides/how-to-render-a-floor-plan-in-photoshop/
+Updated: 2026-12-23
+
+# How to render a floor plan in Photoshop: scale, poché, textures and shadows
+
+To render a floor plan in Photoshop, export the linework from CAD as a PDF at its final scale, place it at 100% on a 300 ppi canvas, and build up colour beneath it: solid poché for the cut walls first, then floor textures, shadows and furniture. Size every texture from the plan's scale (at 1:100 and 300 ppi, one metre is 118 pixels) and keep it paler than the walls.
+
+By Akshat Pagaria, architect · Updated 23 December 2026
+
+## What size and DPI should the Photoshop file be?
+
+Make the canvas the size the plan will occupy on the board, at 300 ppi, rather than a full A1 sheet. An A3 canvas (420 × 297 mm, 4961 × 3508 pixels) holds a building up to about 38 m long at 1:100, and you can test it on an ordinary A3 printer. Choose the scale first; architectural scales explained shows how to fit one to the space you have.
+
+The scale then decides the detail:
+
+How much texture to show at each scale
+
+| Plan scale | 1 m at 300 ppi | A 150 mm floorboard on paper | What to show
+
+| 1:50 | 236 px | 3 mm | Boards, tiles, detailed furniture
+
+| 1:100 | 118 px | 1.5 mm | Quiet texture in the main rooms, simple furniture
+
+| 1:200 | 59 px | 0.75 mm | Flat tones, poché, trees
+
+My rule of thumb: if the joints in a material fall less than 1 mm apart on paper, use a flat tone.
+
+## Step 1: Export and place the linework at scale
+
+Export several PDFs from the same page, one for each kind of line.
+
+- In CAD, set the plan to its final scale on an A3 layout and plot the layout to PDF. Turn off "Fit to paper" and plot at 1:1.
+
+- Plot it four times with different layers on: cut walls; doors, windows and stairs, with any paving and planting edges; furniture; and a "closing lines" layer with a line across every door opening, including the outside doors. Don't move the viewport between plots.
+
+- In Photoshop, choose File > New: 420 × 297 mm, 300 pixels/inch, RGB Color, white background.
+
+- In Preferences > General, untick Resize Image During Place.
+
+- Choose File > Place Embedded for each PDF, with Crop To set to Media Box. This keeps the whole page, so the files line up.
+
+- Check that W and H read 100% in the Options bar, then measure a known wall with the Ruler tool. At 1:100, 10 m must read 100 mm.
+
+### Starting from a hand drawing
+
+Scan it flat at 300 ppi, because a phone photo distorts the scale. Drag the Ruler tool along a wall that should be level and use Image > Image Rotation > Arbitrary to straighten it. Add a Levels adjustment and click the paper with the white eyedropper. Then measure a known length: if a wall that should be 120 mm measures 118 mm, scale the layer to 101.7%. Close any gaps in the walls with a hard brush on a separate layer.
+
+## Step 2: Set up the layer order
+
+Linework goes near the top and floors at the bottom, with the poché between them. Make these groups, listed from top to bottom:
+
+- Labels, north point, scale bar
+
+- Trees
+
+- Linework (blend mode Multiply)
+
+- Poché
+
+- Furniture
+
+- Floor finishes
+
+- Ground and paving
+
+- White background
+
+## Step 3: Fill the walls (poché)
+
+Fill the cut walls before you touch a texture, because they set the darkest tone in the drawing.
+
+- Pick the Magic Wand: Tolerance about 20, Contiguous and Sample All Layers ticked. Click inside a wall, then Shift-click the others.
+
+- Choose Select > Modify > Expand, 2 pixels, so the fill tucks under the lines and leaves no white halo.
+
+- Choose Layer > New Fill Layer > Solid Color and pick a near-black or dark grey.
+
+Use the same poché on every plan and section. How to present plans and sections compares black, grey and unfilled walls.
+
+## Step 4: Add floor textures at true scale
+
+A texture is at true scale when its real width, multiplied by the pixels per metre in the table above, equals its width in the file.
+
+- Work out what the texture image covers in reality: 16 boards, each 150 mm wide, are 2.4 m across. At 1:100 that is 2.4 × 118 = 283 px.
+
+- Open the texture, resize it to 283 px wide in Image > Image Size with Resample on, then choose Edit > Define Pattern. Use a tileable image, or the joins will show as a grid.
+
+- Back in the plan, hide the furniture, show the closing lines, click the room with the Magic Wand and expand by 2 pixels. The closing lines stop the selection leaking through doorways.
+
+- Add a Solid Color fill layer in a pale version of the material. Reselect the room by Ctrl-clicking that layer's mask (Cmd on a Mac), then choose Layer > New Fill Layer > Pattern. Leave Scale at 100% and use Angle to turn the boards.
+
+- Set the pattern layer to Multiply at 25 to 40% opacity.
+
+Limit yourself to two or three materials. Texture the rooms the project is about, and give stores, toilets and corridors one flat pale tone.
+
+### Ground, paving and planting
+
+Fill the outside areas with pale, flat tones that stay quieter than the building.
+
+- Keep the closing lines showing. Click each outside area with the Magic Wand and expand by 2 pixels. If an area has no drawn edge, outline it with the Polygonal Lasso.
+
+- In the Ground and paving group, add one Solid Color fill layer per surface: off-white ground, light warm grey paving, pale grey-green planting.
+
+- If the outside catches your eye before the rooms, make it paler. Then hide the closing lines and show the furniture again.
+
+## Step 5: Add shadows, furniture, trees and labels
+
+### Wall shadows
+
+Give the poché layer a short Drop Shadow. The effect is an offset copy, not a true cast shadow, so if it moves further than the wall is thick, a pale gap opens between the two.
+
+- Angle: 135° with Use Global Light ticked, so all shadows fall the same way, down and to the right.
+
+- Distance: if every wall is horizontal or vertical, no more than 1.4 times the thinnest one. A 150 mm wall at 1:100 and 300 ppi is 18 px thick, so use up to 24 px. With angled or curved walls, stay within 18 px.
+
+- Size and Opacity: 4 to 8 px and 25 to 35%, in Multiply mode.
+
+### Furniture
+
+Use your CAD furniture where you can, since it is already the right size, and fill it with white or a pale tone. For a downloaded top view, select its layer and press Ctrl+T (Cmd+T on a Mac) to start Free Transform. In the Options bar, turn on the link icon between W and H so the proportions hold, then type its width on paper into the W box: a table 1.6 m wide is 16 mm at 1:100. Press Enter. Give furniture a smaller shadow than the walls.
+
+### Trees and planting
+
+Size trees by their real canopy: a 6 m tree is 60 mm across at 1:100. Use one or two muted greens at 50 to 70% opacity, so the paving shows through. Give the tree layer a soft Drop Shadow too, with Use Global Light ticked.
+
+### Labels, north point and scale bar
+
+Set room names with the Type tool at 8 to 9 pt in one plain font, and turn the north point to match your site plan. For the scale bar, pick the Rectangle tool, click once on the canvas and type the size: 100 mm wide and 2 mm high is 10 m at 1:100. Label its ends 0 and 10 m.
+
+## Step 6: Check the plan and export it
+
+Print the A3 file at Actual Size and check three things:
+
+- From two metres: you see the walls and rooms first, not the floor.
+
+- Up close: the thinnest lines and the room labels are readable.
+
+- In grey: add a Black & White adjustment layer on top. The walls should still be darkest. Turn it off afterwards.
+
+Then keep the layered PSD and export in one of two ways:
+
+- As one image: File > Save a Copy, as TIFF or as Photoshop PDF with the High Quality Print preset. Place it on the board at 100%.
+
+- As a sandwich, for the sharpest lines: hide the linework, save the colour alone as a TIFF, and place it in InDesign. On top, in the same position, place only the three drawing PDFs: cut walls; doors, windows and stairs; and furniture. Leave out the closing-lines PDF, or a line will cross every doorway.
+
+In the sandwich, the CAD lines sit above the whole TIFF, so wall and paving lines will show over the tree canopies. To avoid that, leave the trees and labels out of the TIFF, save those two groups alone as a second PSD with the white background hidden, and place it above the PDFs.
+
+Next come the board setup in Photoshop and printing the A1 sheet.
+
+## Worked example: a small library at 1:100
+
+Imagine a student library, 36 × 22 m. It is 360 × 220 mm at 1:100, so it fits an A3 canvas with 30 mm spare at each end. The thinnest partitions are 150 mm (18 px) and every wall is at a right angle. You fill the walls dark grey, with a 24 px shadow at 30%.
+
+The reading room gets oak boards from the 283 px pattern, the entrance hall gets a pale stone tone, and everything else stays off-white.
+
+Say the first A3 print shows the oak pulling harder than the walls. You would drop the pattern from 40% to 25%, delete half the chairs, and print again until the walls read first.
+
+## Why does my rendered plan look like a collage?
+
+Usually because the floors are as dark and detailed as the walls. Common faults and fixes:
+
+- The walls disappear. The textures are too strong. Lower the pattern opacity before you darken the poché.
+
+- The floor looks like a toy. The boards or tiles are too big. Redo the pixels-per-metre sum.
+
+- Shadows point in different directions. Some furniture images have shadows baked in. Replace them, or use line furniture.
+
+When the plan is done but the rest of the board isn't, Archi Studio, our tool, turns your plans, sections and renders into an A1 board and a matching jury deck that you can keep editing. It uses AI, so check your school's rules first, and check every drawing and scale bar against your originals.
+
+Your next step: take one room, fill its walls, floor and shadow, and print it at actual size. Once that corner reads well, repeat its settings across the plan.
+
+## Questions students ask
+
+### What DPI should a floor plan be in Photoshop?
+
+Use 300 ppi at the size the plan will be printed, because fine linework is read up close. A resolution of 200 ppi can work for flat colour if the linework is added separately as a vector PDF.
+
+### How do I scale a texture correctly on a floor plan?
+
+Multiply the real width the texture covers, in metres, by the pixels per metre in your file. At 1:100 and 300 ppi one metre is 118 pixels, so a texture covering 2.4 m should be about 283 pixels wide.
+
+### Which way should shadows fall on a floor plan?
+
+A common drawing convention is light from the top left, so shadows fall down and to the right. What matters most is that walls, furniture and trees all use the same direction.
 
 
 ---

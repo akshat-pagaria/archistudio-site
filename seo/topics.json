@@ -146,10 +146,12 @@
   {
    "query": "how to render a floor plan in photoshop",
    "cluster": "drawings",
-   "status": "pending",
+   "status": "done",
    "priority": 3,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "slug": "how-to-render-a-floor-plan-in-photoshop",
+   "published": "2026-12-23"
   },
   {
    "query": "how to render an elevation in photoshop",
@@ -712,6 +714,22 @@
    "priority": 2,
    "source": "signals",
    "added": "2026-12-22"
+  },
+  {
+   "query": "how to make an architecture thesis book",
+   "cluster": "juries-thesis",
+   "status": "pending",
+   "priority": 2,
+   "source": "signals",
+   "added": "2026-12-23"
+  },
+  {
+   "query": "architecture sheet numbering system for students",
+   "cluster": "drawings",
+   "status": "pending",
+   "priority": 2,
+   "source": "signals",
+   "added": "2026-12-23"
   }
  ],
  "refreshed": {}
