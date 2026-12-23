@@ -138,8 +138,8 @@ REELS = [
          tags="#archstudent #architecturemodel #modelmaking"),
     dict(id="11", day=4, fmt="Lena", title="Why aren't you panicking?",
          bg=("clip", "flow-clip-reel-05.mp4"), mute=True, dur=8, card="screen", end="chars",
-         beats=[(0.3, 3.8, "pill", "my studio-mate: jury's at 9, why aren't you panicking?", 300),
-                (3.8, 8, "pill", "me, who uploaded my drawings an hour ago:", 300),
+         beats=[(0, 3.8, "pill", "my studio-mate: jury's at 9, why aren't you panicking?", 120),
+                (3.8, 8, "pill", "me, who uploaded my drawings an hour ago:", 120),
                 (8.3, 12.5, "pill", "the real site", 170)],
          caption="Upload your plans, sections, sketches and model photos, answer a few questions, pay once. About 5 to 7 "
                  "minutes later: an A1 board and a matching jury deck. Then check every label and go to sleep.\n\n"

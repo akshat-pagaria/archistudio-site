@@ -40,3 +40,7 @@ Business Suite has no Instagram "AI label" switch, so the AI disclosure is in ev
 Checked in the Planner: 12 Instagram posts, 22-26 Dec.
 Reel 01 added on 21 Dec (Archi Studio session's request, quoting the owner: "please decide the reels and start posting"):
 Instagram only, 21 Dec 11:30 pm IST (1 pm US East), so Instagram posting starts tonight. Checked in the Planner.
+
+Reel 11 fix (23 Dec): its text sat on Lena's forehead, against the owner's rule (no text over faces). `series.py` now
+puts it above her head and shows it from the first frame; the Desktop file is rebuilt. The old version went out on X and
+Facebook on 22 Dec, 11:30 pm, and is still the one queued on Instagram for 25 Dec, 7:30 am (swap needs the owner's yes).
