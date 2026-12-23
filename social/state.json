@@ -68,6 +68,23 @@
     }
    },
    "run": "https://github.com/akshatpagariya909-svg/archistudio-site/actions/runs/51124271786"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "value",
+   "topic_key": "guide:how-to-render-a-floor-plan-in-photoshop",
+   "title": "Rendered floor plan: fix the collage look in Photoshop",
+   "hook": "Why does your rendered plan look like a *collage*?",
+   "slides": 8,
+   "platforms": {
+    "x": {
+     "made": "browser",
+     "images": 4,
+     "ai_images": false,
+     "run_id": "51391809999"
+    }
+   },
+   "run": "https://github.com/akshatpagariya909-svg/archistudio-site/actions/runs/51391809999"
   }
  ]
 }
