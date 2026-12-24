@@ -23,6 +23,9 @@ Reject a query if any of these is true:
   is not enough;
 - the low competition only means the query is odd or nobody means it that way.
 
+A rejected query is gone for good, so reject only for the reasons above. One that is merely weaker than your picks, or
+less close to boards and decks, is not a reject: leave it out of both lists and it stays in the backlog.
+
 From the rest pick the best {n}, best first. Weigh together: low competition; higher priority; how close the reader is
 to needing a board, a deck or better drawings; and whether we can add something the ranking pages don't have.
 
