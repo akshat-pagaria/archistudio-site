@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="841mm" height="594mm" viewBox="0 0 841 594"><rect id="Paper" width="841" height="594" fill="#fff"/>
+<g id="Board">
+<text x="25.000" y="32.662" font-family="Arial, Helvetica, sans-serif" font-size="8.4667" font-weight="700" fill="#1B1A17" text-anchor="start">Parts to copy onto your board</text>
+<text x="25.000" y="42.630" font-family="Arial, Helvetica, sans-serif" font-size="4.9389" font-weight="400" fill="#6B6B68" text-anchor="start">Everything here is at true size. Copy it, never stretch it. Keep this page out of the file you send to print.</text>
+<text x="25.000" y="68.512" font-family="Arial, Helvetica, sans-serif" font-size="3.7042" font-weight="700" fill="#1B1A17" text-anchor="start">1:20</text>
+<path d="M25.000 72.160 L35.000 72.160 L35.000 74.160 L25.000 74.160Z" fill="#1B1A17" stroke="#1B1A17" stroke-width="0.1764"/>
+<path d="M35.000 72.160 L45.000 72.160 L45.000 74.160 L35.000 74.160Z" fill="#FFFFFF" stroke="#1B1A17" stroke-width="0.1764"/>
+<path d="M45.000 72.160 L75.000 72.160 L75.000 74.160 L45.000 74.160Z" fill="#1B1A17" stroke="#1B1A17" stroke-width="0.1764"/>
+<path d="M75.000 72.160 L125.000 72.160 L125.000 74.160 L75.000 74.160Z" fill="#FFFFFF" stroke="#1B1A17" stroke-width="0.1764"/>
+<text x="25.000" y="77.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">0</text>
+<text x="35.000" y="77.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">0.2</text>
+<text x="45.000" y="77.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">0.4</text>
+<text x="75.000" y="77.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">1</text>
+<text x="125.000" y="77.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">2 m</text>
+<text x="25.000" y="102.512" font-family="Arial, Helvetica, sans-serif" font-size="3.7042" font-weight="700" fill="#1B1A17" text-anchor="start">1:50</text>
+<path d="M25.000 106.160 L35.000 106.160 L35.000 108.160 L25.000 108.160Z" fill="#1B1A17" stroke="#1B1A17" stroke-width="0.1764"/>
+<path d="M35.000 106.160 L45.000 106.160 L45.000 108.160 L35.000 108.160Z" fill="#FFFFFF" stroke="#1B1A17" stroke-width="0.1764"/>
+<path d="M45.000 106.160 L75.000 106.160 L75.000 108.160 L45.000 108.160Z" fill="#1B1A17" stroke="#1B1A17" stroke-width="0.1764"/>
+<path d="M75.000 106.160 L125.000 106.160 L125.000 108.160 L75.000 108.160Z" fill="#FFFFFF" stroke="#1B1A17" stroke-width="0.1764"/>
+<text x="25.000" y="111.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">0</text>
+<text x="35.000" y="111.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">0.5</text>
+<text x="45.000" y="111.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">1</text>
+<text x="75.000" y="111.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">2.5</text>
+<text x="125.000" y="111.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">5 m</text>
+<text x="25.000" y="136.512" font-family="Arial, Helvetica, sans-serif" font-size="3.7042" font-weight="700" fill="#1B1A17" text-anchor="start">1:100</text>
+<path d="M25.000 140.160 L35.000 140.160 L35.000 142.160 L25.000 142.160Z" fill="#1B1A17" stroke="#1B1A17" stroke-width="0.1764"/>
+<path d="M35.000 140.160 L45.000 140.160 L45.000 142.160 L35.000 142.160Z" fill="#FFFFFF" stroke="#1B1A17" stroke-width="0.1764"/>
+<path d="M45.000 140.160 L75.000 140.160 L75.000 142.160 L45.000 142.160Z" fill="#1B1A17" stroke="#1B1A17" stroke-width="0.1764"/>
+<path d="M75.000 140.160 L125.000 140.160 L125.000 142.160 L75.000 142.160Z" fill="#FFFFFF" stroke="#1B1A17" stroke-width="0.1764"/>
+<text x="25.000" y="145.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">0</text>
+<text x="35.000" y="145.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">1</text>
+<text x="45.000" y="145.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">2</text>
+<text x="75.000" y="145.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">5</text>
+<text x="125.000" y="145.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">10 m</text>
+<text x="25.000" y="170.512" font-family="Arial, Helvetica, sans-serif" font-size="3.7042" font-weight="700" fill="#1B1A17" text-anchor="start">1:200</text>
+<path d="M25.000 174.160 L35.000 174.160 L35.000 176.160 L25.000 176.160Z" fill="#1B1A17" stroke="#1B1A17" stroke-width="0.1764"/>
+<path d="M35.000 174.160 L45.000 174.160 L45.000 176.160 L35.000 176.160Z" fill="#FFFFFF" stroke="#1B1A17" stroke-width="0.1764"/>
+<path d="M45.000 174.160 L75.000 174.160 L75.000 176.160 L45.000 176.160Z" fill="#1B1A17" stroke="#1B1A17" stroke-width="0.1764"/>
+<path d="M75.000 174.160 L125.000 174.160 L125.000 176.160 L75.000 176.160Z" fill="#FFFFFF" stroke="#1B1A17" stroke-width="0.1764"/>
+<text x="25.000" y="179.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">0</text>
+<text x="35.000" y="179.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">2</text>
+<text x="45.000" y="179.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">4</text>
+<text x="75.000" y="179.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">10</text>
+<text x="125.000" y="179.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">20 m</text>
+<text x="25.000" y="204.512" font-family="Arial, Helvetica, sans-serif" font-size="3.7042" font-weight="700" fill="#1B1A17" text-anchor="start">1:500</text>
+<path d="M25.000 208.160 L35.000 208.160 L35.000 210.160 L25.000 210.160Z" fill="#1B1A17" stroke="#1B1A17" stroke-width="0.1764"/>
+<path d="M35.000 208.160 L45.000 208.160 L45.000 210.160 L35.000 210.160Z" fill="#FFFFFF" stroke="#1B1A17" stroke-width="0.1764"/>
+<path d="M45.000 208.160 L75.000 208.160 L75.000 210.160 L45.000 210.160Z" fill="#1B1A17" stroke="#1B1A17" stroke-width="0.1764"/>
+<path d="M75.000 208.160 L125.000 208.160 L125.000 210.160 L75.000 210.160Z" fill="#FFFFFF" stroke="#1B1A17" stroke-width="0.1764"/>
+<text x="25.000" y="213.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">0</text>
+<text x="35.000" y="213.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">5</text>
+<text x="45.000" y="213.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">10</text>
+<text x="75.000" y="213.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">25</text>
+<text x="125.000" y="213.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">50 m</text>
+<text x="25.000" y="238.512" font-family="Arial, Helvetica, sans-serif" font-size="3.7042" font-weight="700" fill="#1B1A17" text-anchor="start">1:1000</text>
+<path d="M25.000 242.160 L35.000 242.160 L35.000 244.160 L25.000 244.160Z" fill="#1B1A17" stroke="#1B1A17" stroke-width="0.1764"/>
+<path d="M35.000 242.160 L45.000 242.160 L45.000 244.160 L35.000 244.160Z" fill="#FFFFFF" stroke="#1B1A17" stroke-width="0.1764"/>
+<path d="M45.000 242.160 L75.000 242.160 L75.000 244.160 L45.000 244.160Z" fill="#1B1A17" stroke="#1B1A17" stroke-width="0.1764"/>
+<path d="M75.000 242.160 L125.000 242.160 L125.000 244.160 L75.000 244.160Z" fill="#FFFFFF" stroke="#1B1A17" stroke-width="0.1764"/>
+<text x="25.000" y="247.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">0</text>
+<text x="35.000" y="247.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">10</text>
+<text x="45.000" y="247.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">20</text>
+<text x="75.000" y="247.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">50</text>
+<text x="125.000" y="247.842" font-family="Arial, Helvetica, sans-serif" font-size="2.9633" font-weight="400" fill="#1B1A17" text-anchor="middle">100 m</text>
+<text x="195.000" y="68.512" font-family="Arial, Helvetica, sans-serif" font-size="3.7042" font-weight="700" fill="#1B1A17" text-anchor="start">North arrow</text>
+<path d="M220.000 97.160 L219.906 98.596 L219.625 100.007 L219.163 101.370 L218.526 102.660 L217.727 103.856 L216.778 104.938 L215.696 105.887 L214.500 106.686 L213.210 107.323 L211.847 107.785 L210.436 108.066 L209.000 108.160 L207.564 108.066 L206.153 107.785 L204.790 107.323 L203.500 106.686 L202.304 105.887 L201.222 104.938 L200.273 103.856 L199.474 102.660 L198.837 101.370 L198.375 100.007 L198.094 98.596 L198.000 97.160 L198.094 95.724 L198.375 94.313 L198.837 92.950 L199.474 91.660 L200.273 90.464 L201.222 89.382 L202.304 88.433 L203.500 87.634 L204.790 86.997 L206.153 86.535 L207.564 86.254 L209.000 86.160 L210.436 86.254 L211.847 86.535 L213.210 86.997 L214.500 87.634 L215.696 88.433 L216.778 89.382 L217.727 90.464 L218.526 91.660 L219.163 92.950 L219.625 94.313 L219.906 95.724Z" fill="none" stroke="#1B1A17" stroke-width="0.2646"/>
+<path d="M209.000 86.160 L204.500 105.740 L209.000 101.780Z" fill="#1B1A17" stroke="#1B1A17" stroke-width="0.1764"/>
+<path d="M209.000 86.160 L213.500 105.740 L209.000 101.780Z" fill="#FFFFFF" stroke="#1B1A17" stroke-width="0.1764"/>
+<text x="209.000" y="82.512" font-family="Arial, Helvetica, sans-serif" font-size="3.7042" font-weight="700" fill="#1B1A17" text-anchor="middle">N</text>
+<text x="195.000" y="136.512" font-family="Arial, Helvetica, sans-serif" font-size="3.7042" font-weight="700" fill="#1B1A17" text-anchor="start">Print check</text>
+<path d="M195.000 142.160 L295.000 142.160" fill="none" stroke="#1B1A17" stroke-width="0.2646"/>
+<path d="M195.000 139.660 L195.000 144.660" fill="none" stroke="#1B1A17" stroke-width="0.2646"/>
+<path d="M205.000 139.660 L205.000 144.660" fill="none" stroke="#1B1A17" stroke-width="0.2646"/>
+<path d="M215.000 139.660 L215.000 144.660" fill="none" stroke="#1B1A17" stroke-width="0.2646"/>
+<path d="M225.000 139.660 L225.000 144.660" fill="none" stroke="#1B1A17" stroke-width="0.2646"/>
+<path d="M235.000 139.660 L235.000 144.660" fill="none" stroke="#1B1A17" stroke-width="0.2646"/>
+<path d="M245.000 139.660 L245.000 144.660" fill="none" stroke="#1B1A17" stroke-width="0.2646"/>
+<path d="M255.000 139.660 L255.000 144.660" fill="none" stroke="#1B1A17" stroke-width="0.2646"/>
+<path d="M265.000 139.660 L265.000 144.660" fill="none" stroke="#1B1A17" stroke-width="0.2646"/>
+<path d="M275.000 139.660 L275.000 144.660" fill="none" stroke="#1B1A17" stroke-width="0.2646"/>
+<path d="M285.000 139.660 L285.000 144.660" fill="none" stroke="#1B1A17" stroke-width="0.2646"/>
+<path d="M295.000 139.660 L295.000 144.660" fill="none" stroke="#1B1A17" stroke-width="0.2646"/>
+<text x="195.000" y="150.512" font-family="Arial, Helvetica, sans-serif" font-size="3.7042" font-weight="400" fill="#1B1A17" text-anchor="start">Measure this line on the print. If it isn’t exactly 100 mm, the shop scaled</text>
+<text x="195.000" y="155.328" font-family="Arial, Helvetica, sans-serif" font-size="3.7042" font-weight="400" fill="#1B1A17" text-anchor="start">your sheet and every scale on it is wrong.</text>
+<text x="195.000" y="190.912" font-family="Arial, Helvetica, sans-serif" font-size="3.7042" font-weight="700" fill="#1B1A17" text-anchor="start">Text sizes</text>
+<text x="195.000" y="218.547" font-family="Arial, Helvetica, sans-serif" font-size="25.4000" font-weight="700" fill="#1B1A17" text-anchor="start">Title</text>
+<text x="195.000" y="231.122" font-family="Arial, Helvetica, sans-serif" font-size="8.4667" font-weight="700" fill="#1B1A17" text-anchor="start">Heading</text>
+<text x="195.000" y="240.590" font-family="Arial, Helvetica, sans-serif" font-size="4.9389" font-weight="400" fill="#1B1A17" text-anchor="start">Body text</text>
+<text x="195.000" y="248.640" font-family="Arial, Helvetica, sans-serif" font-size="3.7042" font-weight="400" fill="#1B1A17" text-anchor="start">Caption: ground floor plan, 1:100</text>
+<text x="25.000" y="566.352" font-family="Arial, Helvetica, sans-serif" font-size="3.7042" font-weight="400" fill="#6B6B68" text-anchor="start">Free template by Archi Studio, CC BY 4.0. No credit needed on your boards. archistudioai.com/guides/architecture-presentation-board-templates/</text></g></svg>

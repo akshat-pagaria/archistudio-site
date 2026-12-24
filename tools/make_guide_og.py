@@ -20,7 +20,7 @@ FALLBACK = [("floor-plan", "/sample/deck/s09-plan.jpg"), ("section", "/sample/de
             ("model", "/sample/deck/s07-model-fabric.jpg"), ("sketch", "/sample/deck/s05-sk1.jpg"), ("", "/sample/thumbs/board.jpg")]
 NAMES = {"board.jpg": "the finished A1 presentation board", "s09-plan.jpg": "a floor plan", "s10-section.jpg": "a section drawing",
          "section.jpg": "a section drawing", "plan.jpg": "a floor plan", "s04-site.jpg": "a site plan", "sheet-1.jpg": "a hand-drawn site map",
-         "s11-axo.jpg": "an exploded axonometric drawing", "s07-model-fabric.jpg": "a study model in fabric", "s07-model-roof.jpg": "a photo of the study model"}
+         "free-a1-architecture-board-template.webp": "the free A1 templates, a portrait and a landscape grid", "s11-axo.jpg": "an exploded axonometric drawing", "s07-model-fabric.jpg": "a study model in fabric", "s07-model-roof.jpg": "a photo of the study model"}
 CSS = """
 *{box-sizing:border-box;margin:0}body{width:1200px;height:630px;background:#FFF6EA;color:#1B1A17;font-family:'DM Sans',sans-serif;
 display:grid;grid-template-columns:592px 1fr;overflow:hidden}
@@ -39,7 +39,7 @@ while(s>40&&!fit())s-=2;return [s,h.offsetHeight,document.fonts.check("800 60px 
 
 def picture(slug, page):
     a = page.find("</aside>", page.find("gcta-top")); body = page[a:page.find('class="gfaq"')]
-    for src in re.findall(r'<img[^>]*src="(/sample/[^"]+)"', body):
+    for src in re.findall(r'<img[^>]*src="(/(?:sample|guides)/[^"]+)"', body):
         if "/gallery/" not in src:                      # other people's boards need their credit beside them
             return src.replace("/board/section.jpg", "/deck/s10-section.jpg")   # the board's strip is too thin here
     return next(p for k, p in FALLBACK if k in slug)
@@ -70,7 +70,7 @@ def main(args):
                 tmp.unlink()
             (GUIDES / slug / "og.jpg").write_bytes(shot)
             url = f"{SITE}/guides/{slug}/og.jpg?v={hashlib.sha1(shot).hexdigest()[:8]}"
-            alt = f'"{title}": the guide\'s title beside {NAMES.get(src.split("/")[-1], "a drawing")} from a student project'
+            alt = f'"{title}": the guide\'s title beside {NAMES.get(src.split("/")[-1], "a drawing")}' + (" from a student project" if src.startswith("/sample/") else "")
             old = re.search(r'<meta property="og:image" content="([^"]*)">', t).group(1)
             n = t.replace(f'<meta property="og:image" content="{old}">', f'<meta property="og:image" content="{url}">')
             n = re.sub(r'<meta property="og:image:alt" content="[^"]*">', lambda _: f'<meta property="og:image:alt" content="{html.escape(alt)}">', n, count=1)

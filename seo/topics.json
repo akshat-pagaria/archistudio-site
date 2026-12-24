@@ -23,7 +23,7 @@
   },
   {
    "query": "how to recover after a bad architecture crit",
-   "cluster": "jury",
+   "cluster": "juries-thesis",
    "status": "pending",
    "priority": 3,
    "next": 3,

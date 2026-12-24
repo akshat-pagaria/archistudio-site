@@ -299,7 +299,7 @@ The scale also decides how much to draw: at 1:200 a wall is one heavy line or a 
 
 ## Scale bars, and why they matter
 
-A ratio such as 1:100 is true at one print size only. The same board is printed at A3 for checks, projected, and put in portfolios, and at each of those sizes the written ratio is wrong. A scale bar grows and shrinks with the drawing, so it stays right.
+A ratio such as 1:100 is true at one print size only. The same board is printed at A3 for checks, projected, and put in portfolios, and at each of those sizes the written ratio is wrong. A scale bar grows and shrinks with the drawing, so it stays right. You can copy one, already drawn at true size, from our free board templates.
 
 - Put one under every plan, section, elevation and site plan.
 - Use round numbers in real units: 0, 1, 5, 10 m for a building, 0, 50, 100, 200 m for a site, 0, 4, 8, 16 ft in imperial.
@@ -1139,13 +1139,51 @@ What the reader should notice, in a line or two, plus the basics a stranger need
 ---
 
 Source: https://archistudioai.com/guides/architecture-presentation-board-templates/
-Updated: 2026-11-07
+Updated: 2026-12-24
 
-# Architecture presentation board templates: what a good one contains, and how to make your own
+# Free architecture presentation board templates: A1, A0 and 24 × 36 in
 
-A good architecture board template is not a finished-looking design you pour your drawings into. It is a set of decisions: the sheet size, the margins, a column grid, a title block, a few text styles and a colour or two. Those decisions make a board look calm and make a set of boards look like one project. Everything else, including where the drawings go, should come from your project. Below is what to look for in a template, five structures that work, and how to build your own in an afternoon.
+Download a free architecture presentation board template below, in A1, A0 or 24 × 36 inches, for InDesign, PowerPoint or Illustrator, or as a PDF. No sign-up. Each one has margins, a column grid, a title block, text styles and true-size scale bars. There are no picture boxes, because where the drawings go should come from your project. After the files: how to use them, what a good template contains, five board structures, and how to build your own.
 
-By Archi Studio · How we make our guides · Updated 7 November 2026
+By Archi Studio · How we make our guides · Updated 24 December 2026 · first published 7 November 2026
+
+## Download the templates
+
+Download all six (zip, 1 MB)
+
+Or take only the size you need:
+
+Free board templates by size and program
+
+| Sheet | Files
+
+| A1 portrait594 × 841 mm | InDesign · PowerPoint · SVG · SVG parts · PDF
+
+| A1 landscape841 × 594 mm | InDesign · PowerPoint · SVG · SVG parts · PDF
+
+| A0 portrait841 × 1189 mm | InDesign · PowerPoint · SVG · SVG parts · PDF
+
+| A0 landscape1189 × 841 mm | InDesign · PowerPoint · SVG · SVG parts · PDF
+
+| 24 × 36 in portrait609.6 × 914.4 mm | InDesign · PowerPoint · SVG · SVG parts · PDF
+
+| 36 × 24 in landscape914.4 × 609.6 mm | InDesign · PowerPoint · SVG · SVG parts · PDF
+
+On A1 the margins are 25 mm and the gutters 10 mm, with four columns in portrait and six in landscape. The text is set at 72 pt for the title, 24 pt for headings, 14 pt for body text and 10.5 pt for captions, in Arial, so nothing goes missing on a lab or print-shop computer. The second page holds parts to copy: scale bars from 1:20 to 1:1000 (or 1/2″ to 1″ = 40′ on the inch sheets), a north arrow and a print check line.
+
+### How to use them
+
+- InDesign: open the .idml file, place your drawings with File › Place and let them snap to the columns. Change the typeface once in the paragraph styles. Affinity Publisher can open .idml files too.
+
+- PowerPoint: the slide is already the real sheet size. Turn the grid on or off with View › Guides, and delete the second slide before you export the PDF.
+
+- Illustrator, Inkscape or Figma: use the SVG. The grid is one group, named so that you remember to delete it. Check the artboard size when it opens, since some programs read SVG sizes in pixels.
+
+- By hand: print the PDF and sketch your layout on it first.
+
+Before the final print, copy the print check line onto a test print and measure it. If it isn’t exactly 100 mm (4 inches on the 24 × 36 sheets), the shop scaled your sheet and every scale on it is wrong: ask for 100%, not “fit to page”. Then delete the parts page and export. Printing an A1 sheet has the rest of the checklist.
+
+The templates are free to use, change and share, in class too, under CC BY 4.0. You don’t need to credit us on your board.
 
 ## Why templates disappoint
 
@@ -1229,7 +1267,7 @@ For eight arrangements to place on your grid, see A1 sheet layout ideas. If you 
 
 ### Where can I get a free architecture presentation board template?
 
-You can build a better one yourself in an afternoon: a document at your sheet size with margins, a column grid, a title block and a few text styles. Free and paid templates exist online, but use them for their grid and type, not their picture boxes, and check their font licences.
+On this page: free A1, A0 and 24 × 36 inch templates for InDesign and PowerPoint, plus SVG and PDF, with no sign-up. They hold a grid, a title block, text styles and scale bars. If you use one from elsewhere, take its grid and type rather than its picture boxes, and check its font licence.
 
 ### What is the best software for an architecture presentation board?
 
@@ -2005,7 +2043,7 @@ Divide the area inside the margins into columns, with a gutter (a small gap) bet
 - Landscape A1, six columns. With 25 mm margins the usable width is 791 mm. Six columns with 10 mm gutters gives columns of about 123 mm. Six divides into halves, thirds and sixths, so you have many options without losing order.
 - Portrait A1, four columns. With 25 mm margins the usable width is 544 mm. Four columns with 10 mm gutters gives columns of about 128 mm. Four divides into halves and quarters, which is plenty on a narrower sheet.
 
-Then add rows. Divide the usable height into equal bands with the same gutter, and you have a modular grid: a set of boxes that every drawing, diagram and block of text snaps to. A drawing can span one module or six, but its edges land on grid lines. Not every module needs filling.
+Then add rows. Divide the usable height into equal bands with the same gutter, and you have a modular grid: a set of boxes that every drawing, diagram and block of text snaps to. A drawing can span one module or six, but its edges land on grid lines. Not every module needs filling. If you’d rather not draw the grid yourself, our free A1 templates already have it.
 
 Most layout software (InDesign, Illustrator, Affinity Publisher, even PowerPoint with guides) can draw columns and rows for you. Set them once, lock them, and stop thinking about them. If you work in Photoshop, see how to make an architecture presentation board in Photoshop. In InDesign, follow how to make an architecture presentation board in InDesign.
 
@@ -2382,7 +2420,7 @@ Adobe's document checklist shows these checks with screenshots. For paper, colou
 
 ## Worked example: a library on landscape A1
 
-Say your project is a neighbourhood library, 36 × 24 m, with two landscape boards due on Monday. You create one document with two pages, 841 × 594 mm, 6 columns, 10 mm gutters and 25 mm margins, and no bleed. On the parent page you add 4 rows. That gives modules about 124 mm wide and 129 mm tall.
+Say your project is a neighbourhood library, 36 × 24 m, with two landscape boards due on Monday. You create one document with two pages, 841 × 594 mm, 6 columns, 10 mm gutters and 25 mm margins, and no bleed. On the parent page you add 4 rows. That gives modules about 124 mm wide and 129 mm tall. Our free A1 InDesign template is this same grid, ready to open.
 
 The hero render spans three columns and two rows: about 391 × 267 mm. Your 3000 pixel render placed there shows an effective PPI of about 195 in the Links panel, which is fine. The ground floor plan comes from CAD as a PDF at 1:200, so 36 m becomes 180 mm and 24 m becomes 120 mm; one click places it at 100%, two columns wide and one row tall. The long section, also 1:200, sits under it.
 
@@ -2971,7 +3009,7 @@ For line weights, also look at one area at full size, either on screen at 100% z
 
 When the board is plotted, the print scaling must be Actual Size, or 100%. In the Acrobat print dialog, Page Sizing & Handling offers Fit, Actual Size, Shrink Oversize Pages and Custom Scale; only Actual Size prints the board without resizing it. "Fit" shrinks the board to the printable area, so it comes out a few percent small and every drawing is slightly off scale.
 
-On a school plotter, select the A1 paper size or roll in the dialog itself. At a shop, write "A1, actual size, no scaling, [paper]" on the order. When you collect it, measure a scale bar with a ruler before you leave.
+On a school plotter, select the A1 paper size or roll in the dialog itself. At a shop, write "A1, actual size, no scaling, [paper]" on the order. When you collect it, measure a scale bar with a ruler before you leave. Our free board templates include true-size scale bars and a 100 mm check line you can copy.
 
 ## Worked example: a community centre on landscape A1
 
