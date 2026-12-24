@@ -39,7 +39,7 @@
 .pb-step { display: flex; flex-direction: column; gap: 16px; padding: clamp(16px, 3vw, 26px); }
 .pb-make .biglabel { font-size: 24px; }
 .pb-make .steps span { font-size: 13px; padding: 6px 12px; }
-.pb-make .steps [aria-current] { background: #CFF25A; }
+.pb-make .steps [aria-current] { background: #CFF25A; border-color: var(--line); color: #1B1A17; }
 .pb-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .pb-check { display: flex; gap: 10px; align-items: center; font-size: 15px; }
 .pb-check input { width: 18px; height: 18px; accent-color: #1B1A17; }
