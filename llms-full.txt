@@ -1847,7 +1847,7 @@ Most 3D programs can produce the base for you. The method is the same in each: c
 - SketchUp: use the Section Plane tool, set the camera to perspective and place it with Position Camera at eye height.
 - Revit: use a section box on a 3D perspective view, or a camera view, with the far side of the box at the cut line.
 
-Export the view as an image or as lines and finish it by hand or in a drawing program. Software views look mechanical until you add the cut in solid black or a dark fill, people, textures and light; that finishing is most of the work.
+Export the view as an image or as lines and finish it by hand or in a drawing program. Software views look mechanical until you add the cut in solid black or a dark fill, people, textures and light; that finishing is most of the work. The layer order and cut fill in rendering a flat section in Photoshop work here too.
 
 ## People, furniture and light
 
@@ -2709,7 +2709,7 @@ Poché is the fill inside cut elements. You have three common options:
 
 Choose one approach and use it on every plan and section. If one plan is solid black and the next is grey, the jury reads them as different kinds of drawing.
 
-In sections, decide how to show the ground. A solid or hatched band below the ground line makes the cut through the earth read, and makes the relationship between the building and the ground obvious. Keep it the same tone as the poché, or one step lighter.
+In sections, decide how to show the ground. A solid or hatched band below the ground line makes the cut through the earth read, and makes the relationship between the building and the ground obvious. Keep it the same tone as the poché, or one step lighter. For the full workflow, see how to render a section in Photoshop.
 
 ## One accent colour, one meaning
 
@@ -3210,7 +3210,7 @@ Fill the cut walls before you touch a texture, because they set the darkest tone
 
 - Choose Layer > New Fill Layer > Solid Color and pick a near-black or dark grey.
 
-Use the same poché on every plan and section. How to present plans and sections compares black, grey and unfilled walls.
+Use the same poché on every plan and section. How to present plans and sections compares black, grey and unfilled walls, and how to render a section in Photoshop carries the same poché into the section.
 
 ## Step 4: Add floor textures at true scale
 
@@ -3317,6 +3317,196 @@ Multiply the real width the texture covers, in metres, by the pixels per metre i
 ### Which way should shadows fall on a floor plan?
 
 A common drawing convention is light from the top left, so shadows fall down and to the right. What matters most is that walls, furniture and trees all use the same direction.
+
+
+---
+
+Source: https://archistudioai.com/guides/how-to-render-a-section-in-photoshop/
+Updated: 2026-12-24
+
+# How to render a section in Photoshop: poché, depth, light and people
+
+To render a section in Photoshop, export the cut lines and the lines beyond as separate PDFs at final scale, place them on a 300 ppi canvas, and fill everything the cut passes through with one solid dark tone. Then make each surface paler the further it sits behind the cut, and add light from the real openings and people at true height.
+
+By Akshat Pagaria, architect · Updated 24 December 2026
+
+## What scale and canvas size should a section render be?
+
+Use the scale the section will have on the board, because it fixes the size of every person, tree and texture. A portrait A1 sheet with 25 mm margins leaves 544 mm of width:
+
+Section scales on a portrait A1 board, at 300 ppi
+
+| Scale | Longest section, with its surroundings | 1 m in the file | A 1.7 m person | What to render
+
+| 1:50 | 27 m | 236 px | 34 mm | Materials, furniture, light
+
+| 1:100 | 54 m | 118 px | 17 mm | Tones, light in main rooms
+
+| 1:200 | 108 m | 59 px | 8.5 mm | Poché, flat tones, silhouettes
+
+An A2 landscape canvas (594 × 420 mm, 7016 × 4961 pixels) holds any of these. This workflow is for a flat section; for rooms that recede to a vanishing point, see how to draw a section perspective.
+
+## Step 1: Export clean linework from CAD or Rhino
+
+Export three PDFs from the same A2 page, so they line up in Photoshop. Turn off grids, dimensions, hatches and text first.
+
+- Cut lines: the outlines of walls, slabs, roof and foundations where the cut passes through them, plus the ground line.
+
+- Lines beyond: everything seen behind the cut, in thinner lines.
+
+- Closing lines: a line across each open gap, and a box closing the sides and bottom of the ground. These only help you make selections. They never print.
+
+From AutoCAD: set the layout viewport to the final scale and lock it. Plot the layout to PDF at 1:1 with "Fit to paper" off, once for each set of layers.
+
+From Rhino 8 or later: place a clipping plane, then run ClippingDrawings with the background on and section hatches off (McNeel's section drawing tutorial shows the options). Put the drawing on an A2 layout, lock the detail at your scale, and print to Rhino PDF with Vector Output.
+
+## Step 2: Set up the Photoshop file and layer order
+
+Put the cut above everything it should hide: the poché then covers the untidy edges of every tone, shadow and figure behind it.
+
+- Choose File > New: 594 × 420 mm, 300 pixels/inch, RGB Color, white background.
+
+- In Preferences > General, untick Resize Image During Place.
+
+- Choose File > Place Embedded for each PDF, with Crop To set to Media Box. Check that W and H read 100%.
+
+- Measure a known height with the Ruler tool. At 1:100, a 3.5 m storey must read 35 mm.
+
+- Make the groups below, listed from top to bottom.
+
+- Labels, levels, scale bar
+
+- Closing lines (hidden unless you are selecting)
+
+- Cut lines (Multiply)
+
+- Poché and ground
+
+- Light and shade
+
+- People and furniture
+
+- Lines beyond (Multiply)
+
+- Tones beyond
+
+- Trees and context
+
+- Sky
+
+Keep the lines beyond below the people, or window frames will run through their faces.
+
+## Step 3: Fill the poché and the ground
+
+Fill the cut first, as one flat tone, because every other tone is judged against it.
+
+- Show only the cut lines and closing lines.
+
+- Pick the Magic Wand: Tolerance 20, Contiguous and Sample All Layers ticked. Click inside a slab, then Shift-click the walls, roof and foundations.
+
+- Choose Select > Modify > Expand, 2 pixels, so no white halo shows beside the lines.
+
+- Choose Layer > New Fill Layer > Solid Color. In the Color Picker, set B (the brightness in HSB) to about 20%.
+
+- Give the ground its own fill layer, at the same tone or a step lighter: B 30 to 35%.
+
+If the ground becomes a heavy slab across the board, end it about 20 mm below the lowest foundation. Match the poché on your plans; how to present plans and sections compares the options and gives line weights.
+
+## Step 4: How do you show depth in a flat section?
+
+Show depth with tone: the further a surface is behind the cut, the paler it gets. Nothing shrinks with distance in a flat section, so tone has to do that work.
+
+Show all the lines, select each surface with the Magic Wand, expand by 2 pixels, and add a Solid Color fill layer in Tones beyond. Trees and sky go in their own groups. Start with these brightness values:
+
+- Just behind the cut (a stair, a gallery edge): B 78%
+
+- The back wall of the room: B 87%
+
+- Further away (a room seen through an opening): B 93%
+
+- Trees and neighbouring buildings: B 90 to 95%, flat, no outlines
+
+- Sky: white, or a gradient from very pale grey-blue to white
+
+For materials, change the hue, keep the brightness, and hold saturation (S) under about 15%. Add texture to one important surface only, in Multiply at 20 to 30%; how to render a floor plan in Photoshop shows how to size it.
+
+## Step 5: Add interior light
+
+Darken the parts of a room the light doesn't reach, then brighten the path from the opening.
+
+- Shade the room. Outline it with the Polygonal Lasso; the poché hides rough edges. Set the foreground colour to a dark warm grey and choose Layer > New Fill Layer > Gradient. Pick Foreground to Transparent, Linear, and turn the Angle until the dark end is furthest from the opening. Set the layer to Multiply at 20 to 30%.
+
+- Draw the light. Outline the beam from the edges of the opening down to the floor. Choose Select > Modify > Feather, 15 pixels. Add a Solid Color fill layer in warm white, set to Screen at 30 to 50%.
+
+- Ground the edges. On a new Multiply layer, use a soft brush (Hardness 0%, Opacity 10%) under slabs, stairs and furniture.
+
+Keep sunbeams parallel, at an angle taken from your sun study. Light only the one or two rooms the project is about.
+
+## Step 6: Add people and trees at the right scale
+
+In a flat section every standing adult is about the same height on paper, wherever they stand in the room. Making distant figures smaller is a perspective habit, and it looks wrong here.
+
+- Open the cutout and choose Image > Trim > Transparent Pixels, or the empty margin counts as part of the height.
+
+- Place it, press Ctrl+T (Cmd+T on a Mac), link W and H, and type the height: 17 mm for a 1.7 m adult at 1:100.
+
+- Put the feet exactly on the floor line.
+
+- Add a Color Overlay layer style in one mid grey, B 50 to 60%, so the figures sit between the cut and the back wall in tone.
+
+Choose people seen straight on, doing what the room is for. Size trees the same way: an 8 m tree is 80 mm tall at 1:100.
+
+## Step 7: Check the print at A1 size
+
+Print part of the section at its real size, because zooming on a screen hides weak tones and tiny labels. An A3 printer is enough.
+
+- Duplicate the file, flatten the copy, and crop it to 380 × 250 mm around the main room without resampling. Print it on A3 at 100%, not "fit to page".
+
+- Step back two metres. You should see the cut, then the lit room, then the people.
+
+- In the original, add a Black & White adjustment layer on top. The cut, people, back wall and sky should be four separate greys. Turn it off afterwards.
+
+- If the rooms print too dark, raise their tones by about 5 points of B. Leave the poché alone.
+
+Keep the layered PSD and use File > Save a Copy to make a TIFF. Place it on the A1 board in Photoshop at 100%, and crop it there, never scale it.
+
+## Worked example: a two-storey library at 1:100
+
+Imagine a community library 36 m long and 10 m high, with a double-height reading room under a roof light. At 1:100 it is 360 × 100 mm, so a 544 mm frame leaves 92 mm each side for the street and garden.
+
+You fill the cut at B 20% and the ground at 32%. The gallery edge is 78%, the back wall 87%, and the stacks beyond it 93%. The reading room gets a 25% shade gradient and one beam from the roof light. Nine figures go in: five reading, two on the stair, two at the entrance.
+
+Say the A3 test shows the garden trees pulling harder than the reading room. You would lift them from 90% to 95%, delete the two nearest the building, and print again.
+
+## Why does my section look muddy or like a collage?
+
+Muddy sections usually have too many transparent layers; collage-looking ones have parts that don't share a scale, a light direction or a palette.
+
+- The rooms are grey and dirty. Multiply layers darken each other: two 80% greys leave 64%. Keep no more than two over any surface.
+
+- The building looks like cut paper. A Drop Shadow on the poché falls on the sky as well as the rooms. Delete it and shade each room instead.
+
+- The people look pasted on. They have photo colours, different heights or baked-in shadows. Use one overlay colour and one height.
+
+- The sky takes over. A photographic sky is busier than the rooms. Replace it with white or a pale gradient.
+
+If the section is ready but the board isn't, Archi Studio, our tool, turns your plans, sections and renders into an A1 board and a matching jury deck you can edit. It uses AI, so check your school's rules, and check every drawing and scale bar against your originals.
+
+Your next step: finish one room completely, with its poché, back wall, light and one person, and print it at actual size. When it reads from two metres, use the same values across the section.
+
+## Questions students ask
+
+### What colour should the poché be in a rendered section?
+
+A near-black or dark grey is the safest choice, at about 20% brightness in Photoshop's Color Picker. One strong colour also works if it stays the darkest tone in the drawing.
+
+### How big should people be in a section at 1:100?
+
+A 1.7 m adult is 17 mm tall at 1:100, which is about 201 pixels at 300 ppi. In a flat section, people standing further back stay the same height.
+
+### Can I render a section in Photoshop without a 3D model?
+
+Yes. A 2D CAD section or a flat, straight scan of a hand drawing is enough, because poché, tone, light and people are all added in Photoshop. A 3D model only makes it quicker to get the lines seen beyond the cut.
 
 
 ---

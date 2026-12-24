@@ -138,10 +138,12 @@
   {
    "query": "how to render a section in photoshop",
    "cluster": "drawings",
-   "status": "pending",
+   "status": "done",
    "priority": 3,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "slug": "how-to-render-a-section-in-photoshop",
+   "published": "2026-12-24"
   },
   {
    "query": "how to render a floor plan in photoshop",
@@ -730,6 +732,22 @@
    "priority": 2,
    "source": "signals",
    "added": "2026-12-23"
+  },
+  {
+   "query": "how to render architectural drawings with ai without changing the design",
+   "cluster": "software-ai",
+   "status": "pending",
+   "priority": 2,
+   "source": "signals",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "architecture drawing sheet numbering for student projects",
+   "cluster": "drawings",
+   "status": "pending",
+   "priority": 2,
+   "source": "signals",
+   "added": "2026-12-24"
   }
  ],
  "refreshed": {}
