@@ -983,8 +983,8 @@
    "query": "how to present at a desk crit or pin-up",
    "cluster": "juries-thesis",
    "status": "pending",
-   "priority": 2,
-   "source": "seed",
+   "priority": 3,
+   "source": "fga-weekly-guides",
    "added": "2026-12-18"
   },
   {
@@ -1491,6 +1491,30 @@
    "status": "pending",
    "priority": 1,
    "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "how to make an architecture process book",
+   "cluster": "portfolio-career",
+   "status": "pending",
+   "priority": 3,
+   "source": "fga-weekly-guides",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "how to write an architecture cv for an internship",
+   "cluster": "portfolio-career",
+   "status": "pending",
+   "priority": 2,
+   "source": "fga-weekly-guides",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "time management in architecture school without all-nighters",
+   "cluster": "studio-skills",
+   "status": "pending",
+   "priority": 2,
+   "source": "fga-weekly-guides",
    "added": "2026-12-24"
   }
  ],
