@@ -30,7 +30,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-REPO = "akshatpagariya909-svg/archistudio-site"
+REPO = "akshat-pagaria/archistudio-site"
 WORKFLOW = "daily-carousel.yml"
 HOME = Path.home()
 STORE = HOME / "Library" / "Application Support" / "archistudio-carousel"

@@ -91,7 +91,7 @@ Repo → Settings → Secrets and variables → Actions.
      the Page token.
    - In the Access Token Debugger it should say **Expires: Never**.
 5. **Save it without showing it to anyone.** In Terminal, run the line below, paste the token, and press Enter:
-   `gh secret set META_PAGE_TOKEN --repo akshatpagariya909-svg/archistudio-site`
+   `gh secret set META_PAGE_TOKEN --repo akshat-pagaria/archistudio-site`
 6. **Test (posts nothing):** Actions → *Daily carousel* → Run workflow → action `check-accounts`. It should
    print the Page's name and `archistudioai`.
 7. **Switch on:** Variables → `FB_ENABLED` = `true`, `IG_ENABLED` = `true`.
