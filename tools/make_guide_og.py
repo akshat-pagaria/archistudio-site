@@ -18,7 +18,17 @@ GUIDES, SITE, SHARED = ROOT / "guides", "https://archistudioai.com", "https://ar
 FALLBACK = [("floor-plan", "/sample/deck/s09-plan.jpg"), ("section", "/sample/deck/s10-section.jpg"), ("question", "/sample/deck/s10-section.jpg"),
             ("thesis", "/sample/deck/s07-model-roof.jpg"), ("brief", "/sample/raw/sheet-1.jpg"), ("site", "/sample/deck/s04-site.jpg"),
             ("model", "/sample/deck/s07-model-fabric.jpg"), ("sketch", "/sample/deck/s05-sk1.jpg"), ("", "/sample/thumbs/board.jpg")]
-NAMES = {"board.jpg": "the finished A1 presentation board", "s09-plan.jpg": "a floor plan", "s10-section.jpg": "a section drawing",
+# Guides where the first picture is not the one that says it best. (The site guide's maps need their OpenStreetMap credit beside them.)
+PICK = {"how-to-present-site-analysis": "/sample/deck/s04-site.jpg",
+        "architecture-concept-diagram-ideas": "/guides/architecture-concept-diagram-ideas/concept-diagram-massing-moves.webp",
+        "architecture-jury-presentation-slides": "/guides/architecture-jury-presentation-slides/architecture-jury-presentation-12-slide-outline.webp",
+        "architecture-jury-presentation-tips": "/guides/architecture-jury-presentation-tips/architecture-jury-talk-timeline.webp",
+        "architecture-jury-presentation-ideas": "/guides/architecture-jury-presentation-ideas/architecture-jury-room-setup.webp"}
+NAMES = {"concept-diagram-massing-moves.webp": "four small massing diagrams of one building", "check-ai-render-against-your-model.webp": "a model view beside an AI version with three changes circled",
+         "architecture-jury-presentation-12-slide-outline.webp": "a 12-slide outline", "architecture-jury-talk-timeline.webp": "an eight-minute talk drawn as a timeline",
+         "architecture-jury-room-setup.webp": "a plan of a jury room", "check-plan-against-section.webp": "a plan checked against its section",
+         "architecture-sheet-sizes-compared.webp": "A sizes beside US ARCH sizes, to scale", "how-to-light-an-architecture-model-for-photos.webp": "a plan of a model lit from one side",
+         "board.jpg": "the finished A1 presentation board", "s09-plan.jpg": "a floor plan", "s10-section.jpg": "a section drawing",
          "section.jpg": "a section drawing", "plan.jpg": "a floor plan", "s04-site.jpg": "a site plan", "sheet-1.jpg": "a hand-drawn site map",
          "free-a1-architecture-board-template.webp": "the free A1 templates, a portrait and a landscape grid", "s11-axo.jpg": "an exploded axonometric drawing", "s07-model-fabric.jpg": "a study model in fabric", "s07-model-roof.jpg": "a photo of the study model"}
 CSS = """
@@ -38,6 +48,8 @@ while(s>40&&!fit())s-=2;return [s,h.offsetHeight,document.fonts.check("800 60px 
 
 
 def picture(slug, page):
+    if slug in PICK:
+        return PICK[slug]
     a = page.find("</aside>", page.find("gcta-top")); body = page[a:page.find('class="gfaq"')]
     for src in re.findall(r'<img[^>]*src="(/(?:sample|guides)/[^"]+)"', body):
         if "/gallery/" not in src:                      # other people's boards need their credit beside them
