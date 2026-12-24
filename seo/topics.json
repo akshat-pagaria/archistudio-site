@@ -1,5 +1,5 @@
 {
- "note": "Backlog for seo/pipeline.py. status: pending | done | skipped. priority 3 = first. Existing 26 guides are not listed; the planner also checks guides/ itself.",
+ "note": "Backlog for seo/pipeline.py. status: pending | done | skipped. priority: 3 first, 1 last. competition: 0-100 from seo/keywords.py (how directly the pages ranking on the `checked` date answer the query; above 45 is not written). It refills itself every run.",
  "items": [
   {
    "query": "site analysis sheet architecture",
@@ -7,23 +7,65 @@
    "status": "pending",
    "priority": 3,
    "source": "research",
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "competition": 48,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://Www.Wikipedia.org/wiki/Site_analysis",
+    "https://www.projectmanager.com/blog/site-analysis-in-architecture",
+    "https://openlab.citytech.cuny.edu/arch3512fall2025/files/2020/08/ASSIGNMENT_02_ARCH_3512_SHM_Site_Analysis.pdf",
+    "https://www.projectmanager.com/?p=63395",
+    "https://openlab.citytech.cuny.edu/arch3512f19/files/2019/08/ARCH-3512-525-Union-Street-Site-Analysis.pdf",
+    "https://cs.grinnell.edu/13030381/guniteq/tfilen/bembodyp/site+analysis+architecture.pdf",
+    "https://cs.grinnell.edu/35071098/mhopey/klistr/bembarkd/site+analysis+architecture.pdf",
+    "https://www.slideshare.net/OhoudKamal1/edwardtwhite-site-analysispdf",
+    "https://www.template.net/edit-online/382934/architecture-site-analysis",
+    "https://wikiwand.com/en/Site_analysis"
+   ]
   },
   {
-   "query": "sketch to cad: how to convert a hand drawn floor plan to cad",
+   "query": "convert hand drawn floor plan to cad",
    "cluster": "software-ai",
    "status": "pending",
    "priority": 3,
-   "source": "research",
-   "added": "2026-12-24"
+   "source": "autocomplete",
+   "added": "2026-12-24",
+   "competition": 12,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://ar5iv.labs.arxiv.org/html/1710.01802",
+    "https://www.academia.edu/76546955/Automatic_structural_scene_digitalization",
+    "https://fiverr.com/prasetioka/do-cad-drawing-of-your-floorplan",
+    "https://fiverr.com/melkamsisay3/convert-hand-drawn-plans-into-cad",
+    "https://fiverr.com/sanowarr/convert-pdf-into-cad-dwg-file",
+    "https://forums.autodesk.com/t5/autocad-forum/turing-old-floor-plans-into-acad-drawings/m-p/6521591",
+    "https://forums.autodesk.com/t5/autocad-forum/turing-old-floor-plans-into-acad-drawings/m-p/6600403",
+    "https://www-live.dfki.de/fileadmin/user_upload/import/5675_4520a864.pdf",
+    "https://www.proquest.com/docview/1965590133",
+    "https://fiverr.com/azm_artstyle/redraw-hand-sketch-into-autocad-floor-plan"
+   ]
   },
   {
-   "query": "architecture student portfolio examples explained",
+   "query": "architecture student portfolio examples",
    "cluster": "portfolio-career",
    "status": "pending",
    "priority": 3,
-   "source": "research",
-   "added": "2026-12-24"
+   "source": "autocomplete",
+   "added": "2026-12-24",
+   "competition": 15,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://ocw.mit.edu/courses/architecture/4-107-march-portfolio-seminar-fall-2003/portfolios/",
+    "https://www.ucl.ac.uk/bartlett/study/inside-bartlett/student-blogs/creating-portfolio-architecture-march",
+    "https://arch.uic.edu/node/511",
+    "https://ssa.ccny.cuny.edu/resources/other-resources/portfolio-templates/",
+    "https://ssa.ccny.cuny.edu/?p=28699",
+    "https://www.uma.edu/academics/programs/architecture/portfolios/",
+    "https://www.glendale.edu/academics/academic-divisions/technology-aviation/architecture/student-portfolios/index.html",
+    "https://arch.uic.edu/node/167",
+    "https://colorlib.com/wp/architecture-portfolios/",
+    "https://arch.rpi.edu/?p=11699"
+   ]
   },
   {
    "query": "site analysis diagram examples and symbols",
@@ -31,15 +73,43 @@
    "status": "pending",
    "priority": 3,
    "source": "research",
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "competition": 32,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://Www.Wikipedia.org/wiki/Site_analysis",
+    "https://www.conceptdraw.com/examples/symbols-of-site-analysis",
+    "https://conceptdraw.com/examples/site-analysis-graphics-symbol",
+    "https://openlab.citytech.cuny.edu/arch2330btech3sp16/2016/02/17/site-analysis/",
+    "https://www.atsdr.cdc.gov/pha-guidance/conducting_scientific_evaluations/exposure_pathways/site_conceptual_model_diagram.html",
+    "https://illustrarch.com/site-analysis-diagram-maker",
+    "https://openlab.citytech.cuny.edu/arch3512f2024/files/2020/09/Site-Strategy-diagrams-and-examples.pdf",
+    "https://www.conceptdraw.com/examples/site-analysis-arrow",
+    "https://www.slideshare.net/shibanimanimaran/site-analysis-52760381",
+    "https://www.slideshare.net/OhoudKamal1/edwardtwhite-site-analysispdf"
+   ]
   },
   {
-   "query": "architecture case study sheet layout",
+   "query": "architecture case study sheet composition",
    "cluster": "juries-thesis",
    "status": "pending",
    "priority": 3,
-   "source": "research",
-   "added": "2026-12-24"
+   "source": "autocomplete",
+   "added": "2026-12-24",
+   "competition": 6,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://www.andrew.cmu.edu/course/48-105/projects/Past%20years/S12%202e%20Analysis.pdf",
+    "https://www.sei.cmu.edu/library/case-studies-in-software-architecture/",
+    "https://www.andrew.cmu.edu/course/48-200-gutschow/past_projects/F07/F07 0 Summer Study.pdf",
+    "https://www.academia.edu/6568642/Composing_Heterogeneous_Software_Architectures",
+    "https://www.andrew.cmu.edu/course/48-105/projects/Past%20years/S13%202c%20Analysis.pdf",
+    "https://sei.cmu.edu/architecture/casestudies/index.cfm",
+    "https://www.slideshare.net/slideshow/ai-acasestudy/29007276",
+    "https://guides.library.cmu.edu/architecture/design_composition",
+    "https://apps.dtic.mil/sti/tr/pdf/ADA288356.pdf",
+    "https://ocw.mit.edu/courses/16-355j-software-engineering-concepts-fall-2005/4b3577da7baf3801621e092a5fa32b92_intro_softarch.pdf"
+   ]
   },
   {
    "query": "architecture internship portfolio",
@@ -47,7 +117,21 @@
    "status": "pending",
    "priority": 3,
    "source": "research",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 53,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://fr.slideshare.net/LeilaSrinivasan/making-an-architectural-portfolio-for-internship",
+    "https://issuu.com/priyankanakkella/docs/portfolio",
+    "https://careerhub.ufl.edu/resources/architecture-portfolio-guide/",
+    "https://simplify.jobs/blog/architecture-internships-student-portfolio",
+    "https://openlab.citytech.cuny.edu/arch12101291/files/2015/02/Architecture_Portfolio_Prof_Beita.pdf",
+    "https://issuu.com/phoebelam408/docs/arch_portfolio",
+    "https://openlab.citytech.cuny.edu/lsalcedo-eportfolio/?p=264",
+    "https://pah.arizona.edu/internships/yentema-sambiani",
+    "https://illustrarch.com/articles/77198-architecture-portfolio-internship.html",
+    "https://archinect.com/bashar_ahmad"
+   ]
   },
   {
    "query": "ai architecture presentation board generator",
@@ -55,23 +139,65 @@
    "status": "pending",
    "priority": 3,
    "source": "research",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 14,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://www.jotform.com/ai/presentation-agent/templates/architecture-presentation-template",
+    "https://www.archdaily.com/catalog/us/products/38861/whatsapp:/send",
+    "https://www.archdaily.com/catalog/us/products/38861/how-to-create-board-templates-for-architecture-teams-rundiffusion",
+    "https://miro.com/presentations/slides-it-leaders/",
+    "https://monday.com/blog/ai-agents/ai-for-powerpoint/",
+    "https://illustrarch.com/artificial-intelligence/26170-new-architectural-presentation-trends-with-ai.html",
+    "https://openasset.com/blog/best-architecture-presentation-board-ideas/",
+    "https://www.archdaily.com/catalog/us/products/37234/how-to-create-architectural-presentation-boards-lumion",
+    "https://miro.com/presentations/slides-architecture-firms/",
+    "https://miro.com/presentations/"
+   ]
   },
   {
-   "query": "sun path diagram explained for site analysis",
+   "query": "sun path diagram architecture",
    "cluster": "diagrams",
    "status": "pending",
    "priority": 3,
-   "source": "research",
-   "added": "2026-12-24"
+   "source": "autocomplete",
+   "added": "2026-12-24",
+   "competition": 64,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://www.designingbuildings.co.uk/wiki/Sun%20path%20diagram",
+    "https://www.designingbuildings.co.uk/wiki/Talk:Sun path diagram",
+    "https://www.designingbuildings.co.uk/wiki/Sun_path_diagram",
+    "https://www.designingbuildings.co.uk/wiki/Talk:Sun_path_diagram",
+    "https://illustrarch.com/?p=114874",
+    "https://taylorandfrancis.com/knowledge/Engineering_and_technology/Power_%26_energy/Sun_path",
+    "https://techniques-ingenieur.fr/en/resources/article/ti252/sun-and-architecture-c3311/v1",
+    "https://www.taylorfrancis.com/books/9781315708041/chapters/10.4324/9781315708041-3",
+    "https://ases.org/?p=1393",
+    "https://www.taylorfrancis.com/chapters/mono/10.1201/9781315119649-7/solar-geometry-pablo-la-roche"
+   ]
   },
   {
-   "query": "sketch to render ai prompts for architecture drawings",
+   "query": "sketch to render ai prompt",
    "cluster": "software-ai",
    "status": "pending",
    "priority": 3,
-   "source": "research",
-   "added": "2026-12-24"
+   "source": "autocomplete",
+   "added": "2026-12-24",
+   "competition": 14,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://dreamina.capcut.com/ai-image/sketch-generators-compared",
+    "https://dreamina.capcut.com/ai-image/best-ai-tools-to-turn-sketch-into-rendering",
+    "https://help.sketchup.com/cs/generating-output-text-prompts",
+    "https://help.sketchup.com/en/generating-output-text-prompts",
+    "https://help.sketchup.com/hu/generating-output-text-prompts",
+    "https://runway.com/resources/sketch-render-ai",
+    "https://help.sketchup.com/pl/generating-output-text-prompts",
+    "https://help.sketchup.com/generating-output-text-prompts",
+    "https://help.sketchup.com/sv/generating-output-text-prompts",
+    "https://runway.com/articles/sketch-render-ai"
+   ]
   },
   {
    "query": "architecture thesis report and thesis book format",
@@ -79,15 +205,43 @@
    "status": "pending",
    "priority": 3,
    "source": "research",
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "competition": 9,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://my.uq.edu.au/node/740",
+    "https://my.uq.edu.au/information-and-services/higher-degree-research/my-thesis/1-thesis-preparation/architectural-thesis-format",
+    "https://www.arc.miami.edu/_assets/pdf/architectural_thesis.pdf",
+    "https://www.scribd.com/document/472247291/REPORT-FORMAT-THESIS",
+    "https://www.scribd.com/document/498517088/Architectural-Thesis",
+    "https://www.scribd.com/document/498575094/Architectural-Thesis",
+    "https://www.scribd.com/document/406581452/thesis-submission-requirement",
+    "https://he.kendallhunt.com/product/guide-design-thesis-architecture",
+    "https://www.ucl.ac.uk/module-catalogue/modules/design-thesis-report-BARC0057",
+    "https://archthesis.mit.edu/formatting"
+   ]
   },
   {
-   "query": "precedent study architecture example and layout",
+   "query": "precedent study architecture example",
    "cluster": "juries-thesis",
    "status": "pending",
    "priority": 3,
-   "source": "research",
-   "added": "2026-12-24"
+   "source": "autocomplete",
+   "added": "2026-12-24",
+   "competition": 18,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://designingbuildings.co.uk/wiki/Talk:Precedent study",
+    "https://designingbuildings.co.uk/wiki/Precedent study",
+    "https://openpublishing.library.umass.edu/btes/article/3491/galley/3115/download",
+    "https://www.designingbuildings.co.uk/wiki/Precedent_study",
+    "https://www.designingbuildings.co.uk/wiki/Precedent analysis",
+    "https://www.designingbuildings.co.uk/wiki/Precedent_analysis",
+    "https://journals.uc.edu/index.php/ncbds/article/download/731/711/",
+    "https://www.slideshare.net/cghfranck/aibd-first-tuesday-precedent",
+    "https://www.slideshare.net/slideshow/aibd-first-tuesday-precedent/22446448",
+    "https://prezi.com/u1d_akplq1o0/precedent-study"
+   ]
   },
   {
    "query": "circulation diagram architecture floor plan",
@@ -95,7 +249,21 @@
    "status": "pending",
    "priority": 3,
    "source": "research",
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "competition": 19,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://www.bricknbolt.com/blogs-and-articles/home-design-guide/circulation-diagram-in-architecture",
+    "https://illustrarch.com/articles/architectural-diagrams/74409-circulation-diagrams.html",
+    "https://illustrarch.com/?p=74409",
+    "https://illustrarch.com/?p=27045",
+    "https://illustrarch.com/articles/architectural-diagrams/12636-architectural-diagram-types-4-circulation-diagrams.html",
+    "https://issuu.com/andrew-chaplin/docs/architecture_of_diagrams/26",
+    "https://illustrarch.com/articles/architectural-diagrams/27045-what-is-architectural-circulation-diagram.html",
+    "https://illustrarch.com/articles/architectural-diagrams/74847-circulation-flow-diagrams.html",
+    "https://illustrarch.com/?p=74847",
+    "https://www.cambridge.org/core/product/17830B95C3A0B8120CE87C6F8610AA66"
+   ]
   },
   {
    "query": "architecture resume examples for students",
@@ -103,7 +271,21 @@
    "status": "pending",
    "priority": 3,
    "source": "research",
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "competition": 75,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://enhancv.com/resume-examples/architecture-student/",
+    "https://www.sandiego.edu/careers/documents/torero-career-guide/Sample Architecture Resume.pdf",
+    "https://studentsuccess.utk.edu/wp-content/uploads/2026/08/architecture-resume.pdf",
+    "https://vcea.wsu.edu/student-success/?p=7771",
+    "https://careerdocs.charlotte.edu/resumes/AMD/Architecture Resume Example.pdf",
+    "https://resume.io/amp/resume-examples/architect",
+    "https://zety.com/au/blog/architecture-cv-example",
+    "https://www.beamjobs.com/resumes/architecture-resume-examples",
+    "https://resumetrick.com/blog/architecture-student-resume-examples.html",
+    "https://enhancv.com/resume-skills/architecture"
+   ]
   },
   {
    "query": "bubble diagram architecture examples and symbols",
@@ -111,7 +293,21 @@
    "status": "pending",
    "priority": 3,
    "source": "research",
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "competition": 24,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://edrawsoft.com/bubble-diagram-symbols.php",
+    "https://www.edrawsoft.com/bubble-diagram-symbols.html",
+    "https://www.edrawsoft.com/article/bubble-diagram-in-architecture.html",
+    "https://illustrarch.com/?p=15910",
+    "https://illustrarch.com/bio/go/134149/bb3a572070321/?i=0&lang=en",
+    "https://learn.microsoft.com/en-ca/azure/well-architected/architect-role/design-diagrams",
+    "https://learn.microsoft.com/hr-hr/azure/well-architected/architect-role/design-diagrams",
+    "https://www.conceptdraw.com/examples/architecture-wall-symbols-and-window",
+    "https://learn.microsoft.com/nb-no/azure/well-architected/architect-role/design-diagrams",
+    "https://illustrarch.com/?p=35300"
+   ]
   },
   {
    "query": "architecture cover letter for internship",
@@ -119,7 +315,21 @@
    "status": "pending",
    "priority": 3,
    "source": "research",
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "competition": 69,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://www.kennesaw.edu/careers/docs/coverletterarch.pdf",
+    "https://zety.com/blog/cover-letter-for-architecture-internship-example/t3a",
+    "https://zety.com/blog/cover-letter-for-architecture-internship-example",
+    "https://enhancv.com/cover-letter-examples/architecture-intern/",
+    "https://nathanmyo.commons.gc.cuny.edu/?p=2",
+    "https://www.template.net/edit-online/410881/architecture-student-internship-cover-letter",
+    "https://openlab.citytech.cuny.edu/elliseng3771d582sp2015/files/2015/03/garcia_isaias-COVER-LETTER-FINAL.pdf",
+    "https://www.template.net/edit-online/400571/architecture-internship-cover-letter",
+    "https://www.livecareer.com/cover-letter/examples/architecture/architectural-intern",
+    "https://tealhq.com/cover-letter-example/architectural-intern"
+   ]
   },
   {
    "query": "architecture concept statement examples",
@@ -127,7 +337,21 @@
    "status": "pending",
    "priority": 3,
    "source": "research",
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "competition": 14,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://swehb.nasa.gov/x/CwT7",
+    "https://illustrarch.com/architectural-concept/107649-concept-statement-architecture.html",
+    "https://swehb.nasa.gov/spaces/7150/pages/16450571/7.07+-+Software+Architecture+Description",
+    "https://atlas-connect-forum.web.cern.ch/SDP/Architecture_Concepts.htm",
+    "https://apphaus.sap.com/resource/identify-the-scope-of-your-architecture",
+    "https://illustrarch.com/architectural-styles/97485-architectural-concepts.html",
+    "https://openlab.citytech.cuny.edu/etioarch1212sp23/files/2023/02/Short-concept-description_2-Examples.pdf",
+    "https://oreilly.com/library/view/beautiful-architecture/9780596155780/ch01.html",
+    "https://export.arxiv.org/pdf/1810.12265",
+    "https://www.scribd.com/document/657665597/Concepts-in-Architecture"
+   ]
   },
   {
    "query": "first year architecture portfolio",
@@ -135,7 +359,21 @@
    "status": "pending",
    "priority": 3,
    "source": "research",
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "competition": 22,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://www.uta.edu/academics/schools-colleges/cappa/academics/architecture/first-year-foundations",
+    "https://issuu.com/evergreenevangreene/docs/1st_year_portfolio_final_",
+    "https://pt.slideshare.net/AlexJones231/2017-fall-semester-portfolio-83466813",
+    "https://www.ucl.ac.uk/bartlett/study/inside-bartlett/student-blogs/creating-portfolio-architecture-march",
+    "https://issuu.com/polinamorova/docs/portfolio_2016-ilovepdf-compressed",
+    "https://issuu.com/christinebanister/docs/foundation_portfolio_comp",
+    "https://www.architecture.com/-/media/GatherContent/Paywalled-resource-with-many-PDFs-VPC/Additional-Documents/Preparing-your-first-architectural-portfolio-2020pdf.pdf",
+    "https://issuu.com/rupambose/docs/1styrportfolio",
+    "https://issuu.com/davidkittermaniii/docs/first_year_portfolio",
+    "https://arch.gatech.edu/2021-portfolio-competition"
+   ]
   },
   {
    "query": "masters architecture portfolio",
@@ -143,15 +381,43 @@
    "status": "pending",
    "priority": 3,
    "source": "research",
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "competition": 42,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://onlinemasters.rit.edu/?p=1428",
+    "https://onlinemasters.rit.edu/admissions/application-requirements/portfolio/",
+    "https://issuu.com/mreyn_arch/docs/reynolds_portfolio_2023_issuu",
+    "https://arch.be.uw.edu/wp-content/uploads/sites/5/2016/04/M-ARCH_portfolio-tips_092014.pdf",
+    "https://www.hartford.edu/academics/schools-colleges/ceta/admission/_images-admission/march-portfolio-instructions-3-10-2023.pdf",
+    "https://sheffield.ac.uk/architecture-landscape/postgraduate/masters/apply/architecture/portfolio",
+    "https://www.sheffield.ac.uk/architecture/postgraduate/masters/how-apply/design-portfolio-guidance",
+    "https://www.arch.columbia.edu/books/reader/634-architecture-portfolios",
+    "https://www.arch.columbia.edu/books/reader/509-architecture-portfolios&sa=U&ved=2ahUKEwip4orAy9eCAxXVIRAIHYRfCmY4FBAWegQIBxAC&usg=AOvVaw3x87t8eqc-P-na2z7WUnOi",
+    "https://Www.Leedsbeckett.Ac.Uk/-/media/files/student-hub/admissions/tt_marchportfolio.pdf"
+   ]
   },
   {
-   "query": "architecture entourage people and trees for drawings",
+   "query": "architecture entourage people",
    "cluster": "drawings",
    "status": "pending",
    "priority": 3,
-   "source": "research",
-   "added": "2026-12-24"
+   "source": "autocomplete",
+   "added": "2026-12-24",
+   "competition": 11,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://oaktrust.library.tamu.edu/bitstream/handle/1969.1/188485/ANAYA-FINALTHESIS-2021.pdf",
+    "https://archdaily.com/us/tag/how-to/page/2",
+    "https://www.koozarch.com/archipelago/place-for-entourage",
+    "https://visualizingarchitecture.com/entourage-density/",
+    "https://elderlyentourage.cargo.site/About",
+    "https://oregondigital.org/collections/arch-entourage?locale=en",
+    "https://www.studiomatrx.org/students/drawing-fundamentals/entourage-scale-figures",
+    "https://www.mak.at/en/program/exhibitions/entourage",
+    "https://www.archdaily.com/page/2549",
+    "https://wikipedia.com/wiki/Architecture"
+   ]
   },
   {
    "query": "architecture competition board layout",
@@ -159,7 +425,21 @@
    "status": "pending",
    "priority": 3,
    "source": "research",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 42,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://www.archdaily.com/1113735/competition-board-layout-dos-and-donts",
+    "https://openlab.citytech.cuny.edu/arch1191fall2013/files/2012/03/Page-Layout-Lecture-and-Samples.pdf",
+    "https://www.slideshare.net/slideshow/presentation-board-layout/48490394",
+    "https://illustrarch.com/articles/architectural-presentation/14040-architecture-presentation-boards-examples-layout.html",
+    "https://illustrarch.com/?p=14040",
+    "https://illustrarch.com/bio/go/134149/bb3a572070321/?i=3&lang=en",
+    "https://illustrarch.com/articles/architectural-presentation/11097-successful-architectural-presentation-boards.html",
+    "https://www.portfoliobox.com/magazine/presentation-board-architecture-layout",
+    "https://illustrarch.com/articles/architectural-presentation/14040-successful-architectural-presentation-boards-3.html",
+    "https://competitions.archi/tag/how-to-make-your-presentation-board-stand-out-5-simple-tips-to-improve-your-architecture-panels/"
+   ]
   },
   {
    "query": "zoning diagram architecture example",
@@ -167,7 +447,21 @@
    "status": "pending",
    "priority": 3,
    "source": "research",
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "competition": 39,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://planning.lacity.gov/odocument/c34162a4-a1e9-474d-bd18-f4dea44ca58a/Station3_2_ZoningSystem.pdf",
+    "https://planning.lacity.gov/odocument/658badbe-4028-497f-9c96-7cd642b72976/PL_-5_Corridor_Zoning-System.pdf",
+    "https://illustrarch.com/articles/architectural-diagrams/75204-architectural-zoning-diagrams.html",
+    "https://illustrarch.com/?p=75204",
+    "https://city.milwaukee.gov/Designguidelines/UrbanDesignComponents.htm",
+    "https://openlab.citytech.cuny.edu/arch3612f2020/?p=9026",
+    "https://openlab.citytech.cuny.edu/archtechrevittraining/files/2011/08/zoning-envelope.pdf",
+    "https://www.cottonwoodheights.utah.gov/city-services/community-development/zoning-illustrations",
+    "https://planning.org/pas/reports/report165.htm",
+    "https://learnarchitecture.net/architectural-diagrams/31794-architecture-zoning-diagrams-2.html"
+   ]
   },
   {
    "query": "architecture portfolio table of contents",
@@ -175,7 +469,21 @@
    "status": "pending",
    "priority": 3,
    "source": "research",
-   "added": "2026-12-19"
+   "added": "2026-12-19",
+   "competition": 19,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://issuu.com/simonmartignago/docs/job_portfolio_-_extended/s/23792216",
+    "https://www.graduateschool.edu/learn/interior-design/cohesive-portfolio-design",
+    "https://www.slideshare.net/slideshow/selected-works-pittman-dontavious/48660690",
+    "https://hellobonsai.com/blog/building-an-architecture-portfolio",
+    "https://www.anglia.ac.uk/science-and-engineering/engineering-and-the-built-environment/school-of-architecture-and-planning/portfolio-preparation",
+    "https://cedreo.com/blog/create-impactful-architecture-portfolio/",
+    "https://www.slideshare.net/slideshow/portfolio-en-5098663/5098663",
+    "https://www.kennesaw.edu/cacm/academics/architecture/docs/nicole-rodriguez-2019.pdf",
+    "https://www.adobe.com/uk/express/discover/how-to/portfolio/architecture",
+    "https://learnarchitecture.net/architectural-portfolio/6137-architecture-portfolio-table-of-contents.html"
+   ]
   },
   {
    "query": "architecture portfolio cover page ideas",
@@ -183,7 +491,21 @@
    "status": "pending",
    "priority": 3,
    "source": "research",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 27,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://www.adobe.com/uk/express/discover/ideas/cover/page/portfolio",
+    "https://archinect.com/forum/thread/150411214/march-portfolio-cover-page-and-graphic-design",
+    "https://www.adobe.com/uk/express/discover/how-to/portfolio/architecture",
+    "https://www.template.net/edit-online/576161/architecture-portfolio-cover-page",
+    "https://www.cake.me/resources/architecture-portfolio",
+    "https://brandon-hubbard-9f2b.squarespace.com/blog/10-architecture-portfolio-example-covers",
+    "https://www.cake.me/resources/portfolio/architecture-portfolio?locale=en",
+    "https://www.architecturelab.net/architecture-portfo",
+    "https://www.archdaily.com/872418/the-best-architecture-portfolio-designs",
+    "https://www.architecturelab.net/architecture-portfolio/attachment/phoebe-hiu-nam-leung-architecture-porfolio-design-and-cover-3/"
+   ]
   },
   {
    "query": "how to make a site model with contours",
@@ -191,7 +513,21 @@
    "status": "pending",
    "priority": 3,
    "source": "research",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 75,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://app-help.vectorworks.net/2026/eng/VW2026_Guide/SiteModel1/Editing_site_model contours.htm",
+    "https://forums.sketchup.com/t/working-with-contours/57326.md",
+    "https://app-help.vectorworks.net/2019/eng/VW2019_Guide/SiteModel1/Editing_Site_Model_Contours.htm",
+    "https://app-help.vectorworks.net/2024/eng/VW2024_Guide/SiteModel1/Editing_site_model contours.htm",
+    "https://app-help.vectorworks.net/2025/eng/VW2025_Guide/SiteModel1/Editing_site_model contours.htm",
+    "https://app-help.vectorworks.net/2017/eng/VW2017_Guide/SiteModel1/Creating_a_Contour.htm",
+    "https://app-help.vectorworks.net/2023/eng/VW2023_Guide/SiteModel1/Editing_site_model contours.htm",
+    "https://app-help.vectorworks.net/2022/eng/VW2023_Guide/SiteModel1/Editing_site_model contours.htm",
+    "https://app-help.vectorworks.net/2022/eng/VW2022_Guide/LandingPage/..\\SiteModel1\\Editing_site_model contours.htm",
+    "https://app-help.vectorworks.net/2022/eng/VW2023_Guide/SiteModel1/Creating_a_contour.htm"
+   ]
   },
   {
    "query": "how to make an architecture presentation board in photoshop",
@@ -219,7 +555,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 16,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://www.scribd.com/document/494933913/Board-Composition-Tutorial",
+    "https://www.umass.edu/landscape-planning/media/1800/download",
+    "https://illustrarch.com/bio/go/134149/bb3a572070321/?i=3&lang=en",
+    "https://www.scribd.com/document/334480194/Illustrator-Tutorial",
+    "https://openlab.citytech.cuny.edu/arch1191fall2013/files/2012/03/Page-Layout-Lecture-and-Samples.pdf",
+    "https://illustrarch.com/?p=133495",
+    "https://www.udemy.com/course/presentations-for-architecture-project-boards/",
+    "https://illustrarch.com/?p=11097",
+    "https://ecampusontario.pressbooks.pub/studioskills/?p=63",
+    "https://www.archdaily.com/catalog/us/products/37234/how-to-create-architectural-presentation-boards-lumion"
+   ]
   },
   {
    "query": "how to make an architecture presentation board in powerpoint",
@@ -227,7 +577,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 51,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://www.thebricks.com/resources/how-to-make-an-architectural-presentation-in-powerpoint",
+    "https://amydifewore1965.blogspot.com/2022/02/how-to-make-architectural-portfolio-in.html",
+    "https://www.thebricks.com/resources/how-to-make-an-architectural-presentation-in-powerpoint-using-ai",
+    "https://miro.com/presentations/slides-architecture-firms/",
+    "https://slidegenius.com/cm-faq-category/architectural-presentations",
+    "https://www.slidegenius.com/cm-faq-question/what-are-some-tips-for-creating-architectural-presentations-in-powerpoint",
+    "https://www.thebricks.com/resources/how-to-make-a-presentation-board-in-powerpoint",
+    "https://issuu.com/haandmad/docs/architecture_presentation_board_tips",
+    "https://www.slidescarnival.com/tag/architecture",
+    "https://www.skillshare.com/en/classes/architectural-and-design-presentations-for-beginners/1666918969"
+   ]
   },
   {
    "query": "canva for architecture presentation boards",
@@ -235,7 +599,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 18,
+   "checked": "2026-12-24",
+   "serp": [
+    "https://www.canva.com/templates/presentations/architecture/",
+    "https://www.canva.com/de_de/praesentationen/vorlagen/architektur/",
+    "https://structnestarch.gumroad.com/l/ijaxqv",
+    "https://structnestarch.gumroad.com/l/STRUCTNESTCNV",
+    "https://www.canva.com/fr_fr/presentations/modeles/architecture/",
+    "https://structnestarch.gumroad.com/l/yvmqfr",
+    "https://www.canva.com/pt_pt/apresentacoes/modelos/arquitectura/",
+    "https://structnestarch.gumroad.com",
+    "https://www.canva.com/pt_br/apresentacoes/modelos/arquitetura/",
+    "https://creativearchitect.gumroad.com/l/Canvatemplate"
+   ]
   },
   {
    "query": "how to make a hero image for an architecture board",
@@ -914,6 +1292,206 @@
    "source": "signals",
    "added": "2026-12-24",
    "note": "merged"
+  },
+  {
+   "query": "site analysis sheet interior design",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "site analysis diagram architecture",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "site analysis architecture examples",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "site analysis architecture ai",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "site analysis architecture board",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "site analysis architecture thesis",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "bubble diagram architecture legend",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "bubble diagram architecture residential",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "bubble diagram landscape architecture",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "zoning diagram interior architecture",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "circulation diagram architecture examples",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "circulation diagram landscape architecture",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "circulation flow diagram architecture",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "simple circulation diagram architecture",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "axon massing diagram architecture",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "what is a massing diagram in architecture",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "figure ground mapper",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "literature case study architecture sheets",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "live case study sheets architecture",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "case study in architecture",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "architecture case study examples",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "architecture school case study",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "what is a concept statement in architecture",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "concept sheet architecture ideas",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
+  },
+  {
+   "query": "architecture design concept sheet",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-24"
   }
  ],
  "refreshed": {}

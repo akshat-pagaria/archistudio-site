@@ -24,6 +24,12 @@ Check, in order:
 7. Polish: no hype words or filler intros, British spelling, sensible headings, FAQ answers stand on their own,
    the H1, `<title>` and meta description fit the query.
 
+8. Usefulness, claude-seo's people-first test (`seo/claude-seo/skills/seo-content/SKILL.md`, the Who/How/Why and E-E-A-T
+   sections; the product and honesty rules above come first): does the guide add something the ranking pages don't? The
+   plan was in `seo/drafts/{slug}.brief.md` under Information Gain: is it really delivered? If the guide only
+   repeats what is already out there, or repeats an existing guide in `guides/`, that is a FAIL. Claimed personal
+   experience or tests are a FAIL.
+
 Minor style nits alone are not a FAIL; list them anyway so the writer can fix them.
 
 Reply with ONLY a JSON object, no code fence:
