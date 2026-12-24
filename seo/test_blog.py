@@ -101,6 +101,19 @@ def test_plan_fallback():
         gp.claude = real
 
 
+def test_asked_for_goes_first():
+    items = [{"query": "b", "cluster": "x", "status": "pending", "next": 2}, {"query": "a", "cluster": "x", "status": "pending", "next": 1, "notes": "due 13 Jan"},
+             {"query": "c", "cluster": "x", "status": "done", "next": 0.5}, {"query": "d", "cluster": "x", "status": "pending"}]
+    assert [t["query"] for t in gp.asked_for({"items": items})] == ["a"]
+    assert gp.asked_for({"items": items[2:]}) == []
+    old, gp.claude = gp.claude, lambda *a, **k: (_ for _ in ()).throw(RuntimeError("offline"))
+    try:
+        got = gp.plan_new({"items": items}, [], gp.asked_for({"items": items}))
+    finally:
+        gp.claude = old
+    assert got[0]["query"] == "a" and "due 13 Jan" in got[0]["angle"]
+
+
 def test_review_needs_checked_facts():
     real, choice = gp.claude, {"slug": "x", "query": "q"}
     facts = [{"fact": str(i), "how": "https://a.com", "ok": True} for i in range(4)]

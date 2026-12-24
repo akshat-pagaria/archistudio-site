@@ -301,10 +301,22 @@ def plan_new(topics: dict, gsc: list[dict], short: list[dict]) -> list[dict]:
         while (GUIDES / slug).exists() or slug in taken:
             slug = (slug[:54] + "-guide").strip("-") if not slug.endswith("-guide") else slug + "-2"
         taken.add(slug)
+        notes = next((t.get("notes") for t in topics["items"] if t["query"] == c["query"]), None)
+        if notes:
+            c["angle"] = f"{c.get('angle') or ''} Notes from the research (check each before using it): {notes}".strip()
         c.update({"mode": "new", "slug": slug, "angle": c.get("angle") or "",
                   "group": c.get("group") if c.get("group") in GROUPS else "Drawings"})
         c["related"] = pick_related(c, guides)
     return picks[:MAX_TOPICS]
+
+
+def asked_for(topics: dict) -> list[dict]:
+    """The topic marked "next": 1, 2, 3 ... in seo/topics.json (lowest first), written before anything from the shortlist.
+    For topics with a date on them, such as application deadlines. Its "notes" (sources, dates) go to the writer."""
+    marked = [t for t in topics["items"] if t.get("next") and t.get("status") == "pending"]
+    for t in marked:
+        t.setdefault("competition", -1)
+    return sorted(marked, key=lambda t: t["next"])[:1]
 
 
 def make_brief(choice: dict) -> str:
@@ -1056,7 +1068,8 @@ def main() -> int:
         if args.research_only:
             TOPICS.write_text(json.dumps(topics, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
             return 0
-        choices = plan_new(topics, gsc, short) if short else []
+        choices = plan_new(topics, gsc, first) if (first := asked_for(topics)) else []
+        choices += plan_new(topics, gsc, [t for t in short if t not in first])[:MAX_TOPICS - len(choices)] if short else []
     if not choices:
         if not args.dry_run:
             save_topics(topics, "Guide bot: backlog update, no low-competition query found")

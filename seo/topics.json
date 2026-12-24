@@ -2,6 +2,36 @@
  "note": "Backlog for seo/pipeline.py. status: pending | done | skipped. priority: 3 first, 1 last. competition: 0-100 from seo/keywords.py (how directly the pages ranking on the `checked` date answer the query; above 45 is not written). It refills itself every run.",
  "items": [
   {
+   "query": "architecture school application portfolio",
+   "cluster": "portfolio-career",
+   "status": "pending",
+   "priority": 3,
+   "next": 1,
+   "source": "research",
+   "added": "2026-12-24",
+   "notes": "For applicants to a first architecture degree, many with no architecture work yet; our other portfolio guide covers master's and jobs, so link to it rather than repeat it. Say what tutors want to see (observational drawing, models, photography, process) and give a page-by-page example. Dates seen on 24 Dec 2026: UCAS equal consideration 13 January 2027 (ucas.com dates page); Cornell B.Arch regular decision 2 January (aap.cornell.edu/admissions/undergraduate/architecture). Give only dates opened on the school's own page, name the year, and tell readers to check their school. Cover the UK, US and Canada."
+  },
+  {
+   "query": "what to do with site analysis before massing",
+   "cluster": "diagrams",
+   "status": "pending",
+   "priority": 3,
+   "next": 2,
+   "source": "research",
+   "added": "2026-12-24",
+   "notes": "Students keep asking how findings turn into a design move. One worked example from finding to massing decision, step by step. Our site analysis guide covers doing and presenting the analysis: link to it, don't repeat it."
+  },
+  {
+   "query": "how to recover after a bad architecture crit",
+   "cluster": "jury",
+   "status": "pending",
+   "priority": 3,
+   "next": 3,
+   "source": "research",
+   "added": "2026-12-24",
+   "notes": "The most repeated, emotional question on student forums. A calm plan for the next hour, day and week: write down what was said, sort it, choose what to act on, book the tutor. Use both words, crit and jury. No invented stories. Mention school support services plainly for anyone struggling."
+  },
+  {
    "query": "site analysis sheet architecture",
    "cluster": "diagrams",
    "status": "pending",
