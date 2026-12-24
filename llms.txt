@@ -24,7 +24,7 @@
 
 ## Guides for architecture students
 
-Free, hand-written answers to questions students ask about boards, juries, drawings and design. All of them: https://archistudioai.com/guides/
+Free answers to questions students ask about boards, juries, drawings and design. All of them: https://archistudioai.com/guides/
 
 - [A1 sheet layout ideas for architecture students: 8 layouts that work](https://archistudioai.com/guides/a1-sheet-layout-ideas/): Eight A1 sheet layouts for architecture boards, from hero-and-strip to section band and exploded axonometric, with when each one works and when it fails.
 - [AI tools for architecture students: an honest roundup](https://archistudioai.com/guides/ai-tools-for-architecture-students/): What AI tools are really useful for in architecture school: chat assistants, image generators, AI rendering, analysis, plan generators and layout tools.

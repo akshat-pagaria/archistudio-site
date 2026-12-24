@@ -94,7 +94,7 @@ def main():
         '',
         '## Guides for architecture students',
         '',
-        'Free, hand-written answers to questions students ask about boards, juries, drawings and design. '
+        'Free answers to questions students ask about boards, juries, drawings and design. '
         f'All of them: {SITE}guides/',
         '',
     ] + [f'- [{g["title"]}]({g["url"]}): {g["desc"]}' for g in gs] + [

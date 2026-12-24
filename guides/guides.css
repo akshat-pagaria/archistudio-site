@@ -26,6 +26,7 @@
 .gcta-go .btn.shiny { display: flex; width: 100%; }
 .gcta-end { margin-top: 26px; background: var(--ink); }
 .gcta-end .kicker, .gpage .gcta-end .gcta-hd { color: var(--paper); }
+.gpage .gcta .gcta-sub a, .gpage .gcta .gcta-sub a:visited { color: inherit !important; text-decoration: underline; text-decoration-color: currentColor; text-underline-offset: 3px; }
 .gpage .gcta-end .gcta-sub { color: var(--paper); opacity: .82; }
 .gcta-end .btn.shiny { box-shadow: 4px 4px 0 var(--coral); }
 @media (min-width: 680px) {
