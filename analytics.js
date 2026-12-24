@@ -51,4 +51,13 @@
   window.addEventListener('hashchange', countOpened);
   window.addEventListener('popstate', countOpened);
   window.addEventListener('load', countOpened);
+
+  // Moving between the tools (24 Dec 2026): a click on a tab, or on a card for another tool, counts as nav/<what>/<from>-to-<to>.
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a.tab, a.nx, a.ts-tool');
+    if (!a) return;
+    var name = function (p) { return p.replace(/^\/|\/(index\.html)?$/g, '').replace(/\//g, '-') || 'board'; };
+    var kind = a.matches('.tab') ? 'tab' : a.closest('.nextup') ? 'finished' : 'card';
+    window.fgaEvent('nav/' + kind + '/' + name(location.pathname) + '-to-' + name(a.pathname), 'Tools · ' + kind);
+  });
 })();

@@ -23,14 +23,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=JetBrains+Mono:wght@500;600&display=swap">
-<link rel="stylesheet" href="../app.css?v=3c2bdedf">
+<link rel="stylesheet" href="../app.css?v=b50c27ec">
 <link rel="stylesheet" href="pb.css?v=4">
 <script src="../analytics.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Portfolio Builder","url":"https://archistudioai.com/portfolio-builder/","description":"Turns a student's renders, drawings and CV into a laid-out architecture portfolio: a print PDF, a screen PDF and a 5-page work sample.","applicationCategory":"DesignApplication","operatingSystem":"Web","image":"https://archistudioai.com/portfolio-builder/samples/share.jpg","offers":{"@type":"Offer","price":"14.49","priceCurrency":"USD","url":"https://archistudioai.com/portfolio-builder/"},"publisher":{"@id":"https://archistudioai.com/#org"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://archistudioai.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://archistudioai.com/tools/"},{"@type":"ListItem","position":3,"name":"Portfolio Builder","item":"https://archistudioai.com/portfolio-builder/"}]}</script>
 </head>
 <body data-screen="portfolio-home">
-<header class="top lnav"><a class="logo" href="../"><i aria-hidden="true">✦</i>Archi Studio</a><span class="spacer"></span><a class="btn small ghost hide-phone" href="../tools/">All tools</a><a class="btn small on" href="#make">Start</a></header>
+<header class="top lnav"><a class="logo" href="../"><i aria-hidden="true">✦</i>Archi Studio</a><nav class="tabs" aria-label="Tools"><a class="tab c-lime" href="../">Board</a><a class="tab c-lilac" href="../portfolio-builder/" aria-current="page">Portfolio</a></nav><span class="spacer"></span><nav class="llinks hide-phone" aria-label="Site"><a href="../guides/">Guides</a><a href="../pricing/">Pricing</a></nav><a class="btn small on" href="#make" data-nav="start">Start</a></header>
 <main class="land">
 
 <section class="lhero wrap pb-hero">
@@ -126,6 +126,7 @@
     <p class="pb-stage" id="stage" aria-live="polite"></p>
     <div class="pb-files" id="files" hidden></div>
     <p class="pb-small" id="resume"></p>
+    <!-- nav:next --><section class="nextup" aria-label="Next"><p class="kicker">Next</p><a class="nx c-lime" href="../?ref=next-portfolio"><img src="../student-boards/P-014_deck_014.webp" width="1200" height="849" alt="" loading="lazy"><span class="nx-t"><b>Jury coming up?</b><span>Turn the same drawings into an A1 board and a matching jury deck.</span><em>Board maker · from $6.49</em></span><i aria-hidden="true">→</i></a></section><!-- /nav:next -->
     <p class="err" id="e-run" role="alert"></p>
   </div>
 </section>
@@ -150,9 +151,12 @@
   </ul>
 </section>
 
-<footer class="lfoot wrap"><a class="logo" href="../"><i aria-hidden="true">✦</i>Archi Studio</a><p>Archi Studio is run by Akshat Pagaria · 302, Shantinath Residency, Beawar, Rajasthan, India · hello@findgreatarchitecture.com · Payments handled by Dodo Payments, our merchant of record</p><p class="row"><a class="link" href="../pricing/">Pricing</a> · <a class="link" href="../terms/">Terms</a> · <a class="link" href="../privacy/">Privacy</a> · <a class="link" href="../refund/">Refund policy</a> · <a class="link" href="../about/">About</a></p>
+<!-- nav:more --><section class="wrap more" id="more"><p class="big hd">More designing. <span class="hl">Less formatting.</span></p><p class="lede">Archi Studio does the computer work around your project, so your hours go into the design.</p><div class="nxs"><a class="nx c-lime" href="../?ref=more-portfolio"><img src="../student-boards/P-014_deck_014.webp" width="1200" height="849" alt="" loading="lazy"><span class="nx-t"><b>Jury coming up?</b><span>Turn the same drawings into an A1 board and a matching jury deck.</span><em>Board maker · from $6.49</em></span><i aria-hidden="true">→</i></a></div></section><!-- /nav:more -->
+
+<footer class="lfoot wrap"><a class="logo" href="../"><i aria-hidden="true">✦</i>Archi Studio</a><p>Archi Studio is run by Akshat Pagaria · 302, Shantinath Residency, Beawar, Rajasthan, India · hello@findgreatarchitecture.com · Payments handled by Dodo Payments, our merchant of record</p><p class="row foot-tools"><b>Tools</b> <a class="link" href="../">Board maker</a> · <a class="link" href="../portfolio-builder/">Portfolio Builder</a> · <a class="link" href="../tools/">All tools</a></p><p class="row"><a class="link" href="../guides/">Guides</a> · <a class="link" href="../pricing/">Pricing</a> · <a class="link" href="../about/">About</a> · <a class="link" href="../terms/">Terms</a> · <a class="link" href="../privacy/">Privacy</a> · <a class="link" href="../refund/">Refund policy</a></p>
 </footer>
 </main>
-<script src="pb.js?v=3"></script>
+<script src="../nav.js?v=d71169a8"></script>
+<script src="pb.js?v=4"></script>
 </body>
 </html>

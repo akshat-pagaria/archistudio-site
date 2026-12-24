@@ -13,6 +13,9 @@
      engines and visitors read it before any script runs (owner, 10 Nov 2026, after Google left /studio/ out of its
      index). The landing shows it after Pricing, where its own FAQ used to be; the app's other screens (upload, questions, editor…) leave it out. */
   const STEXT = document.getElementById('studio-text');
+  /* menu, footer links and the other tools' cards, written into index.html by tools/site_nav.py (read before the first render) */
+  const NAV = (() => { const h = (q) => (document.querySelector(q) || {}).outerHTML || '', t = (id) => (document.getElementById(id) || {}).innerHTML || '';
+    return { tabs: h('.boot-land .tabs'), links: h('.boot-land .llinks'), foot: t('nav-foot'), more: t('nav-more'), next: t('nav-next') }; })();
   const DEMO = new URLSearchParams(location.search).get('demo') === '1';
   /* the flow switch (config.js); ?flow=preview|paywall overrides it in the demo only, to walk both flows locally */
   const FLOW = (() => { const q = DEMO && new URLSearchParams(location.search).get('flow'); const f = q || window.STUDIO_FLOW;
@@ -1318,7 +1321,7 @@
       '<span class="bsec">' + dic('lock') + 'Secure payment · Dodo Payments</span></div>' +
       '<button class="btn primary" data-act="pay" id="payBtn">Pay ' + usd(TIERS[t][1]) + '</button></div>' +
       (DEMO ? '<p class="status">Demo: no card and no charge. The live app opens the Dodo Payments checkout here.</p>' : '<p class="status" id="payStatus" role="status" aria-live="polite"></p>') +
-      '<p class="hint">' + LEGALLINKS + '</p>' + '</main>';
+      '<p class="hint"><a class="link" href="terms/">Terms</a> · <a class="link" href="privacy/">Privacy</a> · <a class="link" href="refund/">Refund policy</a></p>' + '</main>';
   };
 
   /* the waiting screens: the sheets shuffle above the progress steps (outside #mkzone, which is redrawn at every poll, so it never restarts) */
@@ -1429,7 +1432,7 @@
     '<div class="row"><button class="btn shiny dlall2" data-act="dlAll"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span class="cta"><span><b>Download all</b></span><small>Board PDF + JPG · Deck PDF + PowerPoint</small></span><span class="arrow" aria-hidden="true">↓</span></button>' +
     '<button class="btn" data-act="toEdit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4l5 5L9 20H4v-5z"/><path d="M13 6l5 5"/></svg>Open the editor</button></div></div></div>' +
     (DEMO ? '<section class="did"><p class="kicker">Scroll: what AI Studio did with your drawings</p><h2 class="mid">From your sheets to a jury board</h2>' + didCards() +
-    '<div class="row"><button class="btn primary big" data-act="toShare">Love it? Rate and share</button></div></section>' : filesSection() + beforeAfter() + redoCard() + '<div class="row"><button class="btn primary big" data-act="toShare">Love it? Rate and share</button></div>' +
+    '<div class="row"><button class="btn primary big" data-act="toShare">Love it? Rate and share</button></div></section>' : filesSection() + beforeAfter() + redoCard() + '<div class="row"><button class="btn primary big" data-act="toShare">Love it? Rate and share</button></div>' + NAV.next +
     '<button class="link" data-act="newJob" style="align-self:flex-start">' + (S.newArm ? 'Click again to start a new project (this one stays on your receipt link)' : 'Start a new project') + '</button>') + '</main>';
   /* ---------- the result without the editor (no layout.json in this build): the same approved page. The board is
      shown from board.png (or the first page of board.pdf), the deck as a strip of slides (slide PNGs when the build
@@ -1473,7 +1476,7 @@
       '<div class="result"><div class="list"><p class="rlabel"><b class="chip lime">Board · A1</b> 594 × 841 mm, portrait</p><div class="ewrap">' + boardHTML + '</div></div>' +
       '<div class="list"><p class="rlabel"><b class="chip lime" id="rdeckn">Deck' + (nSl ? ' · ' + nSl + ' slides' : '') + '</b> 16:9 widescreen</p><div class="strip" id="rstrip">' + strip + '</div>' +
       '<div class="row"><button class="btn shiny dlall2" data-act="dlAllFiles"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span class="cta"><span><b>Download all</b></span><small>' + esc(outFiles().map((o) => outLabel(o)[0].replace(/^Jury deck · |^Board · /, '')).join(' · ')) + '</small></span><span class="arrow" aria-hidden="true">↓</span></button></div>' +
-      editNote + '</div></div>' + filesSection() + beforeAfter() + redoCard() + '<div class="row"><button class="btn primary big" data-act="toShare">Love it? Rate and share</button></div>' +
+      editNote + '</div></div>' + filesSection() + beforeAfter() + redoCard() + '<div class="row"><button class="btn primary big" data-act="toShare">Love it? Rate and share</button></div>' + NAV.next +
       '<button class="link" data-act="newJob" style="align-self:flex-start">' + (S.newArm ? 'Click again to start a new project (this one stays on your receipt link)' : 'Start a new project') + '</button></main>';
   };
   /* board and deck pictures drawn from the PDFs in the browser (pdf.js), when the build has no PNGs */
@@ -1583,7 +1586,7 @@
           : '<div class="field"><label for="quote">One line for other students (optional, shown with your board)</label><textarea id="quote" class="input" rows="2" maxlength="200" placeholder="Saved me the night before jury…"></textarea></div><div class="row"><button class="btn primary" data-act="sendQuote">Add my line</button></div>') : '') +
         '</div></div>';
     }
-    return '<main class="wrap narrow"><span class="chip lime" style="align-self:flex-start">YOU MADE IT</span><h1 class="big">How did Studio do?</h1><p class="lede">One tap. It helps us make the next board better.</p><div class="stars" role="group" aria-label="Rating">' + stars + '</div>' + body + '</main>';
+    return '<main class="wrap narrow"><span class="chip lime" style="align-self:flex-start">YOU MADE IT</span><h1 class="big">How did Studio do?</h1><p class="lede">One tap. It helps us make the next board better.</p><div class="stars" role="group" aria-label="Rating">' + stars + '</div>' + body + NAV.next + '</main>';
   };
   V.edit = () => '<div class="ed" id="ed"><div class="edbar"><button class="btn small" data-act="toResult" aria-label="Back to results">←</button>' +
     '<div class="seg" role="group" aria-label="Sheet"><button data-act="view" data-v="board" class="' + (S.edView !== 'deck' ? 'on' : '') + '">Board</button><button data-act="view" data-v="deck" class="' + (S.edView === 'deck' ? 'on' : '') + '">Deck</button></div>' +
@@ -1662,9 +1665,9 @@
   }
 
   /* ---------------------------------------------------------- landing page: archistudioai.com */
+  /* the tool tabs, Guides and Pricing come from index.html's own header, which tools/site_nav.py writes on every page */
   function lnav() {
-    return '<header class="top lnav"><a class="logo" href="#home" data-act="home"><i aria-hidden="true">✦</i>Archi Studio</a><nav class="llinks hide-phone" aria-label="Page">' +
-      [['how', 'How it works'], ['get', 'What you get'], ['pricing', 'Pricing'], ['faq', 'FAQ']].map(([id, t]) => '<a href="#' + id + '" data-act="sec" data-id="' + id + '">' + t + '</a>').join('') + '<a href="tools/">All tools</a></nav><span class="spacer"></span>' +
+    return '<header class="top lnav"><a class="logo" href="#home" data-act="home"><i aria-hidden="true">✦</i>Archi Studio</a>' + NAV.tabs + '<span class="spacer"></span>' + NAV.links +
       '<button class="btn small on" data-act="start">' + (PAYWALL ? 'Start' : 'Start free') + '</button>' + SHAREBTN + '</header>';
   }
   const PH = (t) => '<span class="ph">[' + t + ']</span>';
@@ -1920,14 +1923,14 @@
       '<section class="wrap" id="pricing"><h2 class="kicker">Pricing</h2><p class="big hd">Pay once per project. No subscription.</p><div class="tiers">' +
       tierCard('nice', 'land') + tierCard('great', 'land') +
       '</div><p class="lede">Both make an A1 board and a jury deck. ' + GUARANTEE + ' Charged in your currency.</p>' + (PAYWALL ? '' : shiny('start', 'Start free', 'Preview free before you pay')) + '</section>' +
+      NAV.more +
       '<section class="band dark"><div class="wrap bandin"><p class="big hd">Your jury is closer than you think.</p>' + (PAYWALL ? shiny('start', PAY_CTA[0], PAY_CTA[1]) : shiny('start', 'Start free', 'No login · preview free')) + '</div></section>' +
       lfoot() + '</main>';
   };
 
   /* the legal pages are real pages (terms/, privacy/, refund/), made from studio/legal/*.md */
-  const LEGALLINKS = '<a class="link" href="terms/">Terms</a> · <a class="link" href="privacy/">Privacy</a> · <a class="link" href="refund/">Refund policy</a> · <a class="link" href="pricing/">Pricing</a> · <a class="link" href="guides/">Guides</a> · <a class="link" href="tools/">All tools</a> · <a class="link" href="about/">About</a>';
   const FOOTLINE = 'Archi Studio is run by Akshat Pagaria · 302, Shantinath Residency, Beawar, Rajasthan, India · hello@findgreatarchitecture.com · Payments handled by Dodo Payments, our merchant of record';
-  const lfoot = () => '<footer class="lfoot wrap"><a class="logo" href="#home" data-act="home"><i aria-hidden="true">✦</i>Archi Studio</a><p>' + FOOTLINE + '</p><p class="row">' + LEGALLINKS + '</p>' +
+  const lfoot = () => '<footer class="lfoot wrap"><a class="logo" href="#home" data-act="home"><i aria-hidden="true">✦</i>Archi Studio</a><p>' + FOOTLINE + '</p>' + NAV.foot +
     '' + (DEMO ? '' : '<a class="link" href="?demo=1#home">Try the demo with a sample project</a>') + '</footer>';
 
   /* ---------------------------------------------------------- render */

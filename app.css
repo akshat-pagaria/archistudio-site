@@ -1110,3 +1110,56 @@ body[data-screen="upload"] .btn.primary::after, body[data-screen="q"] .btn.prima
   .student-proof-optional .student-proof-rail { grid-auto-columns: min(300px, 74vw); }
   .student-gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 }
+
+/* ---------- finding and moving between the tools (24 Dec 2026; written into the pages by tools/site_nav.py).
+   Folder tabs: each tool has its own colour, and the open one joins the page below. */
+/* the page has the browser's own 8px margin; the line under the tabs runs edge to edge */
+.lnav { flex-wrap: nowrap; padding-block: 0; min-height: 68px; margin-inline: -8px; }
+.tabs { display: flex; align-self: flex-end; gap: 6px; margin: 0 0 -2px 10px; min-width: 0; }
+.tab { display: flex; align-items: center; justify-content: center; min-height: 40px; padding: 0 16px; border: 2px solid var(--line); border-radius: 13px 13px 0 0; background: var(--card);
+  font: 700 16px/1 var(--body); color: var(--ink); text-decoration: none; white-space: nowrap; align-self: flex-end; transition: background .12s, min-height .12s; }
+.tab:hover { background: var(--tc); color: #1B1A17; min-height: 44px; }
+.tab[aria-current] { min-height: 48px; background: var(--tc); color: #1B1A17; border-bottom-color: var(--tc); font-family: var(--display); font-weight: 800; font-size: 17px; }
+.c-lime { --tc: #CFF25A; } .c-lilac { --tc: #E4DAFF; } .c-coral { --tc: #FFD2C6; } .c-sun { --tc: #FFE89A; }
+.lnav .llinks a[aria-current] { border-bottom-color: var(--coral); }
+.nav-exit { display: none; }
+@media (max-width: 1080px) {
+  /* two rows: the first scrolls away, the tabs stay in reach */
+  .lnav { flex-wrap: wrap; padding-block: 10px 0; gap: 8px; top: calc(env(safe-area-inset-top, 0px) - 58px); }
+  .tabs { order: 9; flex: 0 0 100%; margin: 0 0 -2px; gap: 4px; }
+  .tab { min-height: 44px; }
+}
+@media (max-width: 640px) {
+  .tab { flex: 1 1 auto; padding: 0 6px; font-size: 15px; }
+  .tab[aria-current] { font-size: 15.5px; }
+}
+@media (max-width: 410px) {
+  .tabs { gap: 3px; }
+  .tab, .tab[aria-current] { padding: 0 3px; font-size: 13.5px; letter-spacing: -0.02em; }
+}
+/* working: only the form, the logo and one way out */
+.at-work .tabs, .at-work .llinks, .at-work [data-nav="start"], .at-work .fga-share, .at-work .lfoot, .at-work main > section:not(#make) { display: none !important; }
+.at-work .nav-exit { display: inline-flex; }
+.at-work .lnav { top: env(safe-area-inset-top, 0px); padding-block: 10px; }
+.at-work .land #make { border-top: 0; min-height: calc(100vh - 70px); max-width: 860px; }
+/* finished: the tabs are back, and the page is just the files and what's next */
+.finished main > section:not(#make), .finished .pb-head, .finished #make > .steps { display: none; }
+.finished .land #make { border-top: 0; }
+.nextup[hidden] { display: none; }
+.nextup { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
+.more .hd { font-size: clamp(32px, 4.6vw, 54px); }
+.more .lede { margin-top: -8px; }
+.nxs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 18px; }
+.nx { display: grid; grid-template-columns: 168px minmax(0, 1fr) 40px; align-items: center; gap: 18px; padding: 14px; background: var(--card); color: var(--ink); text-decoration: none;
+  border: 2px solid var(--line); border-radius: 18px; box-shadow: 4px 4px 0 var(--shadow); transition: transform .12s, box-shadow .12s; }
+.nx:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--shadow); }
+.nx img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border: 2px solid var(--line); border-radius: 10px; background: #fff; }
+.nx-t { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; min-width: 0; }
+.nx-t b { font: 800 23px/1.05 var(--display); letter-spacing: -0.02em; text-wrap: balance; }
+.nx-t span { color: var(--muted); font-size: 16px; line-height: 1.4; }
+.nx-t em { font: 700 14px/1.2 var(--body); background: var(--tc); color: #1B1A17; border: 2px solid var(--line); border-radius: 999px; padding: 5px 11px; margin-top: 2px; }
+.nx i { font: 800 20px var(--display); width: 40px; height: 40px; border-radius: 12px; border: 2px solid var(--line); display: grid; place-items: center; background: var(--tc); color: #1B1A17; }
+@media (min-width: 900px) { .nxs:has(> :nth-child(3)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .nxs:has(> :nth-child(3)) .nx { grid-template-columns: minmax(0, 1fr); align-items: start; align-content: start; padding: 14px 14px 18px; } .nxs:has(> :nth-child(3)) .nx i { display: none; } }
+@media (max-width: 560px) { .nx { grid-template-columns: 96px minmax(0, 1fr); gap: 14px; } .nx i { display: none; } .nx-t b { font-size: 20px; } .nx-t span { font-size: 15px; } }
+.foot-tools b { font-family: var(--display); }

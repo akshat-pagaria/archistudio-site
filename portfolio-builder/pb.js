@@ -25,6 +25,7 @@
   }
 
   function show(n) {
+    window.dispatchEvent(new CustomEvent("studio:step", {detail: n}));      // nav.js: the page goes quiet while someone works
     document.querySelectorAll(".pb-step").forEach((s) => { s.hidden = +s.dataset.step !== n; });
     document.querySelectorAll("#steps span").forEach((s) => {
       if (+s.dataset.s === n) s.setAttribute("aria-current", "step"); else s.removeAttribute("aria-current");
@@ -185,6 +186,7 @@
           box.appendChild(a);
         }
         box.hidden = false;
+        window.dispatchEvent(new CustomEvent("studio:done"));
         return;
       }
       if (job.status === "failed") {
