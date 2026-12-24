@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Architecture Portfolio Maker for Students: Print-Ready PDF</title>
+<meta name="description" content="Upload your studio work and get a laid-out architecture portfolio: a print PDF, a screen PDF and a 5-page work sample. US$14.49 once, no subscription.">
+<!-- The API address. Empty: the same address as this page (the laptop preview). At launch: the Modal web URL. -->
+<meta name="pb-api" content="https://akshatpagariya909--portfolio-builder-web.us-east.modal.run">
+<link rel="canonical" href="https://archistudioai.com/portfolio-builder/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Archi Studio">
+<meta property="og:title" content="Architecture Portfolio Maker for Students: Print-Ready PDF">
+<meta property="og:description" content="Upload your studio work and get a laid-out architecture portfolio: a print PDF, a screen PDF and a 5-page work sample. US$14.49 once, no subscription.">
+<meta property="og:url" content="https://archistudioai.com/portfolio-builder/">
+<meta property="og:image" content="https://archistudioai.com/portfolio-builder/samples/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Three pages of a portfolio made with Portfolio Builder: a cover, a project opener with a view inside a library, and a floor plan">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFF6EA">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=JetBrains+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="../app.css?v=3c2bdedf">
+<link rel="stylesheet" href="pb.css?v=4">
+<script src="../analytics.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Portfolio Builder","url":"https://archistudioai.com/portfolio-builder/","description":"Turns a student's renders, drawings and CV into a laid-out architecture portfolio: a print PDF, a screen PDF and a 5-page work sample.","applicationCategory":"DesignApplication","operatingSystem":"Web","image":"https://archistudioai.com/portfolio-builder/samples/share.jpg","offers":{"@type":"Offer","price":"14.49","priceCurrency":"USD","url":"https://archistudioai.com/portfolio-builder/"},"publisher":{"@id":"https://archistudioai.com/#org"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://archistudioai.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://archistudioai.com/tools/"},{"@type":"ListItem","position":3,"name":"Portfolio Builder","item":"https://archistudioai.com/portfolio-builder/"}]}</script>
+</head>
+<body data-screen="portfolio-home">
+<header class="top lnav"><a class="logo" href="../"><i aria-hidden="true">✦</i>Archi Studio</a><span class="spacer"></span><a class="btn small ghost hide-phone" href="../tools/">All tools</a><a class="btn small on" href="#make">Start</a></header>
+<main class="land">
+
+<section class="lhero wrap pb-hero">
+  <div class="lcopy">
+    <h1 class="lh1"><span class="kicker">Portfolio builder · for architecture students</span><span class="huge">Your studio work. <span class="hl">Laid out as a portfolio.</span></span></h1>
+    <p class="lede">Upload your renders, drawings, sketches and CV, as messy as they are. We sort them into projects, pick the strongest pictures, write short captions from your own words and lay out a book, ready to check and send.</p>
+    <ul class="pb-chips" aria-label="What you get">
+      <li class="price"><b>US$<span data-price>14.49</span></b><span>one payment</span></li>
+      <li><b>Up to 30</b><span>pages, A4 landscape</span></li>
+      <li><b>5–10 min</b><span>to make</span></li>
+      <li><b>3 PDFs</b><span>screen, print, sample</span></li>
+    </ul>
+    <p class="pb-row"><a class="btn primary" href="#make">Make my portfolio</a><a class="btn ghost" href="#demo">Flip through a demo</a></p>
+  </div>
+  <figure class="pb-desk">
+    <img class="p3" src="samples/05.webp" width="1400" height="990" alt="">
+    <img class="p2" src="samples/07.webp" width="1400" height="990" alt="">
+    <a href="#demo"><img class="p1" src="samples/01.webp" width="1400" height="990" alt="Cover of the demo portfolio" fetchpriority="high"></a>
+    <figcaption>Demo book · open-licence projects</figcaption>
+  </figure>
+</section>
+
+<section class="wrap pb-band">
+  <div class="pb-cols">
+    <div class="card"><h3 class="h3">Sorted</h3><p>Files from five semesters in one folder? Each project gets its own chapter, drawings upright, doubles and blurry phone shots set aside.</p></div>
+    <div class="card"><h3 class="h3">Curated</h3><p>One hero picture per project, plans and sections in order, and a short text in plain English from your own notes. Nothing made up.</p></div>
+    <div class="card"><h3 class="h3">Three PDFs</h3><p>A screen PDF for e-mail, a print PDF with bleed for a print shop, and a 5-page work sample for applications that ask for one.</p></div>
+  </div>
+</section>
+
+<section class="wrap pb-demo" id="demo" data-pages="18">
+  <div class="pb-head"><h2 class="big">Flip through a demo</h2><p class="lede">25 files in three folders went in. This is the book that came out, with nothing changed by hand.</p></div>
+  <div class="pb-book">
+    <button type="button" class="pb-turn" id="demo-prev" aria-label="Previous page">←</button>
+    <img id="demo-big" src="samples/01.webp" width="1400" height="990" alt="Demo portfolio, page 1" loading="lazy">
+    <button type="button" class="pb-turn" id="demo-next" aria-label="Next page">→</button>
+  </div>
+  <p class="pb-pageno" id="demo-no" aria-live="polite">Page 1 of 18</p>
+  <div class="pb-strip" id="demo-strip"></div>
+  <p class="pb-credit"><b>This is a demo, not one student's portfolio.</b> "Demo Student" doesn't exist. The projects are by Martin Röck (<a href="https://doi.org/10.5281/zenodo.7928343">Regau Co-housing</a>), Rieke Vancaeyzeele and co-authors (<a href="https://doi.org/10.5281/zenodo.7330365">Classical Pavilion</a>) and Thomas Spiegelhalter (<a href="https://doi.org/10.5281/zenodo.20386565">Le Torri Moro</a>), used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Pictures were cropped and laid out, and the words written, by Portfolio Builder. The authors have no link with Archi Studio and don't endorse it.</p>
+</section>
+
+<section class="wrap pb-make" id="make">
+  <div class="pb-head"><h2 class="big">Make your portfolio</h2><p class="lede">Three short steps. You pay only once your files are in.</p></div>
+  <nav class="steps" aria-label="Steps" id="steps"><span data-s="1">1 · You</span><span data-s="2">2 · Your files</span><span data-s="3">3 · Pay</span><span data-s="4">4 · Your portfolio</span></nav>
+
+  <form class="card pb-step" id="s-you" data-step="1" novalidate>
+    <div class="field"><label class="biglabel" for="name">Your name, as it should print on the cover</label>
+      <input id="name" class="input" type="text" maxlength="60" autocomplete="name" placeholder="e.g. Mira Hoffmann" required></div>
+    <div class="pb-two">
+      <div class="field"><label for="email">E-mail for your receipt and your link</label><input id="email" class="input" type="email" autocomplete="email" maxlength="254" placeholder="you@school.edu" required></div>
+      <div class="field"><label for="contact">Website or phone for the cover (optional)</label><input id="contact" class="input" type="text" maxlength="100" placeholder="e.g. mirahoffmann.com"></div>
+    </div>
+    <label class="pb-check"><input type="checkbox" id="show-email" checked> Print my e-mail on the cover and the back</label>
+    <div class="pb-row"><button type="submit" class="btn primary" id="you-next">Next: add your files</button></div>
+    <p class="err" id="e-you" role="alert"></p>
+  </form>
+
+  <div class="card pb-step" id="s-files" data-step="2" hidden>
+    <p class="biglabel pb-lab">Add your work</p>
+    <p class="pb-small">Renders, photos, model shots, drawings (JPG, PNG, TIFF, WebP, HEIC or PDF) and your CV (DOCX or TXT). Up to <span data-max-files>150</span> files, 100 MB each, 1 GB in all. Folders named by project help, but aren't needed.</p>
+    <label class="pb-drop" id="drop" for="pick"><input id="pick" type="file" multiple accept=".jpg,.jpeg,.png,.tif,.tiff,.webp,.heic,.bmp,.pdf,.docx,.txt,.md"><b>Drop files here</b><span>or tap to choose</span></label>
+    <p class="pb-count" id="count" aria-live="polite">No files yet.</p>
+    <ul class="pb-list" id="list"></ul>
+    <div class="pb-row"><button type="button" class="btn ghost" data-back="1">Back</button><button type="button" class="btn primary" id="files-next" disabled>Next: pay</button></div>
+    <p class="err" id="e-files" role="alert"></p>
+  </div>
+
+  <div class="card pb-step" id="s-pay" data-step="3" hidden>
+    <div class="pb-pay">
+      <div><p class="kicker">Your portfolio</p><h3 class="h3" id="sum-name"></h3><p class="pb-small" id="sum-files"></p>
+        <button type="button" class="link" data-back="2">Add or remove files</button></div>
+      <div class="pb-buy">
+        <p class="pb-total"><span>Portfolio Builder</span><b>US$<span data-price>14.49</span></b></p>
+        <ul class="pb-ticks">
+          <li>Your portfolio, A4 landscape: screen PDF and print PDF with bleed</li>
+          <li>15–30 pages from three to five projects; about 7–12 from one</li>
+          <li>A 5-page work sample for applications</li>
+          <li>Ready in 5 to 10 minutes; your link works for 30 days</li>
+          <li>If we can't make it, you get a full refund</li>
+        </ul>
+        <button type="button" class="btn primary pb-paybtn" id="pay">Pay US$<span data-price>14.49</span></button>
+        <p class="pb-small">Payments by Dodo Payments, our merchant of record. Checkout shows the price in your currency, with any tax, before you pay.</p>
+        <p class="pb-test" id="testnote" hidden>Laptop preview: this checkout is a stand-in and no money moves.</p>
+      </div>
+    </div>
+    <p class="err" id="e-pay" role="alert"></p>
+  </div>
+
+  <div class="card pb-step" id="s-run" data-step="4" hidden>
+    <h3 class="h3" id="run-h">Making your portfolio</h3>
+    <p class="pb-small" id="run-sub">This takes 5 to 10 minutes. You can close this page: the link in your e-mail brings you back.</p>
+    <p class="pb-stage" id="stage" aria-live="polite"></p>
+    <div class="pb-files" id="files" hidden></div>
+    <p class="pb-small" id="resume"></p>
+    <p class="err" id="e-run" role="alert"></p>
+  </div>
+</section>
+
+<section class="wrap narrow2 stext pb-faq" id="faq">
+  <h2>Questions</h2>
+  <h3>What should I upload?</h3>
+  <p>Everything you'd show: finished renders, drawings, model photos, sketches, process work. More is fine; the strongest pictures are picked and the rest left out. A CV adds a page about you. Three to five projects make a book of 15 to 30 pages; a single project makes about 7 to 12.</p>
+  <h3>Is it written by AI?</h3>
+  <p>Claude, an AI model, sorts and reads your pictures and writes short captions from your own notes and drawings only. It never invents awards, clients or numbers. Read your portfolio once before you send it.</p>
+  <h3>What if something goes wrong?</h3>
+  <p>If we can't make your portfolio, you get a full refund; you don't need to ask. If something in it is wrong, e-mail hello@findgreatarchitecture.com within 7 days with your order link and we'll fix it or refund you. <a class="link" href="../refund/">Refund policy</a></p>
+  <h3>What happens to my files?</h3>
+  <p>Your files are used only to make your portfolio, never to train AI, and never published. We may look at them to check quality or fix a problem; nobody else does. They and your portfolio are deleted 30 days after your order. See the <a href="../privacy/">Privacy Policy</a>.</p>
+</section>
+
+<section class="wrap narrow2 stext pb-guides" aria-labelledby="guides-h">
+  <h2 id="guides-h">Free guides</h2>
+  <ul>
+    <li><a href="../guides/how-to-make-an-architecture-portfolio/">How to make an architecture portfolio for a master's or a job</a></li>
+    <li><a href="../guides/architecture-portfolio-vs-jury-board/">Architecture portfolio vs jury board: what goes where</a></li>
+  </ul>
+</section>
+
+<footer class="lfoot wrap"><a class="logo" href="../"><i aria-hidden="true">✦</i>Archi Studio</a><p>Archi Studio is run by Akshat Pagaria · 302, Shantinath Residency, Beawar, Rajasthan, India · hello@findgreatarchitecture.com · Payments handled by Dodo Payments, our merchant of record</p><p class="row"><a class="link" href="../pricing/">Pricing</a> · <a class="link" href="../terms/">Terms</a> · <a class="link" href="../privacy/">Privacy</a> · <a class="link" href="../refund/">Refund policy</a> · <a class="link" href="../about/">About</a></p>
+</footer>
+</main>
+<script src="pb.js?v=3"></script>
+</body>
+</html>

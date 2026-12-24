@@ -58,6 +58,24 @@ def prices():
     return dict(re.findall(r'<td><b>(Polish|Transform)</b></td><td>(US\$[0-9.]+)</td>', h))
 
 
+TOOL_TEXT = {
+    'portfolio-builder': 'Upload your own studio work and get a laid-out architecture portfolio: a print PDF, a screen PDF '
+                         'and a short work sample, ready to check and send.',
+}
+
+
+def tools():
+    """The shelf at /tools/ is the source of truth for each tool's name and price."""
+    h = read('tools/index.html')
+    out = []
+    for href, name, price in re.findall(
+            r'<a class="ts-tool" href="\.\./([a-z-]+)/">.*?<h2>([^<]+)</h2>.*?<span class="ts-chip[^"]*">([^<]+)</span>', h, re.S):
+        if href in TOOL_TEXT:
+            out.append({'slug': href, 'name': name, 'price': 'US' + price.replace('from ', ''), 'text': TOOL_TEXT[href]})
+    assert {t['slug'] for t in out} == set(TOOL_TEXT), out
+    return out
+
+
 def main():
     gs, pr = guides(), prices()
     assert set(pr) == {'Polish', 'Transform'}, pr
@@ -92,6 +110,13 @@ def main():
         '- Payments are handled by Dodo Payments, the merchant of record.',
         f'- About Archi Studio: {SITE}about/',
         f'- How the guides are made (written with AI, checked by software): {SITE}how-we-make-our-guides/',
+        '',
+        '## Other tools',
+        '',
+        f'One payment, no account, no subscription. All tools: {SITE}tools/',
+        '',
+    ] + [f'- [{t["name"]}]({SITE}{t["slug"]}/): {t["price"]}. {t["text"]}' for t in tools()] + [
+        f'- If your portfolio can\'t be made, you get a full refund without asking. Refund policy: {SITE}refund/',
         '',
         '## Guides for architecture students',
         '',
