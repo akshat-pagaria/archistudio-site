@@ -55,7 +55,7 @@ def guides():
 
 def prices():
     h = read('pricing/index.html')
-    return dict(re.findall(r'<td><b>(Polish|Transform)</b></td><td>(US\$[0-9.]+)</td>', h))
+    return dict(re.findall(r'<td><b>(?:Board maker, )?(Polish|Transform)</b></td><td>(US\$[0-9.]+)</td>', h))
 
 
 TOOL_TEXT = {

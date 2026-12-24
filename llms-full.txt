@@ -118,15 +118,35 @@ Yes, as long as you adjust it to your project. A template's boxes rarely match y
 ---
 
 Source: https://archistudioai.com/guides/ai-tools-for-architecture-students/
-Updated: 2026-11-07
+Updated: 2026-12-24
 
 # AI tools for architecture students: an honest roundup
 
-AI tools can save an architecture student real time, but mostly on the work around design: reading, writing, rendering atmosphere, laying out and checking. None of them designs a good building for you, and a jury will find that out within a minute of questions. This roundup groups the tools by what they are for, describes each one plainly, and says where it helps and where it gets in the way. It includes our own tool, and says so.
+AI tools can save an architecture student real time, but mostly on the work around design: reading, writing, rendering atmosphere, laying out and checking. None of them designs a good building for you, and a jury will find that out within a minute of questions. This roundup groups the tools by what they are for, describes each one plainly, and says where it helps and where it gets in the way. It includes our own tool, and says so. Prices and student offers were checked on the makers' own pages on 24 December 2026.
 
-By Archi Studio · How we make our guides · Updated 7 November 2026 · first published 5 November 2026
+By Archi Studio · How we make our guides · Updated 24 December 2026 · first published 5 November 2026
 
-Two notes before the list. Products in this space change quickly, so check each tool's current features, pricing and student terms on its own site. And check your school's policy on AI before you use any of them for assessed work; the rules vary a lot between schools and even between studios.
+## The short version
+
+AI tools for architecture students, and what a student pays (US dollars, December 2026)
+
+| Job | Tools to look at | What a student pays
+
+| Reading, writing, jury practice | ChatGPT, Claude, Gemini | All have a free version
+
+| Render from your own model or sketch | Veras | In Chaos student sets, $64.80 to $149 a year
+
+| Render inside SketchUp | SketchUp AI Render | Part of the $55 a year student plan; uses credits
+
+| Massing and layouts in 3D | Snaptrude | Free while enrolled, 120 AI credits a year
+
+| House floor plans | Maket | 30 free credits once: one plan and one render
+
+| Slides from text | Gamma, Beautiful.ai | Gamma: 400 free credits once. Beautiful.ai: first year free with a .edu email
+
+| Board and deck from your drawings | Archi Studio (ours) | $6.49 or $9.34, paid once
+
+Prices and offers change often, so look again before you rely on one. And read your school's AI rules first; three real ones are below, and they don't agree.
 
 ## General chat assistants
 
@@ -134,7 +154,7 @@ Examples: ChatGPT (OpenAI), Claude (Anthropic), Gemini (Google).
 
 Useful for: unpacking a long brief into a list of requirements, drafting and tightening your project statement, turning notes into captions, summarising a reading so you know which parts to read closely, and rehearsing for a jury by asking it to play a critical juror and question your scheme.
 
-Watch out for: confident mistakes. These assistants can state wrong facts about buildings, architects and regulations, and can invent references that don't exist. Never cite something only because an assistant said it; find the source. Don't paste in material you aren't allowed to share, such as a client's documents in an internship.
+Watch out for: confident mistakes. These assistants can state wrong facts about buildings, architects and regulations, and can invent references that don't exist. OpenAI's own help page says so. Never cite something only because an assistant said it; find the source. Don't paste in material you aren't allowed to share, such as a client's documents in an internship.
 
 ## Image generators
 
@@ -142,29 +162,29 @@ Examples: Midjourney, Adobe Firefly, and Stable Diffusion (open models you can r
 
 Useful for: mood and atmosphere images early on, exploring material and light ideas, quick backgrounds and skies, and visual references when you can't find a photograph of what you have in mind.
 
-Watch out for: drift. A text-to-image generator doesn't know your plan or section, so it will happily produce a building that can't be what you drew. Presenting such an image as a view of your design is misleading, and jurors who compare it with your plans will notice. Stable Diffusion with extensions such as ControlNet can follow a line drawing or depth map much more closely, at the cost of more setup and a capable computer. Ownership and copyright rules around generated images are still unsettled in many places, so credit them as AI-generated.
+Watch out for: drift. A text-to-image generator doesn't know your plan or section, so it will happily produce a building that can't be what you drew. Presenting such an image as a view of your design is misleading, and jurors who compare it with your plans will notice. Stable Diffusion with ControlNet can follow a line drawing or depth map much more closely, at the cost of more setup and a capable computer. Ownership and copyright rules around generated images are still unsettled in many places, so credit them as AI-generated.
 
 ## Rendering from your own model
 
-Examples: Veras by EvolveLAB (an add-in for modelling software such as Revit, SketchUp and Rhino), and AI features now appearing inside established rendering and image-editing software, such as generative fill in Adobe Photoshop.
+Examples: Veras, made by EvolveLAB and now owned by Chaos. It works inside Revit, SketchUp, Rhino, Archicad and others, or in a browser. SketchUp has its own AI Render, and Photoshop has generative fill.
 
-Useful for: quick atmospheric variations of a view taken from your own 3D model, so the geometry starts from your design. Generative fill is handy for adding or extending people, planting and sky in a render or photo.
+Useful for: quick atmospheric variations of a view taken from your own 3D model, so the geometry starts from your design. (Veras can also start from only a prompt; then the building isn't yours.) Generative fill is handy for adding or extending people, planting and sky in a render or photo.
 
-Watch out for: small changes to your geometry, such as extra windows, different roof lines or merged columns, especially at higher "creativity" settings. Compare every output with your model before it goes on a board. Treat these as a sketching aid for mood, and keep a conventional render or a careful hand-finished view for the image that must be accurate.
+Watch out for: small changes to your geometry, such as extra windows, different roof lines or merged columns, especially at higher "creativity" settings. Put every output beside your model and count windows, columns and roof lines before it goes on a board. Treat these as a sketching aid for mood, and keep a conventional render or a careful hand-finished view for the image that must be accurate.
 
 ## Early-stage design and site analysis
 
-Examples: Autodesk Forma (cloud-based early-stage planning and environmental analysis, such as sun, daylight, wind and noise), and TestFit (site feasibility, aimed mainly at real-estate development).
+Examples: Autodesk Forma Site Design, for early site and massing studies. It was simply called Forma until Autodesk gave that name to its wider cloud. Snaptrude, a browser modeller with AI layouts. TestFit, for property developers.
 
-Useful for: testing massing options against sun and wind on a real site, and understanding how practice uses fast feasibility studies. Being able to say "I tested three massing options for winter sun" with evidence strengthens a jury presentation.
+Useful for: testing massing options on a real site, and understanding how practice uses fast feasibility studies. Being able to say "I tested three massing options for winter sun" with evidence strengthens a jury presentation.
 
-Watch out for: treating outputs as answers. Analysis tools show consequences of options you give them; the design decision is still yours to explain. Check whether your school provides access, since professional software licences can be expensive.
+Watch out for: treating outputs as answers. Analysis tools show consequences of options you give them; the design decision is still yours to explain. Check the price too. TestFit has no free trial and starts at $75 a month. Autodesk runs its own education plan, so check whether you qualify.
 
 ## Floor-plan generators
 
-Examples: Maket (generates residential floor-plan options from a brief and constraints) and Finch (generates and tests floor-plan layouts).
+Examples: Maket makes house plans from a written brief. Finch, now also owned by Chaos, tests and edits layouts inside Rhino, Revit and Archicad.
 
-Useful for: seeing many layout options quickly, checking areas, and understanding how constraint-based design tools work. They are more relevant to housing and repetitive programmes than to a one-off studio building.
+Useful for: checking areas and seeing how rule-based design works. Don't expect dozens of free options: Maket's free plan covers one plan and one render with no file download, and Finch lists AI plan generation only in its Enterprise plan. They are more relevant to housing and repetitive programmes than to a one-off studio building.
 
 Watch out for: presenting a generated plan as your design. A jury will ask why the stair is where it is, and "the tool put it there" isn't an answer. If you use one, use it to explore, then design and justify your own plan.
 
@@ -188,10 +208,24 @@ Tools that promise to turn your work into a finished presentation are new, and t
 
 Archi Studio's answers, for comparison: it works from your uploads, you pay once (from $6.49) with a free redo or your money back, the files are editable PDF, PowerPoint and (where offered) InDesign, generated images and schematic drawings are yours to check, uploads are deleted after 30 days and never used for training, and you pay once per board and deck. Judge it by the same list.
 
+## What schools really say about AI
+
+Three published rules, to show how far apart they are:
+
+- Columbia GSAPP, New York: not allowed on an assignment unless the instructor has clearly said yes.
+- Architectural Association, London: accepted, but undeclared AI counts as plagiarism.
+- University of Westminster, London: declare every use, however small, naming the tool and what you used it for.
+
+### A declaration you can adapt
+
+Where your school allows AI, a small "AI-assisted image" note may not be enough. Name the tool, the drawing and the job. For example:
+
+"View 3: sky and people added with Photoshop generative fill. Project statement: grammar checked with Claude. Site, plans, sections and all design decisions are my own work."
+
 ## Using any of them without getting into trouble
 
-- Know your school's rules and follow them, including any requirement to declare AI use.
-- Credit AI-generated images on your board, for example with a small "AI-assisted image" note.
+- Know your school's rules and follow them. If the rule is silent, ask your tutor in writing.
+- Credit AI-generated images on the board itself, beside the image.
 - Never let AI supply facts about your site, areas, dates, precedents or regulations without checking them yourself.
 - Keep your originals and your process work. If anyone questions your authorship, your sketches and models are the evidence.
 - Check everything before you print. You present the board, so every line on it is your responsibility.
@@ -201,7 +235,11 @@ Archi Studio's answers, for comparison: it works from your uploads, you pay once
 
 ### Is it allowed to use AI in architecture school?
 
-It depends on your school and often on your studio tutor. Some allow it with a declaration, some restrict it for assessed work. Check the written policy and ask your tutor if it's unclear.
+It depends on your school and often on your studio tutor. Columbia GSAPP does not allow it unless the instructor says yes; the Architectural Association accepts it if you declare it. Check the written policy and ask your tutor if it's unclear.
+
+### Which AI tools are free for architecture students?
+
+As of December 2026, Snaptrude is free while you are enrolled, with 120 AI credits a year. ChatGPT, Claude and Gemini have free versions. Maket and Gamma give a small number of free credits once. Beautiful.ai gives a free first year to students with a .edu email address.
 
 ### Can AI design my floor plans?
 
@@ -343,13 +381,13 @@ Set the scale in your software's plot or sheet layout, export a PDF at the real 
 ---
 
 Source: https://archistudioai.com/guides/architecture-concept-diagram-ideas/
-Updated: 2026-11-07
+Updated: 2026-12-24
 
 # Architecture concept diagram ideas: 10 diagrams juries understand at a glance
 
-A concept diagram is a drawing with one job: to show a single idea about your project so clearly that a juror gets it before you speak. It leaves out almost everything a plan or section must include. The diagrams below are the kinds that come up again and again on good boards. Most projects need two or three of them, chosen for what the project is actually about, not one of each.
+A concept diagram is a drawing with one job: to show a single idea about your project so clearly that a juror gets it before you speak. It leaves out almost everything a plan or section must include. The diagrams below are the kinds that come up again and again on good boards. Most projects need two or three of them, chosen for what the project is actually about, not one of each. We drew all ten of the same small building, so you can compare what each one says.
 
-By Archi Studio · How we make our guides · Updated 7 November 2026
+By Archi Studio · How we make our guides · Updated 24 December 2026 · first published 7 November 2026
 
 ## What makes a diagram a concept diagram
 
@@ -357,9 +395,15 @@ A plan shows everything at one floor. A diagram shows one thing across the whole
 
 The test is simple. Cover the label and ask a friend what the diagram shows. If they say the idea in their own words, it works. If they describe the building ("it's a sort of L-shape with a roof"), the diagram is still a drawing, and needs more taken out.
 
+### The building in these drawings
+
+It is a small library invented for this guide: two wings around a courtyard with one tree, on a 24 × 24 m corner plot. The longer wing has two floors, with a reading room upstairs. Real projects are linked where an architect explains a building with the same kind of diagram.
+
 ## 1. From a source to a form
 
 Show where the idea came from and how it became architecture, in three or four steps joined by arrows: an object, a material, a ritual or a landscape, then the abstraction, then the built form. It answers "why does it look like that?" before anyone asks.
+
+The same type on a real student project, before and after:
 
 Watch out for literal translations. The best source diagrams show a quality you borrowed (lightness, layering, shade), not a building shaped like the object.
 
@@ -367,9 +411,13 @@ Watch out for literal translations. The best source diagrams show a quality you 
 
 A row of small axonometrics showing how the form was made: the volume the site allows, then each move in turn (cut, lift, push, split, rotate), each with a two- or three-word label. Draw them from the same angle and at the same scale so only the move changes between frames. Our jury presentation ideas cover how to present a sequence like this.
 
+On a real project: BIG explains VIA 57 West in New York in four captioned steps: the site, a courtyard, densification, then preserving views.
+
 ## 3. The exploded axonometric
 
 Pull the building apart vertically, layer by layer: ground and landscape, floors, structure, roof. Dashed lines between the layers show how they line up. It explains how a building is put together better than any number of plans, and it is the natural home for labels about construction and material.
+
+On a real project: Bernard Tschumi's Parc de la Villette in Paris is explained by pulling its layers apart, with the grid of red points as one of them.
 
 Keep it to four or five layers. An explosion of every component becomes a parts catalogue. Our step-by-step guide to drawing an exploded axonometric covers the angle, gaps, line weights and software.
 
@@ -377,7 +425,7 @@ Keep it to four or five layers. An explosion of every component becomes a parts 
 
 One line, or a few, showing how people move: the main route from the street, the stair, the loop through the galleries, the service route kept apart. Draw them over a faded plan or axonometric, with the line in your one accent colour and arrows only where the direction matters. Different users can get different line types (solid for visitors, dashed for staff), explained in a small key.
 
-Suits museums, schools, hospitals, stations, markets: any project where the order of spaces is the design.
+Suits museums, schools, hospitals, stations, markets: any project where the order of spaces is the design. Louis Kahn's 1952 traffic study of Philadelphia is the classic: one kind of mark for each kind of movement.
 
 ## 5. Programme and zoning
 
@@ -387,9 +435,13 @@ Use a small range of tints of one or two colours, not a rainbow. If you need mor
 
 ## 6. Light, air and climate
 
-Arrows in section showing sun angles in summer and winter, daylight coming through a roof light, hot air rising out of a stack, a breeze crossing a courtyard. These are the diagrams jurors most often ask for when they are missing, because they show the building working rather than just standing there.
+Arrows in section showing sun angles in summer and winter, daylight coming through a roof light, hot air rising out of a stack, a breeze crossing a courtyard. They show the building working rather than just standing there.
 
 Base them on something real: the site's latitude for sun angles, the prevailing wind direction from a weather source, or an analysis you ran. A climate diagram that contradicts the site's actual sun path is worse than none.
+
+How to get the angles: noon sun height is 90° minus your latitude, plus 23.4° at midsummer or minus 23.4° at midwinter. For London, 90 − 51.5 + 23.4 = 62°, and 90 − 51.5 − 23.4 = 15°.
+
+On a real project: Charles Correa's essay Form Follows Climate explains Kanchanjunga Apartments in Mumbai with a tiny hand-drawn section: sun and rain outside, a planted terrace, then the living room.
 
 ## 7. Public to private
 
@@ -408,6 +460,28 @@ Suits projects where the structure is the idea (a long span, a timber frame, a r
 ## 10. Views and axes
 
 Lines or cones from key points to what they look at: the view from the entrance to the courtyard, from the reading room to the old tree, the axis that ties the building to a monument. They justify openings and orientations that might otherwise look arbitrary.
+
+## Which ones does your project need?
+
+Choose by the question your jury is most likely to ask.
+
+Which concept diagram answers which jury question
+
+| If they will ask | Draw | For the library above
+
+| Why does it look like that? | Source to form, or massing moves | Yes. The tree is the idea, so source to form goes by the title
+
+| Why is it here? | Figure-ground, views | Yes. Figure-ground, because the plot is a gap in the block
+
+| How does it work in summer and winter? | Light, air and climate | Yes, beside the section
+
+| How do people move? | Circulation, public to private | No. The plan already shows one short route
+
+| How does it stand up? | Structure, exploded axonometric | No. A 4 m grid needs one line of text
+
+| What goes where? | Programme and zoning | No. Three room types are clear in the plan
+
+So this project would show three diagrams out of ten. The other seven were quick to draw and still useful: they are how you find out which three matter.
 
 ## Rules for drawing them clearly
 
@@ -549,19 +623,39 @@ Freeze the design 48 hours before, spend day one on drawings and a complete roug
 ---
 
 Source: https://archistudioai.com/guides/architecture-jury-presentation-ideas/
-Updated: 2026-12-18
+Updated: 2026-12-24
 
 # 12 architecture jury presentation ideas that make a project stick
 
 The jury presentations people remember are told through one device that suits the idea: a walk through the building, the same view before and after, one section that carries the project, the model on the table, a zoom from the city to a detail, and seven more below. Pick one or two that fit your project, build the board and the talk around them, and leave the rest. Most talks run site, brief, concept, plans, sections, render, "thank you"; one well-chosen device is what makes yours stick.
 
-By Archi Studio · How we make our guides · Updated 18 December 2026 · first published 7 November 2026
+By Archi Studio · How we make our guides · Updated 24 December 2026 · first published 7 November 2026
 
 ## How to use this list
 
 These are not tricks to dress up a weak scheme. Each one is a way of putting your strongest evidence in front of the jury early, so the conversation is about your idea and not about finding it. Before you choose, write your idea in one sentence (our jury presentation tips explain why that matters), then ask which device proves that sentence fastest.
 
 A useful test: if the device would work equally well for any project in your studio, it is decoration. If it only makes sense for yours, it is an idea.
+
+Keep the clock in mind too. In a survey of students and tutors in England, most described five to ten minutes of presenting, then about twenty minutes of discussion. That is time for one device done well.
+
+Pick a device by what your project is about
+
+| If your idea is about | Start with | Skip
+
+| How you arrive and move | 1. The walk-through | 6. The moves
+
+| An existing place or building | 2. Same view, before and after | 5. The zoom-in
+
+| Light, height or ground | 3. One big section | 8. One person's story
+
+| Form | 6. Three to five moves | 9. Start with the problem
+
+| Climate or season | 7. A day or a year | 10. A precedent
+
+| A user group | 8. One person's story | 6. The moves
+
+| Material or craft | 11. Something to touch, then 4. The model | 5. The zoom-in
 
 ## 1. The walk-through
 
@@ -585,6 +679,8 @@ Suits projects whose idea lives in the vertical: a courtyard that brings light d
 
 A physical model invites jurors to lean in, pick it up and look underneath, and that changes the tone of the conversation. Bring it to the front, not to a shelf at the back. A sectional model that opens, or a roof that lifts off, gives you a natural moment in the talk: "and when you take the roof away…".
 
+Give it its own table, so jurors can stand around it without blocking the boards:
+
 Light it on purpose. A phone torch held low across a massing model shows morning shadows in a few seconds and costs nothing.
 
 ## 5. The zoom-in
@@ -597,7 +693,7 @@ Suits urban and campus projects, and any project where the reason for a detail s
 
 Show how the form came about in a short row of massing diagrams: the plain volume the site allows, then each design move in turn (cut, lift, split, turn), each with a two- or three-word label. The jury follows your reasoning instead of having to guess it from the final form.
 
-Suits projects with a strong formal idea. Keep it to the real moves, in the order you made them. Five honest steps beat twelve that show every version you tried.
+Suits projects with a strong formal idea. Keep it to the real moves, in the order you made them. Five honest steps beat twelve that show every version you tried. BIG does it in four for VIA 57 West in New York: the site, a courtyard, densification, preserving views.
 
 ## 7. A day, or a year, in the building
 
@@ -633,6 +729,17 @@ Suits projects where the material or the craft is the idea. One good object is e
 
 Most talks fade out on the last elevation. Instead, finish on the one place in the building you are proudest of: a view, a threshold, a detail, a room at a particular time of day. Then stop and invite questions. The jury's last image of your project is your best one.
 
+## A worked example: choosing for one project
+
+Take the small library from our concept diagram guide: two wings around a courtyard tree. Its sentence is "rooms around a tree people already read under". Which device proves that fastest?
+
+- The walk-through? It works, but the route is short: street, court, lobby. It would be over in a minute.
+- The moves? Clear, but they explain the shape, and the sentence is about the tree.
+- One big section through the tree? Yes. It shows the shade, the reading room level with the branches and the winter sun in one drawing.
+- Supporting device: the same view, before and after, from the bench under the tree. It proves that the tree was there first.
+
+So the board gets one section across its full width, two small matching views, and everything else gets smaller.
+
 ## Matching ideas to the time you have
 
 - Five minutes or less: one device only. The idea in a sentence, then the device, then one moment. Skip the zoom-in and the day-in-the-building.
@@ -664,19 +771,37 @@ Yes. Most of them work on a shared screen: the walk-through, the before-and-afte
 ---
 
 Source: https://archistudioai.com/guides/architecture-jury-presentation-slides/
-Updated: 2026-11-08
+Updated: 2026-12-24
 
 # How to structure a 10–15 slide architecture jury or thesis presentation
 
-A jury deck of 10 to 15 slides is long enough to walk through a project properly and short enough that every slide has to earn its place. The structure that works is the same as a good board: idea first, then site, then the building told as a walk-through, then what is unresolved. One point per slide, drawings as large as the screen allows, and a title on each slide that says something.
+A jury deck of 10 to 15 slides is long enough to walk through a project properly and short enough that every slide has to earn its place. The structure that works is the same as a good board: idea first, then site, then the building told as a walk-through, then what is unresolved. One point per slide, drawings as large as the screen allows, and a title on each slide that says something. There is a free 12-slide PowerPoint outline below, timed for eight minutes.
 
-By Archi Studio · How we make our guides · Updated 8 November 2026 · first published 5 November 2026
+By Archi Studio · How we make our guides · Updated 24 December 2026 · first published 5 November 2026
 
 ## Why 10 to 15 slides
 
-Most studio and thesis presentations run somewhere between eight and fifteen minutes before questions. At roughly a minute per slide, with some slides held longer than others, 10 to 15 slides fits that time without rushing. More slides than that usually means one of two things: slides that repeat each other, or a talk that will overrun.
+Your school sets the time, and the times vary a lot. At roughly a minute per slide, with some held longer than others, 10 to 15 slides fits a talk of about eight to fifteen minutes. A short crit needs fewer. A final thesis review often runs longer.
 
-If your studio gives you a different time, scale the outline. The order stays the same; you merge or split slides. A useful pace is one slide every 20 to 30 seconds for quick slides and a minute or more for the ones you walk through, so a three-minute talk needs six to nine slides plus the title, and a short pin-up may need no deck at all.
+Talk times that schools publish, before questions, and a slide count to aim for
+
+| School and review | Talk | Aim for
+
+| University of Technology Sydney, crit | 3 to 5 min | 6 to 9
+
+| Carleton University, thesis colloquium | 8 to 10 min | 10 to 12
+
+| NC State, M.Arch public review | 10 min at most | 10 to 12
+
+| Politecnico di Milano, master's thesis | 15 to 20 min | 15 to 18
+
+| University of British Columbia, final project | 20 min | 15 to 20
+
+| TU Delft, final presentation | 30 min | 20 to 25
+
+The times are the schools'. The slide counts are our suggestion; we found no school that sets a limit. More slides than that usually means slides that repeat each other, or a talk that will overrun.
+
+Check it in words. Trent University suggests 100 to 120 words a minute for a formal talk. Eight minutes is then 800 to 960 words, or about 65 to 80 words for each of 12 slides. That is four or five sentences.
 
 ## A 15-slide outline
 
@@ -698,6 +823,18 @@ If your studio gives you a different time, scale the outline. The order stays th
 
 For a 10-slide deck, merge site and site findings, fold precedents into the concept slide, combine structure and climate, and put model photos alongside the key space.
 
+## A 12-slide version for eight minutes, free to download
+
+This is the same order, cut to twelve slides, with a start time for each one.
+
+Download the outline (PowerPoint)
+
+No sign-up. Each slide has a real picture placeholder, a title to replace, and speaking notes with the time. Keynote and Google Slides can open PowerPoint files too. The slides are widescreen (16:9). Three habits it builds in:
+
+- Slides 7 and 8 share one position and scale, so the plan seems to change floor on the spot.
+- Slides 1 and 12 say the same sentence. By the end, the jury has seen the proof.
+- Slide 5 shows something that failed. One rejected sketch beside the one you kept explains your thinking faster than a page of process.
+
 ## Rules for every slide
 
 - One point per slide. If you need to say "and also" to explain a slide, it is two slides.
@@ -709,7 +846,7 @@ For a 10-slide deck, merge site and site findings, fold precedents into the conc
 
 ## What's different about a thesis presentation
 
-A thesis deck usually needs more at the front: the research question, why it matters, and how you went about answering it. That can take two or three slides instead of one. Keep the research section short enough that the design still gets more than half of the time. Jurors at a thesis review often say the research was interesting but they wanted to see the building; don't give them the chance.
+A thesis deck usually needs more at the front: the research question, why it matters, and how you went about answering it. That can take two or three slides instead of one. Keep the research section short enough that the design still gets more than half of the time. The University of Toronto's architecture faculty gives its thesis students the same advice: say the thesis statement first, and don't let background information push out the design work.
 
 Be explicit about the link between research and design. A slide that says "finding → design decision" in two columns, with one or two rows, does more than five slides of findings followed by five of drawings.
 
@@ -728,7 +865,7 @@ Click through the deck out loud, standing up, with a timer, at least twice. Mark
 - Export a PDF as well as the original file. Fonts and links break; a PDF opens almost anywhere.
 - Keep two copies, one on a USB stick and one in cloud storage you can reach from someone else's laptop.
 - Bring your own adapter for the projector or screen, and your charger.
-- Put the deck on presenter view if it shows you the next slide, so you know what's coming without turning around.
+- Choose PDF or presenter view. A PDF is the safest thing to present from, but Presenter View, with your notes and the next slide, only works from the PowerPoint file. If you rely on notes, use your own laptop, and keep the PDF as the backup.
 
 ## Precedents: one slide, one sentence
 
@@ -740,7 +877,7 @@ For the talk itself, from the opening sentence to handling questions, see archit
 
 ### How many slides should an architecture jury presentation have?
 
-For a talk of roughly eight to fifteen minutes, 10 to 15 slides is a good range. Fewer, clearer slides are better than more slides shown quickly.
+For a talk of roughly eight to fifteen minutes, 10 to 15 slides is a good range. Our free outline uses 12 slides for eight minutes. For a 20 to 30 minute thesis review, plan 15 to 25. Fewer, clearer slides are better than more slides shown quickly.
 
 ### What should be on the first slide?
 
@@ -756,25 +893,27 @@ Either works if it suits your drawings. Line drawings usually read best on white
 
 ### PowerPoint, Keynote or PDF?
 
-Make the deck in whatever you like, but present from a PDF unless you need animation or video. A PDF looks the same on every computer, so fonts and layout won't shift on the jury's screen.
+Make the deck in whatever you like, but present from a PDF unless you need animation, video or your notes on screen. A PDF looks the same on every computer, so fonts and layout won't shift on the jury's screen.
 
 
 ---
 
 Source: https://archistudioai.com/guides/architecture-jury-presentation-tips/
-Updated: 2026-12-18
+Updated: 2026-12-24
 
 # Architecture jury presentation tips: what to show and what to say
 
-To present well at an architecture jury, open with your idea in one or two sentences, talk through the drawings in the order they are pinned, point at the drawing you are talking about, and leave time for questions. A jury is not an exam you pass by covering everything: it is a short conversation about whether your idea holds up, and whether you understand your own project.
+To present well at an architecture jury, open with your idea in one or two sentences, talk through the drawings in the order they are pinned, point at the drawing you are talking about, and leave time for questions. A jury is not an exam you pass by covering everything: it is a short conversation about whether your idea holds up, and whether you understand your own project. A sample talk, minute by minute, is below.
 
-By Archi Studio · How we make our guides · Updated 18 December 2026 · first published 5 November 2026
+By Archi Studio · How we make our guides · Updated 24 December 2026 · first published 5 November 2026
 
 ## What the jury is actually doing
 
 Put yourself on the other side of the table. The jurors have probably seen many projects that day, often on the same site and the same brief. They will look at your board before you say a word, and they will form a first impression in the time it takes you to unpack your notes.
 
 What they are looking for is simple to state and hard to fake: a clear intention, drawings that prove it, and a student who can think on their feet when the scheme is questioned. They are not looking for every iteration you made, and they are not counting hours.
+
+It may not be an exam at all. MIT's architecture department says a review is not an academic evaluation of the project, and encourages students to ask for clarification and examples. Other schools do use it to assess work, so ask how yours is marked.
 
 ## Open with the idea, in one or two sentences
 
@@ -798,11 +937,35 @@ A shape that works for most five-to-ten-minute presentations:
 
 If your talk and your board disagree on order, the jury spends its attention searching rather than listening. Lay the board out to match the talk; our A1 layout guide shows how.
 
+## A sample talk, minute by minute
+
+Here is the shape above as an eight-minute talk. The project is a small library invented for our concept diagram guide: two wings around a courtyard with one tree.
+
+What to say at each point, with the library as the example
+
+| Time | Point at | Say
+
+| 0:00 | Hero view | "People in this neighbourhood already read under one tree. This library puts a room on each side of it."
+
+| 0:30 | Site plan | "Two things mattered: the plot is a gap in the street, and the tree is the only shade."
+
+| 1:30 | Concept diagram | "So the building is an edge, not an object. It holds the street and wraps the shade."
+
+| 2:30 | Plan, then section | "You come in off the street, under the raised corner, and the tree is in front of you. The lobby is on your left. Upstairs is the quiet room, level with the branches."
+
+| 4:45 | Section, frame diagram | "In summer the roof edge shades the glass. In winter the sun reaches the back wall. It is a plain frame, four-metre bays."
+
+| 6:15 | Interior view, model | "This is the seat I designed the building for."
+
+| 7:30 | Hero view again | "Rooms around a tree. I'm not sure the corner is open enough at night, and I'd like your view on that."
+
+Three things to copy. Each line says what the drawing proves, not what it is called. The site gets two facts. And the talk ends on a question the student wants discussed, so the conversation starts where they are ready.
+
 ## Point at the drawings, not at your notes
 
 Stand beside the board, not in front of it. When you say "the entrance", put your hand on the entrance in the plan. When you say "light comes from above", point to the section. This keeps the jury looking where you need them to, and it forces you to talk about the building rather than recite a script.
 
-Notes are fine on a small card: the opening sentence, the order, and the one moment you want to slow down on. Reading full sentences from a phone or a sheet pulls your eyes away from the people you are talking to.
+Notes are fine on a small card: the opening sentence, the order, and the one moment you want to slow down on. Reading full sentences from a phone or a sheet pulls your eyes away from the people you are talking to. University of Technology Sydney tells its architecture students the same: key words on palm cards, then practise, and don't read out notes.
 
 ## Say what the drawing shows, not what it is
 
@@ -823,14 +986,14 @@ The conversation after your talk is where most of the learning happens, and it i
 - Listen to the whole question. Don't start answering after the first five words. Jurors often arrive at their real point at the end.
 - Repeat it briefly if it is complicated: "So you're asking whether the courtyard gets enough sun in winter?" It buys you a moment and checks you understood.
 - Answer the question asked. If you don't know, say so, and say how you would find out: "I haven't tested that. I would check it with a sun study in section."
-- Don't defend everything. If a juror spots a real weakness, agreeing with it and suggesting a fix shows more design maturity than arguing.
+- Don't defend everything. If a juror spots a real weakness, agreeing with it and suggesting a fix shows more design maturity than arguing. A study of crits at five European schools found students often do the opposite and hide the weak points, which wastes the discussion.
 - Ask a friend to write notes. You won't remember the useful comments afterwards, and you will be too busy listening to write.
 
 Disagreement between jurors is normal. You don't need to settle it; you need to understand both views. For sample answers by topic, see common architecture jury questions and how to answer them.
 
 ## Practise out loud, with a timer
 
-Rehearse at least twice, standing up, out loud, with a timer. The first run is always longer than you think: three minutes of talking is only about 400 words, far less than most students prepare. Cut until you finish with time to spare. Then list the five questions you most fear and answer each one in a sentence or two. The 48-hour pre-jury plan leaves time for exactly this.
+Rehearse at least twice, standing up, out loud, with a timer. The first run is always longer than you think: at the 100 to 120 words a minute suggested for formal talks, three minutes is only 300 to 360 words. Cut until you finish with time to spare. Then list the five questions you most fear and answer each one in a sentence or two. The 48-hour pre-jury plan leaves time for exactly this.
 
 ## What to bring
 
@@ -845,7 +1008,7 @@ Rehearse at least twice, standing up, out loud, with a timer. The first run is a
 
 ### How long should an architecture jury presentation be?
 
-Follow the time your studio sets, which is often somewhere between five and fifteen minutes before questions. Plan to finish a little early: a shorter, clearer talk leaves more time for the conversation, which is where the useful feedback comes from.
+Follow the time your studio sets. Published times run from 3 to 5 minutes for a crit at the University of Technology Sydney to 30 minutes for a final presentation at TU Delft, and about 10 minutes is common. Plan to finish a little early: a shorter, clearer talk leaves more time for the conversation, which is where the useful feedback comes from.
 
 ### How should I start my jury presentation?
 
@@ -1390,13 +1553,13 @@ As a starting point on A1, body text around 14 to 18 pt, captions and labels no 
 ---
 
 Source: https://archistudioai.com/guides/architecture-sheet-sizes-a1-a0-24x36/
-Updated: 2026-12-18
+Updated: 2026-12-24
 
 # A1, A0 or 24 × 36? Architecture presentation sheet sizes explained
 
-Outside North America, architecture boards are usually A1 (594 × 841 mm) or A0 (841 × 1189 mm). Many schools in the United States and Canada use 24 × 36 inch sheets, called ARCH D, or 36 × 48 inch (ARCH E). The sizes look similar on a pin-up wall, but they are not the same shape, so a layout made for one needs adjusting for the other. Here are the numbers, and what they mean for your board.
+Outside North America, architecture boards are usually A1 (594 × 841 mm) or A0 (841 × 1189 mm). In the United States, 24 × 36 inch sheets (ARCH D) and 36 × 48 inch (ARCH E) are common. The sizes look similar on a pin-up wall, but they are not the same shape, so a layout made for one needs adjusting for the other. Here are the numbers, what real schools ask for, and how to move a board from one size to the other.
 
-By Archi Studio · How we make our guides · Updated 18 December 2026 · first published 7 November 2026
+By Archi Studio · How we make our guides · Updated 24 December 2026 · first published 7 November 2026
 
 ## The two families of sizes
 
@@ -1404,7 +1567,9 @@ There are two systems, and it helps to know which one your school, your print sh
 
 ISO A sizes (used in the UK, Europe, India, Australia and most of the world) all share one proportion, 1 : 1.414 (one to the square root of two). Cut an A0 sheet in half across its long side and you get two A1 sheets of exactly the same shape; halve A1 and you get A2, and so on. That makes scaling between them simple.
 
-ARCH sizes (used for architectural drawings in the United States) are set in whole inches and come in two proportions: 3 : 4 (ARCH A, C and E) and 2 : 3 (ARCH B and D). Halving one ARCH size gives the next size down, but the shape alternates, so moving a layout between them is less tidy than in the A series.
+ARCH sizes (used for architectural drawings in the United States) are set in whole inches and mostly come in two proportions: 3 : 4 (ARCH A, C and E) and 2 : 3 (ARCH B and D). Halving one of these gives the next size down, but the shape alternates, so moving a layout between them is less tidy than in the A series.
+
+ARCH E1, 30 × 42 inches, is the odd one out. It is 5 : 7, almost the same shape as an A sheet. The letters also vary: Duke University calls 30 × 42 "ARCH E". So give the print shop the inches, not the letter.
 
 There is also a separate US engineering series (ANSI), whose 11 × 17 inch "tabloid" or ANSI B is the usual small check print in American offices, much as A3 is elsewhere.
 
@@ -1426,7 +1591,7 @@ Architecture presentation sheet sizes, ISO A and US ARCH
 
 | ARCH E1 | 762 × 1067 mm | 30 × 42 in | Less common; some offices and schools
 
-| ARCH D | 610 × 914 mm | 24 × 36 in | The usual US studio and review board
+| ARCH D | 610 × 914 mm | 24 × 36 in | A common US studio and review board
 
 | ARCH C | 457 × 610 mm | 18 × 24 in | Smaller boards and supporting sheets
 
@@ -1434,7 +1599,37 @@ Architecture presentation sheet sizes, ISO A and US ARCH
 
 | ANSI B | 279 × 432 mm | 11 × 17 in | Check prints in US offices, also called tabloid
 
-ISO A sizes are used in the UK, Europe, India, Australia and most of the world; ARCH sizes for architectural drawings in the United States.
+## What schools and competitions ask for
+
+The country is a good first guess, but not a safe one. These are published examples we opened in December 2026:
+
+Board sizes in published school and competition documents
+
+| Who | Where | Size
+
+| New York City College of Technology | US | 24 × 36 in final boards
+
+| Kennesaw State University | US | Plots at 18 × 24, 24 × 36, 30 × 42 or 36 × 48 in
+
+| Georgia Tech, one 2026 studio | US | A1, A2 or A3
+
+| University of Manitoba, thesis 2022–23 | Canada | 16 × 24 in panel, landscape
+
+| University of Edinburgh, a site design course | UK | Two A1 panels
+
+| CTU Prague, diploma | Czechia | Four A1, or two A0
+
+| Politecnico di Milano, one master's degree | Italy | At least ten sheets, A1 or larger
+
+| Poznan University of Technology, diploma 2023–24 | Poland | Four to six boards, 100 × 70 cm
+
+| AIA COTE Top Ten for Students | Competition | Up to two 24 × 36 in
+
+| UIA 2026 Barcelona, student competition | Competition | Three A2, landscape
+
+| ACSA steel competition 2026 | Competition | Four 20 × 20 in
+
+Notice the surprises: an American studio on A sizes, a Canadian thesis on 16 × 24 inches, a Polish school on neither system. Your own brief always wins.
 
 If your brief just says "a presentation board" without a size, ask. It is one of the few questions that costs nothing before and a lot after.
 
@@ -1442,13 +1637,25 @@ If your brief just says "a presentation board" without a size, ask. It is one of
 
 ARCH D is slightly larger than A1 and noticeably longer for its width: 2 : 3 against A1's 1 : 1.414. If you scale an A1 layout up to fill the 610 mm width of an ARCH D sheet, it comes out about 864 mm long, leaving around 50 mm of the sheet's 914 mm length empty. Scale it to fill the length instead and the sides get cut off.
 
-In practice you have three options:
+### A worked example: one A1 board, a 24 × 36 plotter
 
-- Re-lay the board on the new sheet with the same grid logic: same number of columns, recalculated widths, an extra row or a taller hero image to use the length. This is the proper fix.
-- Fit and add a band: scale to the width and use the extra length for a title strip or a row of small diagrams.
-- Fit and accept a deeper margin at the bottom. Quick, and it looks intentional if every board in the set does the same.
+Say your board is finished at A1, 594 × 841 mm, and the plot room only has 24 × 36 inch sheets, 610 × 914 mm.
 
-The same applies in reverse for students who studied in the US and now pin up on A1 elsewhere, and for international competitions that ask for A1 or A0 panels.
+Four ways to put an A1 board on 24 × 36 in
+
+| Option | What you get | Drawing scales
+
+| Print at 100%, centred | 8 mm spare each side, 37 mm top and bottom | Still true. 1:100 stays 1:100
+
+| Scale to the width (103%) | About 50 mm spare in the length, for a title strip | Slightly wrong. Use scale bars
+
+| Scale to the length (109%) | The sides are cut off | Don't
+
+| Re-lay the grid | A board made for the sheet | True again, at the scale you choose
+
+If the plot is tomorrow, print at 100%. It is the only quick option that keeps every scale correct. If there is time, re-lay the board: the same number of columns, new widths, and a taller hero image to use the extra length. Our free board templates include both sizes with the grid already set.
+
+Going from 24 × 36 to A1, the board only fits at 92%. A plan at 1:100 becomes about 1:109, which no scale ruler can measure. Re-place the drawings at their true scale instead.
 
 ## Scaling drawings between sizes
 
@@ -1466,8 +1673,9 @@ Line weights and text shrink too. A 0.18 mm line on A1 becomes 0.09 mm at A3, wh
 
 If you build the board in InDesign, Illustrator, Affinity, Photoshop or a slide tool, set the document to the real sheet size, not a screen size (here is how to set up an A1 board in Photoshop). Then think about the images placed in it:
 
-- 300 dpi at final size is the safe target for images that people will look at closely. A full A1 sheet at 300 dpi is 7016 × 9933 pixels; A0 is 9933 × 14043; a 24 × 36 inch sheet is 7200 × 10800.
-- 150 dpi at final size is usually enough for large photographs and renders seen from a step or two away, and keeps files manageable. A full A1 sheet at 150 dpi is 3508 × 4967 pixels.
+- Ask your plot room first. Kennesaw State wants 150 dpi files and says others may be rejected. Exeter asks for images of at least 300 dpi.
+- 150 dpi at final size is usually enough for a plotted board. Morgan State's architecture school says going higher makes no noticeable difference on its plotters. A full A1 sheet at 150 dpi is 3508 × 4967 pixels, and 24 × 36 inches is 3600 × 5400.
+- 300 dpi at final size is worth it for images people will read from close up. A full A1 sheet is then 7016 × 9933 pixels, A0 is 9933 × 14043, and 24 × 36 inches is 7200 × 10800.
 - Drawings exported as vectors (PDF from your CAD or modelling software) have no pixel size and stay sharp at any scale. Keep plans, sections and elevations as vectors wherever you can.
 
 A quick way to check an image: divide its pixel width by the width it will be printed at in inches. A render 3000 pixels wide printed 300 mm (11.8 in) wide comes out at about 254 dpi, which is fine. The same render stretched across the full 841 mm width of a landscape A1 is about 91 dpi, which will look soft up close.
@@ -1485,7 +1693,7 @@ Whatever you choose, use the same size, orientation and grid for every board in 
 
 ## Plotting without surprises
 
-- Ask the print shop which roll widths they have and whether the plotter has an unprintable edge, before you set your margins.
+- Ask the print shop which roll widths they have and whether the plotter has an unprintable edge, before you set your margins. An HP DesignJet Studio leaves 5 mm blank on each side of a roll, so a picture can't run to the edge of a sheet as wide as the roll.
 - Export to PDF at the real size, with fonts embedded or outlined, and open the PDF yourself before you send it.
 - Print an A3 or tabloid check first. It catches missing images, stray layers and text that is too small.
 - Plot the evening before, not the morning of, so a jammed plotter or a queue doesn't decide your jury. The 48-hour jury plan leaves time for it.
@@ -1500,11 +1708,15 @@ About 23.4 × 33.1 inches (594 × 841 mm). It is a little smaller than the US AR
 
 ### Is 24 × 36 the same as A1?
 
-No. 24 × 36 inches (ARCH D) is 610 × 914 mm, slightly larger than A1 and longer in proportion (2 : 3 against about 1 : 1.414). An A1 layout scaled to fit 24 × 36 leaves roughly 50 mm of length to fill.
+No. 24 × 36 inches (ARCH D) is 610 × 914 mm, slightly larger than A1 and longer in proportion (2 : 3 against about 1 : 1.414). An A1 layout scaled to the width of 24 × 36 leaves roughly 50 mm of length to fill.
+
+### Can I print an A1 board on 24 × 36 paper?
+
+Yes. Print it at 100%, centred. It leaves about 8 mm spare on each side and 37 mm at the top and bottom, and every drawing keeps its scale. A 24 × 36 board on A1 paper only fits at 92%, so its scales change.
 
 ### What resolution should images be for an A1 board?
 
-Aim for 300 dpi at the size each image will be printed for anything seen up close, and at least 150 dpi for large photographs and renders seen from a distance. Keep plans, sections and elevations as vector PDFs so they stay sharp at any size.
+At least 150 dpi at the size each image will be printed, and 300 dpi for anything read from close up. Check your plot room's limit first, because some ask for 150 dpi files. Keep plans, sections and elevations as vector PDFs so they stay sharp at any size.
 
 ### What size is an A0 sheet in inches?
 
@@ -1512,7 +1724,7 @@ About 33.1 × 46.8 inches (841 × 1189 mm), one square metre of paper. The neare
 
 ### What is ARCH D paper?
 
-ARCH D is the US architectural sheet of 24 × 36 inches (610 × 914 mm), the usual size for studio and review boards in the United States and Canada. It is the closest US size to A1, but longer in proportion: 2 : 3 against A1's 1 : 1.414.
+ARCH D is the US architectural sheet of 24 × 36 inches (610 × 914 mm), a common size for studio and review boards in the United States. It is the closest US size to A1, but longer in proportion: 2 : 3 against A1's 1 : 1.414.
 
 
 ---
@@ -2614,20 +2826,20 @@ Export the plan from CAD as a PDF at the scale you want, turn off Resize Image D
 ---
 
 Source: https://archistudioai.com/guides/how-to-photograph-architecture-models/
-Updated: 2026-11-07
+Updated: 2026-12-24
 
 # How to photograph architecture models for your board and jury, with a phone
 
-Good model photographs need very little equipment: a phone, a plain backdrop, one light coming low from the side, and something to hold the phone still. The difference between a snapshot and a board-ready photograph is mostly about where the light comes from, where the camera sits, and keeping every photograph in the series the same. Here is a method that works in a studio corner the night before a jury.
+Good model photographs need very little equipment: a phone, a plain backdrop, one light coming low from the side, and something to hold the phone still. The difference between a snapshot and a board-ready photograph is mostly about where the light comes from, where the camera sits, and keeping every photograph in the series the same. Here is a method for a studio corner the night before a jury, with lamp heights for real sun angles and the settings for your phone.
 
-By Archi Studio · How we make our guides · Updated 7 November 2026
+By Archi Studio · How we make our guides · Updated 24 December 2026 · first published 7 November 2026
 
 ## What you need
 
 - A phone. Any recent phone camera is good enough for an A1 board. Turn on the camera's grid lines; they help keep verticals straight.
 - Something to hold it still: a small tripod with a phone clamp, or a stack of books. A steady camera lets you use less light without blur.
 - A backdrop: a large sheet of white, light grey or black card, curved up behind the model so there is no visible line where the table meets the wall.
-- One light: a window with daylight, or a single desk lamp. One light gives clear shadows; several lights from different sides flatten the model.
+- One light: a window with daylight, or a single desk lamp. One light gives clear shadows, like the sun. Some schools do use more: Melbourne School of Design suggests two or three lights to soften shadows. Start with one.
 - White card to bounce a little light back into the shadows, and black card if you want them deeper.
 - Scale figures at the right scale for your model, if it doesn't have them already.
 
@@ -2642,22 +2854,38 @@ If the base is scruffy, put the model on a clean board or the backdrop itself. R
 - White or light grey is the safe choice for most boards: it sits quietly on a white or pale sheet and keeps the model the centre of attention. Grey is easier to expose than pure white.
 - Black gives drama and works well for white models, night views and lit interiors, but it can look heavy on a pale board and hides dark materials.
 
-Pick one and use it for every photograph of the project, so they read as a set on the board.
+Pick one and use it for every photograph of the project, so they read as a set on the board. Keep some space between the model and the backdrop, as New York City College of Technology tells its students, so the model's shadow doesn't climb the wall.
 
 ## Light: one source, low and from the side
 
-Light coming from directly above or from the camera makes a model look flat. Light from the side, fairly low, throws shadows across the surfaces and shows depth, openings and texture. Place your lamp or turn the model so the light rakes across the main facade at an angle, roughly like late-afternoon sun.
+Light coming from directly above or from the camera makes a model look flat. Light from the side, fairly low, throws shadows across the surfaces and shows depth, openings and texture. Place your lamp or turn the model so the light rakes across the main facade at an angle, roughly like late-afternoon sun. Switch the room lights off first.
 
 - Move the light, not just the camera. Try it from the left, the right and behind; a light slightly behind the model gives a bright rim and long shadows towards the camera.
 - Use the white card on the shadow side if the shadows go completely black and you lose detail.
 - Avoid the phone's flash. It flattens everything and puts hard reflections on any glossy surface.
 - For a sun study, point the light at the angle the sun really comes from at your site. Then the photograph is evidence, not only atmosphere.
 
+### Lamp heights for a real sun angle
+
+Noon sun height is 90° minus your latitude, plus 23.4° at midsummer or minus 23.4° at midwinter. Put the lamp on the model's south side (north in the southern hemisphere). Its height above the model is the distance times the tangent of that angle. Worked out for a lamp 1 m away:
+
+How high to hold a lamp 1 m from the model, for noon sun
+
+| Date | London (51.5° N) | New York (40.7° N)
+
+| 21 December | 15°, lamp 27 cm up | 26°, lamp 49 cm up
+
+| March and September equinox | 38.5°, lamp 80 cm up | 49°, lamp 1.16 m up
+
+| 21 June | 62°, lamp 1.87 m up | 73°, lamp 3.2 m up
+
+For summer sun, move the lamp to 50 cm away and halve the height. A lamp this near spreads its light, so shadows fan out a little more than real ones. That is fine for a board, but use your modelling software for a measured sun study.
+
 ## Put the camera where a person would stand
 
 Eye-level views often say the most to a jury, because they show the building as someone would experience it. Work out a person's eye height at your model's scale: about 1.6 m becomes roughly 32 mm at 1:50, 16 mm at 1:100 and 8 mm at 1:200. Bring the phone's lens down to that height, at the edge of the model, and look along the street or into the courtyard.
 
-A phone is thin enough to get surprisingly low. If the lens can't get close enough because of the phone's body, raise the model on a box at the edge of the table so the camera can sit level with its base.
+On most phones the lens sits near the top edge, so turn the phone upside down and it drops almost to the table. A phone is thin enough to get surprisingly low. If the lens can't get close enough because of the phone's body, raise the model on a box at the edge of the table so the camera can sit level with its base.
 
 ## A standard set of views
 
@@ -2674,12 +2902,26 @@ Shoot the same set for every model, so you always have what the board needs:
 - Keep verticals straight. Hold the phone level, not tilted down; use the grid lines. Converging verticals make a model look like a toy.
 - Focus on the part that matters. Tap the screen on the entrance, not the background. Close up, only part of the model will be sharp; for a fully sharp view, step back slightly and crop later.
 - Watch portrait mode. Its artificial blur often cuts edges of the model wrongly. Use the normal photo mode for anything you will put on a board.
-- Lock the exposure. A white backdrop fools the phone into making the picture too dark. On most phones you can press and hold on the model to lock focus and exposure, then slide brightness up a little.
+- Lock the exposure. A white backdrop fools the phone into making the picture too dark. Lock the focus and exposure on the model, then raise the brightness a little. The steps are below.
 - Shoot more than you need. Small changes of light and angle make big differences; choose later on a computer screen, not on the phone.
+
+## The settings on your phone
+
+Camera settings that matter for models, from the phone makers' help pages
+
+| Setting | iPhone | Google Pixel
+
+| Lock focus and exposure | Touch and hold until AE/AF Lock shows | Tap the subject, then tap Lock
+
+| Close-ups | Macro focuses from 2 cm on supported models | Macro Focus on Pixel 7 Pro, 8, 8 Pro, 9 and later
+
+| If part of the model is blurred | Step back and crop later | Step back and use 2× zoom
+
+For grid lines, an iPhone has Grid and Level switches under Settings, Camera. On a Samsung Galaxy, open the camera settings and look under Composition guides. Menus move between versions, so search the settings for "grid" if yours looks different.
 
 ## Edit honestly
 
-Light editing is normal and expected: crop, straighten verticals, balance the white, lift the shadows a little, clean up specks on the backdrop. Free apps such as Snapseed have a perspective tool for straightening.
+Light editing is normal and expected: crop, straighten verticals, balance the white, lift the shadows a little, clean up specks on the backdrop. Free apps such as Snapseed have a perspective tool for straightening. Snapseed can also fill the blank edges this leaves, by inventing picture. Crop them off instead.
 
 Changing the model itself is different. Adding people, trees, a sky or a context that wasn't there, removing a mistake, or having an AI tool regenerate the model in new light makes the photograph partly a rendering. That can be fine, but say so on the board ("model photo, AI-assisted lighting"), and check the result still matches your model and drawings exactly. Jurors who handle your model and then see a different one in the photograph lose trust in the whole board. Our AI tools roundup covers this in more detail.
 
@@ -2797,13 +3039,13 @@ Usually black, white and grey read best. If you use colour, use one accent with 
 ---
 
 Source: https://archistudioai.com/guides/how-to-present-site-analysis/
-Updated: 2026-11-10
+Updated: 2026-12-24
 
 # How to do an architecture site analysis, and present it on a board and at a jury
 
-A site analysis is the study you make of a site before you design on it: what surrounds it, how people reach it, how sun, wind and noise act on it, how the ground moves, what was there before and what the rules allow. You gather it by visiting, reading maps, taking photographs and drawing sections. On the board it is not everything you found out. It is the three to five findings that changed your design, drawn on one consistent base map, each paired with the move it led to. A jury should be able to point at any part of your building and find the reason for it in the analysis.
+A site analysis is the study you make of a site before you design on it: what surrounds it, how people reach it, how sun, wind and noise act on it, how the ground moves, what was there before and what the rules allow. You gather it by visiting, reading maps, taking photographs and drawing sections. On the board it is not everything you found out. It is the three to five findings that changed your design, drawn on one consistent base map, each paired with the move it led to. A jury should be able to point at any part of your building and find the reason for it in the analysis. Below is the method, free map and weather data, and a worked example on a real plot in New York.
 
-By Archi Studio · How we make our guides · Updated 10 November 2026 · first published 7 November 2026
+By Archi Studio · How we make our guides · Updated 24 December 2026 · first published 7 November 2026
 
 ## What a site analysis covers
 
@@ -2828,7 +3070,31 @@ Nothing replaces standing on the site. Take a printed base map, a pen and a phon
 
 ### Maps and aerial images
 
-Work from one clean base map. A scale of 1:500 or 1:1000 usually suits the site itself, and 1:2500 or smaller the wider area. Redraw what you need rather than pasting screenshots: OpenStreetMap is free to use with the credit "© OpenStreetMap contributors", and many national mapping agencies publish open data, while commercial map screenshots usually aren't yours to print. Aerial images help with roof shapes, trees and the grain of the area; for history, the historical imagery in Google Earth Pro and old maps in a city archive or library show how the site changed.
+Work from one clean base map. A scale of 1:500 or 1:1000 usually suits the site itself, and 1:2500 or smaller the wider area. Redraw what you need from open data rather than pasting screenshots. Three rules on credit:
+
+- OpenStreetMap is free to use. On a printed board the credit must name it and show the web address: "© OpenStreetMap contributors, openstreetmap.org/copyright". Once per board is enough.
+- Google Maps and Google Earth images may be printed for non-commercial or personal use, as long as Google's own credit stays visible.
+- Google Street View images may not be printed, screenshotted or traced. Take your own photographs.
+
+For history, Google Earth in the browser now has older satellite and aerial images as well, so you no longer need the desktop version. Old maps in a city archive or library go back further.
+
+Free map and weather data for a site analysis
+
+| Where | What you get | Source
+
+| Anywhere | Buildings, streets, transit stops; heights in many cities | OpenStreetMap
+
+| United States | Topographic maps (old ones too), ground levels, aerial images | USGS National Map
+
+| Great Britain | Street-level map and 10 m contours, open licence | OS OpenData
+
+| UK universities | Detailed Ordnance Survey maps, if your university subscribes | Digimap
+
+| Canada | Topographic features, open licence | CanVec
+
+| Australia | Topographic maps, free with credit | Geoscience Australia
+
+| Weather, worldwide | Hourly weather files (.epw) from weather stations | Ladybug's weather map, Climate.OneBuilding
 
 ### Photographs, numbered on a key plan
 
@@ -2836,7 +3102,9 @@ Photograph from where a person stands. Cover each edge, the views out, the neigh
 
 ### Sections and climate data
 
-Draw at least one section through the site and its neighbours, and if the ground slopes, one in each direction, with levels from contours or the survey in your brief. Don't draw a sun path or wind rose from memory: weather files for most cities can be downloaded free, and tools such as Ladybug for Grasshopper or Climate Consultant turn them into sun paths and wind roses for your exact location.
+Draw at least one section through the site and its neighbours, and if the ground slopes, one in each direction, with levels from contours or the survey in your brief.
+
+Don't draw a sun path or wind rose from memory. Load a free weather file into Ladybug for Grasshopper, or into Climate Consultant on Windows (its own page says it won't run on macOS Ventura). Sun angles will be right for your latitude. Wind will not be right for your plot: it was measured at a weather station, often an airport, so check it on site.
 
 ## Analysis is an argument, not an inventory
 
@@ -2844,14 +3112,30 @@ Students often present site analysis as a catalogue: location map, land use, tra
 
 Start from the other end. List the decisions in your design that come from the site: why the entrance is on that street, why the building steps down, why the courtyard faces that way, why the tree stays. Then present the analysis that explains those decisions, and leave the rest in your sketchbook. If you can't connect a map to a decision, it doesn't go on the board.
 
-The strongest way to show this is as pairs, a finding and then the response:
+The strongest way to show this is as pairs: a finding, then the design move it led to. Lay them out as a short row on the board, or a slide each in the deck. When a juror asks "why is the entrance there?", you point at the pair.
 
-- The main road is busy all day, the back lane quiet → the shops face the road and the quiet rooms face the lane.
-- The ground falls three metres across the site → the building steps down, with an entrance at each level.
-- The best view and the harshest afternoon sun come from the same side → deep shading that still lets you see out.
-- Two large trees stand near the middle of the site → the courtyard is planned around them.
+## A worked example: one narrow plot in New York
 
-These are made-up examples; yours come from your own site. Lay them out as a short row on the board, or a slide each in the deck. When a juror asks "why is the entrance there?", you point at the pair.
+We ran this method on a real plot: the strip between East Houston Street and East 1st Street in Manhattan, now First Street Green park. It is a study for this guide, not a proposal. Everything comes from free data: building outlines and heights from OpenStreetMap, and sun positions from the equations behind NOAA's solar calculator. We have not visited, which is its weak point; yours should start with a visit.
+
+### Step 1. Facts: where it is
+
+From the middle of the plot, the nearest subway entrance is 80 m away in a straight line and the nearest bus stop 46 m. Within 150 m, the typical building is 17 m tall. All true, and none of it shapes the plan yet.
+
+### Step 2. Measure: where the sun lands
+
+The wide street to the south does the plot a favour. On 21 December the middle of the strip gets 6.0 hours of direct sun. The east end gets 4.9, and the gap leading north to East 1st Street gets 3.6.
+
+### Step 3. Findings, and the move each one led to
+
+- Winter sun is best in the middle → the main room goes there, and stores and toilets take the darker east end.
+- The plot is only 6 to 8 m deep → one room deep, with no corridor.
+- The gap is the only way through to East 1st Street → it stays open as the entrance, and planting lines the busy side.
+- At the east end the winter shadow line is 3.4 m up → the windows that matter there sit above it.
+
+### Step 4. Leave the rest out
+
+We also looked up the wind. Ten years of readings from the Central Park station show it mostly from the west-north-west and the north-east, with about a third of readings calm. That is correct, but the station is about 6 km away in a park, and nothing in the plan depends on it. So it stays in the sketchbook.
 
 ## The drawings that do the work
 
@@ -2895,7 +3179,7 @@ The last diagram in the row shows the building's first form answering the findin
 
 ## What juries look for, and common mistakes
 
-Jurors rarely ask for more analysis. They ask why. A good analysis lets you answer by pointing at a drawing. They look for:
+The question to prepare for is why. A good analysis lets you answer by pointing at a drawing. Make sure yours shows:
 
 - A clear line from site to design. Each major move can be traced back to a finding.
 - Signs that you went there. Your own photographs, notes on activity at different times, things no map could tell you.
@@ -2910,10 +3194,10 @@ The usual mistakes are the opposite: maps at different scales and orientations t
 Look at how well-known buildings respond to their sites, and ask what the analysis must have found:
 
 - Salk Institute, La Jolla: the plaza between the laboratories opens to the Pacific, so the view of the ocean becomes the centre of the plan.
-- Magney House, Bingie Point, Australia: a long house one room deep, with louvres along the north side, which is the sunny side in the southern hemisphere.
+- Magney House, Bingie Point, Australia: a long, narrow house with adjustable louvres along the glazed north side, the sunny side in the southern hemisphere, and the service rooms behind.
 - Oslo Opera House: a marble roof that slopes into the fjord, so the building becomes a public place by the water.
-- Heritance Kandalama, Sri Lanka: a hotel laid along a rock face rather than placed on top of it, and left to be covered by the jungle.
-- Kanchanjunga Apartments, Mumbai: two-storey garden verandas that open the flats to the sea view and breeze from the west while shading them from the afternoon sun and monsoon rain.
+- Heritance Kandalama, Sri Lanka: a hotel laid along a rock face rather than placed on top of it, and left to disappear into the jungle.
+- Kanchanjunga Apartments, Mumbai: two-storey garden verandas that open the flats to the sea view and breeze from the west and keep out the afternoon sun and monsoon rain. Charles Correa's own essay explains it in one small section.
 
 If your site drawings are scattered across sketchbook pages and screenshots, Archi Studio can clean them up and set them on an A1 board and in a jury deck with the rest of your drawings, from $6.49.
 
@@ -2929,15 +3213,15 @@ Briefly and as an argument. Show the site in context first, then the few finding
 
 ### Can I do a site analysis without visiting the site?
 
-You can do part of it from maps, aerial images, street-level imagery and climate data, and for a site abroad that may be all you have. Say so on the board, and be careful with things you can only learn by being there, such as noise, activity at different times and how the place feels.
+You can do part of it from maps, aerial images and climate data, as in the New York example above, and for a site abroad that may be all you have. Say so on the board, and be careful with things you can only learn by being there, such as noise, activity at different times and how the place feels.
 
 ### How many diagrams should a site analysis have?
 
-For a design studio board, usually four to six: a context map, movement, sun and wind, views or edges, a site section, and a final diagram of the design's response. A thesis or urban project often needs more, sometimes a whole board.
+For a design studio board, usually four to six: a context map, movement, sun and wind, views or edges, a site section, and a final diagram of the design's response. One New York City College of Technology studio asked for at least four, plus a single summary sheet of what mattered most. A thesis or urban project often needs more, sometimes a whole board.
 
 ### Can I use Google Maps images in my site analysis?
 
-It is safer to redraw your base map. Map screenshots are usually covered by the provider's terms. OpenStreetMap data is free to use with the credit "© OpenStreetMap contributors", and a redrawn base map also lets you control what it shows.
+Google allows Maps and Earth images to be printed for non-commercial or personal use if its credit stays visible. Street View images may not be printed or screenshotted. A base map you redraw from open data such as OpenStreetMap usually looks better, because you choose what it shows; credit it as "© OpenStreetMap contributors, openstreetmap.org/copyright".
 
 
 ---
@@ -3666,17 +3950,27 @@ Yes, but only the conditions that shaped the design, in a sentence. If the sun, 
 ---
 
 Source: https://archistudioai.com/guides/what-architecture-jurors-look-for/
-Updated: 2026-12-18
+Updated: 2026-12-24
 
 # What architecture jurors look for: a checklist from the other side of the table
 
-Architecture jurors look for one clear idea, drawings that prove it, a plan, section and views that agree with each other, a real answer to the site and its users, a building that could stand up, and a student who understands their own project when it is questioned. Few of them mark with a checklist, but most are asking these quiet questions while you talk. Here is each question, what a juror is looking at when they ask it, and how to check your own work against it before the jury.
+Architecture jurors look for one clear idea, drawings that prove it, a plan, section and views that agree with each other, a real answer to the site and its users, a building that could stand up, and a student who understands their own project when it is questioned. Schools word it differently, but these ten questions cover most of it. Here is each question, what a juror is looking at when they ask it, and how to check your own work against it before the jury. You can also print it as a one-page checklist.
 
-By Archi Studio · How we make our guides · Updated 18 December 2026 · first published 7 November 2026
+By Archi Studio · How we make our guides · Updated 24 December 2026 · first published 7 November 2026
 
 ## How this differs from presentation tips
 
 Our jury presentation tips are about how to talk. This guide is about what is being judged while you talk, so you can fix the project, not just the delivery. Run through it a few days before the jury, when there is still time to change a drawing.
+
+## Where this list comes from
+
+Not from one school's mark sheet. It is our reading of what schools and professional bodies publish, put into plain questions:
+
+- In the United States, the body that accredits architecture degrees, NAAB, asks programmes to show that students can bring together user needs, regulations, site conditions and accessible design, and join structure, envelope and environmental systems. That is questions 4, 5 and 6.
+- In the United Kingdom, RIBA's validation themes include life safety, structure and architectural expression.
+- Schools differ on what a review is for. The University of Michigan calls it an important way to assess student work. MIT says a review is not an academic evaluation.
+
+Those standards are for whole courses, not for one afternoon. Your own brief and handbook come first.
 
 ## 1. Is there one clear idea?
 
@@ -3736,13 +4030,25 @@ Check yourself: stand three metres from a print of your board and ask a friend w
 
 ## 10. Do you understand your own project?
 
-Much of a jury's judgement is formed in the conversation after your talk. Jurors probe weak points on purpose, not to embarrass you but to see how you think. A student who says "you're right, the north rooms will be dark; I'd test a light well here" shows more than one who defends everything.
+The conversation is often longer than the talk. In a survey of students and tutors in England, most described five to ten minutes of presenting and about twenty of discussion. Jurors probe weak points on purpose, not to embarrass you but to see how you think. A student who says "you're right, the north rooms will be dark; I'd test a light well here" shows more than one who defends everything. Many students do the reverse: research at five European schools found them working to hide the flaws they already knew about.
 
 Check yourself: write down the five questions you'd most hate to be asked and answer each one aloud in two sentences. Ask a classmate to play a tough juror for ten minutes, using these common jury questions and sample answers.
 
-## Using the checklist
+## Print the checklist
 
-Two or three days before the jury, go through the ten questions with your drawings in front of you and mark each one green, amber or red. Fix the reds that a drawing can fix (usually 2, 3 and 7), and prepare honest answers for the reds you can't fix in time. The 48-hour jury plan shows how to fit this in and still sleep.
+All ten questions on one page, with a way to check each and boxes for good, not sure and fix. No sign-up.
+
+US Letter (PDF) A4 (PDF)
+
+Go through it two or three days before the jury with your drawings in front of you. Fix what a drawing can fix first (usually 2, 3 and 7), and prepare honest answers for what you can't fix in time. The 48-hour jury plan shows how to fit this in and still sleep.
+
+### What a filled-in line looks like
+
+Take the small library from our concept diagram guide:
+
+- Question 2, do the drawings prove the idea? Idea: rooms around a tree. Drawing that proves it: the section through the tree. Not on the board yet. Fix.
+- Question 5, does it work for people? The upper reading room has a stair and no lift, so a wheelchair user can't reach it. Fix, or move that room downstairs.
+- Question 6, could it stand up? 8 m span, 4 m bays, columns line up on both floors. Good.
 
 If the design is ready but the presentation is the bottleneck, Archi Studio sets your own drawings on an A1 board and builds a matching jury deck from $6.49, and the time saved can go into the checks above.
 

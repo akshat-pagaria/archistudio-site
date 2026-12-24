@@ -1,0 +1,19 @@
+name: Tools daily wake-up
+
+# Opens the Portfolio Builder order server once a day. It deletes files past their 30 days whenever it wakes
+# (portfolio-builder/online/app.py, web -> sweep), so the promise on the page holds on days without visitors too.
+# Free: a few seconds a day, no keys. A failed run e-mails the repo's owner.
+
+on:
+  schedule:
+    - cron: "47 3 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  wake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: curl -fsS --retry 4 --retry-all-errors --retry-delay 20 --max-time 60 https://akshatpagariya909--portfolio-builder-web.us-east.modal.run/health
