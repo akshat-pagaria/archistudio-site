@@ -186,6 +186,7 @@
           box.appendChild(a);
         }
         box.hidden = false;
+        $("again").hidden = false;
         window.dispatchEvent(new CustomEvent("studio:done"));
         return;
       }
@@ -193,11 +194,18 @@
         $("run-h").textContent = "We couldn't make your portfolio";
         $("run-sub").textContent = (job.error || "") + " Your payment will be refunded in full; you don't need to do anything.";
         $("stage").textContent = "";
+        $("again").hidden = false;
         return;
       }
       await new Promise((r) => setTimeout(r, 4000));
     }
   }
+
+  $("again").addEventListener("click", () => {          // the finished order stays reachable from its e-mail link
+    order = null;
+    save();
+    location.href = location.pathname + "#make";
+  });
 
   /* ---------- the demo book ---------- */
   (() => {
