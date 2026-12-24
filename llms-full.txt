@@ -781,9 +781,27 @@ By Archi Studio · How we make our guides · Updated 24 December 2026 · first p
 
 ## Why 10 to 15 slides
 
-Your studio sets the time, so start there. In a survey of students and tutors in England, most described five to ten minutes of presenting, then about twenty minutes of discussion. Final and thesis reviews are often longer. At roughly a minute per slide, with some slides held longer than others, 10 to 15 slides fits that time without rushing. More slides than that usually means one of two things: slides that repeat each other, or a talk that will overrun.
+Your school sets the time, and the times vary a lot. At roughly a minute per slide, with some held longer than others, 10 to 15 slides fits a talk of about eight to fifteen minutes. A short crit needs fewer. A final thesis review often runs longer.
 
-If your studio gives you a different time, scale the outline. The order stays the same; you merge or split slides. A useful pace is one slide every 20 to 30 seconds for quick slides and a minute or more for the ones you walk through, so a three-minute talk needs six to nine slides plus the title, and a short pin-up may need no deck at all.
+Talk times that schools publish, before questions, and a slide count to aim for
+
+| School and review | Talk | Aim for
+
+| University of Technology Sydney, crit | 3 to 5 min | 6 to 9
+
+| Carleton University, thesis colloquium | 8 to 10 min | 10 to 12
+
+| NC State, M.Arch public review | 10 min at most | 10 to 12
+
+| Politecnico di Milano, master's thesis | 15 to 20 min | 15 to 18
+
+| University of British Columbia, final project | 20 min | 15 to 20
+
+| TU Delft, final presentation | 30 min | 20 to 25
+
+The times are the schools'. The slide counts are our suggestion; we found no school that sets a limit. More slides than that usually means slides that repeat each other, or a talk that will overrun.
+
+Check it in words. Trent University suggests 100 to 120 words a minute for a formal talk. Eight minutes is then 800 to 960 words, or about 65 to 80 words for each of 12 slides. That is four or five sentences.
 
 ## A 15-slide outline
 
@@ -847,7 +865,7 @@ Click through the deck out loud, standing up, with a timer, at least twice. Mark
 - Export a PDF as well as the original file. Fonts and links break; a PDF opens almost anywhere.
 - Keep two copies, one on a USB stick and one in cloud storage you can reach from someone else's laptop.
 - Bring your own adapter for the projector or screen, and your charger.
-- Put the deck on presenter view if it shows you the next slide, so you know what's coming without turning around.
+- Choose PDF or presenter view. A PDF is the safest thing to present from, but Presenter View, with your notes and the next slide, only works from the PowerPoint file. If you rely on notes, use your own laptop, and keep the PDF as the backup.
 
 ## Precedents: one slide, one sentence
 
@@ -859,7 +877,7 @@ For the talk itself, from the opening sentence to handling questions, see archit
 
 ### How many slides should an architecture jury presentation have?
 
-For a talk of roughly eight to fifteen minutes, 10 to 15 slides is a good range. Our free outline uses 12 slides for eight minutes. Fewer, clearer slides are better than more slides shown quickly.
+For a talk of roughly eight to fifteen minutes, 10 to 15 slides is a good range. Our free outline uses 12 slides for eight minutes. For a 20 to 30 minute thesis review, plan 15 to 25. Fewer, clearer slides are better than more slides shown quickly.
 
 ### What should be on the first slide?
 
@@ -875,7 +893,7 @@ Either works if it suits your drawings. Line drawings usually read best on white
 
 ### PowerPoint, Keynote or PDF?
 
-Make the deck in whatever you like, but present from a PDF unless you need animation or video. A PDF looks the same on every computer, so fonts and layout won't shift on the jury's screen.
+Make the deck in whatever you like, but present from a PDF unless you need animation, video or your notes on screen. A PDF looks the same on every computer, so fonts and layout won't shift on the jury's screen.
 
 
 ---
@@ -975,7 +993,7 @@ Disagreement between jurors is normal. You don't need to settle it; you need to 
 
 ## Practise out loud, with a timer
 
-Rehearse at least twice, standing up, out loud, with a timer. The first run is always longer than you think: three minutes of talking is only about 400 words, far less than most students prepare. Cut until you finish with time to spare. Then list the five questions you most fear and answer each one in a sentence or two. The 48-hour pre-jury plan leaves time for exactly this.
+Rehearse at least twice, standing up, out loud, with a timer. The first run is always longer than you think: at the 100 to 120 words a minute suggested for formal talks, three minutes is only 300 to 360 words. Cut until you finish with time to spare. Then list the five questions you most fear and answer each one in a sentence or two. The 48-hour pre-jury plan leaves time for exactly this.
 
 ## What to bring
 
@@ -990,7 +1008,7 @@ Rehearse at least twice, standing up, out loud, with a timer. The first run is a
 
 ### How long should an architecture jury presentation be?
 
-Follow the time your studio sets. In one survey of students and tutors in England, most described five to ten minutes of presenting and about twenty minutes of discussion. Plan to finish a little early: a shorter, clearer talk leaves more time for the conversation, which is where the useful feedback comes from.
+Follow the time your studio sets. Published times run from 3 to 5 minutes for a crit at the University of Technology Sydney to 30 minutes for a final presentation at TU Delft, and about 10 minutes is common. Plan to finish a little early: a shorter, clearer talk leaves more time for the conversation, which is where the useful feedback comes from.
 
 ### How should I start my jury presentation?
 
@@ -1535,13 +1553,13 @@ As a starting point on A1, body text around 14 to 18 pt, captions and labels no 
 ---
 
 Source: https://archistudioai.com/guides/architecture-sheet-sizes-a1-a0-24x36/
-Updated: 2026-12-18
+Updated: 2026-12-24
 
 # A1, A0 or 24 × 36? Architecture presentation sheet sizes explained
 
-Outside North America, architecture boards are usually A1 (594 × 841 mm) or A0 (841 × 1189 mm). Many schools in the United States and Canada use 24 × 36 inch sheets, called ARCH D, or 36 × 48 inch (ARCH E). The sizes look similar on a pin-up wall, but they are not the same shape, so a layout made for one needs adjusting for the other. Here are the numbers, and what they mean for your board.
+Outside North America, architecture boards are usually A1 (594 × 841 mm) or A0 (841 × 1189 mm). In the United States, 24 × 36 inch sheets (ARCH D) and 36 × 48 inch (ARCH E) are common. The sizes look similar on a pin-up wall, but they are not the same shape, so a layout made for one needs adjusting for the other. Here are the numbers, what real schools ask for, and how to move a board from one size to the other.
 
-By Archi Studio · How we make our guides · Updated 18 December 2026 · first published 7 November 2026
+By Archi Studio · How we make our guides · Updated 24 December 2026 · first published 7 November 2026
 
 ## The two families of sizes
 
@@ -1549,7 +1567,9 @@ There are two systems, and it helps to know which one your school, your print sh
 
 ISO A sizes (used in the UK, Europe, India, Australia and most of the world) all share one proportion, 1 : 1.414 (one to the square root of two). Cut an A0 sheet in half across its long side and you get two A1 sheets of exactly the same shape; halve A1 and you get A2, and so on. That makes scaling between them simple.
 
-ARCH sizes (used for architectural drawings in the United States) are set in whole inches and come in two proportions: 3 : 4 (ARCH A, C and E) and 2 : 3 (ARCH B and D). Halving one ARCH size gives the next size down, but the shape alternates, so moving a layout between them is less tidy than in the A series.
+ARCH sizes (used for architectural drawings in the United States) are set in whole inches and mostly come in two proportions: 3 : 4 (ARCH A, C and E) and 2 : 3 (ARCH B and D). Halving one of these gives the next size down, but the shape alternates, so moving a layout between them is less tidy than in the A series.
+
+ARCH E1, 30 × 42 inches, is the odd one out. It is 5 : 7, almost the same shape as an A sheet. The letters also vary: Duke University calls 30 × 42 "ARCH E". So give the print shop the inches, not the letter.
 
 There is also a separate US engineering series (ANSI), whose 11 × 17 inch "tabloid" or ANSI B is the usual small check print in American offices, much as A3 is elsewhere.
 
@@ -1571,7 +1591,7 @@ Architecture presentation sheet sizes, ISO A and US ARCH
 
 | ARCH E1 | 762 × 1067 mm | 30 × 42 in | Less common; some offices and schools
 
-| ARCH D | 610 × 914 mm | 24 × 36 in | The usual US studio and review board
+| ARCH D | 610 × 914 mm | 24 × 36 in | A common US studio and review board
 
 | ARCH C | 457 × 610 mm | 18 × 24 in | Smaller boards and supporting sheets
 
@@ -1579,7 +1599,37 @@ Architecture presentation sheet sizes, ISO A and US ARCH
 
 | ANSI B | 279 × 432 mm | 11 × 17 in | Check prints in US offices, also called tabloid
 
-ISO A sizes are used in the UK, Europe, India, Australia and most of the world; ARCH sizes for architectural drawings in the United States.
+## What schools and competitions ask for
+
+The country is a good first guess, but not a safe one. These are published examples we opened in December 2026:
+
+Board sizes in published school and competition documents
+
+| Who | Where | Size
+
+| New York City College of Technology | US | 24 × 36 in final boards
+
+| Kennesaw State University | US | Plots at 18 × 24, 24 × 36, 30 × 42 or 36 × 48 in
+
+| Georgia Tech, one 2026 studio | US | A1, A2 or A3
+
+| University of Manitoba, thesis 2022–23 | Canada | 16 × 24 in panel, landscape
+
+| University of Edinburgh, a site design course | UK | Two A1 panels
+
+| CTU Prague, diploma | Czechia | Four A1, or two A0
+
+| Politecnico di Milano, one master's degree | Italy | At least ten sheets, A1 or larger
+
+| Poznan University of Technology, diploma 2023–24 | Poland | Four to six boards, 100 × 70 cm
+
+| AIA COTE Top Ten for Students | Competition | Up to two 24 × 36 in
+
+| UIA 2026 Barcelona, student competition | Competition | Three A2, landscape
+
+| ACSA steel competition 2026 | Competition | Four 20 × 20 in
+
+Notice the surprises: an American studio on A sizes, a Canadian thesis on 16 × 24 inches, a Polish school on neither system. Your own brief always wins.
 
 If your brief just says "a presentation board" without a size, ask. It is one of the few questions that costs nothing before and a lot after.
 
@@ -1587,13 +1637,25 @@ If your brief just says "a presentation board" without a size, ask. It is one of
 
 ARCH D is slightly larger than A1 and noticeably longer for its width: 2 : 3 against A1's 1 : 1.414. If you scale an A1 layout up to fill the 610 mm width of an ARCH D sheet, it comes out about 864 mm long, leaving around 50 mm of the sheet's 914 mm length empty. Scale it to fill the length instead and the sides get cut off.
 
-In practice you have three options:
+### A worked example: one A1 board, a 24 × 36 plotter
 
-- Re-lay the board on the new sheet with the same grid logic: same number of columns, recalculated widths, an extra row or a taller hero image to use the length. This is the proper fix.
-- Fit and add a band: scale to the width and use the extra length for a title strip or a row of small diagrams.
-- Fit and accept a deeper margin at the bottom. Quick, and it looks intentional if every board in the set does the same.
+Say your board is finished at A1, 594 × 841 mm, and the plot room only has 24 × 36 inch sheets, 610 × 914 mm.
 
-The same applies in reverse for students who studied in the US and now pin up on A1 elsewhere, and for international competitions that ask for A1 or A0 panels.
+Four ways to put an A1 board on 24 × 36 in
+
+| Option | What you get | Drawing scales
+
+| Print at 100%, centred | 8 mm spare each side, 37 mm top and bottom | Still true. 1:100 stays 1:100
+
+| Scale to the width (103%) | About 50 mm spare in the length, for a title strip | Slightly wrong. Use scale bars
+
+| Scale to the length (109%) | The sides are cut off | Don't
+
+| Re-lay the grid | A board made for the sheet | True again, at the scale you choose
+
+If the plot is tomorrow, print at 100%. It is the only quick option that keeps every scale correct. If there is time, re-lay the board: the same number of columns, new widths, and a taller hero image to use the extra length. Our free board templates include both sizes with the grid already set.
+
+Going from 24 × 36 to A1, the board only fits at 92%. A plan at 1:100 becomes about 1:109, which no scale ruler can measure. Re-place the drawings at their true scale instead.
 
 ## Scaling drawings between sizes
 
@@ -1611,8 +1673,9 @@ Line weights and text shrink too. A 0.18 mm line on A1 becomes 0.09 mm at A3, wh
 
 If you build the board in InDesign, Illustrator, Affinity, Photoshop or a slide tool, set the document to the real sheet size, not a screen size (here is how to set up an A1 board in Photoshop). Then think about the images placed in it:
 
-- 300 dpi at final size is the safe target for images that people will look at closely. A full A1 sheet at 300 dpi is 7016 × 9933 pixels; A0 is 9933 × 14043; a 24 × 36 inch sheet is 7200 × 10800.
-- 150 dpi at final size is usually enough for large photographs and renders seen from a step or two away, and keeps files manageable. A full A1 sheet at 150 dpi is 3508 × 4967 pixels.
+- Ask your plot room first. Kennesaw State wants 150 dpi files and says others may be rejected. Exeter asks for images of at least 300 dpi.
+- 150 dpi at final size is usually enough for a plotted board. Morgan State's architecture school says going higher makes no noticeable difference on its plotters. A full A1 sheet at 150 dpi is 3508 × 4967 pixels, and 24 × 36 inches is 3600 × 5400.
+- 300 dpi at final size is worth it for images people will read from close up. A full A1 sheet is then 7016 × 9933 pixels, A0 is 9933 × 14043, and 24 × 36 inches is 7200 × 10800.
 - Drawings exported as vectors (PDF from your CAD or modelling software) have no pixel size and stay sharp at any scale. Keep plans, sections and elevations as vectors wherever you can.
 
 A quick way to check an image: divide its pixel width by the width it will be printed at in inches. A render 3000 pixels wide printed 300 mm (11.8 in) wide comes out at about 254 dpi, which is fine. The same render stretched across the full 841 mm width of a landscape A1 is about 91 dpi, which will look soft up close.
@@ -1630,7 +1693,7 @@ Whatever you choose, use the same size, orientation and grid for every board in 
 
 ## Plotting without surprises
 
-- Ask the print shop which roll widths they have and whether the plotter has an unprintable edge, before you set your margins.
+- Ask the print shop which roll widths they have and whether the plotter has an unprintable edge, before you set your margins. An HP DesignJet Studio leaves 5 mm blank on each side of a roll, so a picture can't run to the edge of a sheet as wide as the roll.
 - Export to PDF at the real size, with fonts embedded or outlined, and open the PDF yourself before you send it.
 - Print an A3 or tabloid check first. It catches missing images, stray layers and text that is too small.
 - Plot the evening before, not the morning of, so a jammed plotter or a queue doesn't decide your jury. The 48-hour jury plan leaves time for it.
@@ -1645,11 +1708,15 @@ About 23.4 × 33.1 inches (594 × 841 mm). It is a little smaller than the US AR
 
 ### Is 24 × 36 the same as A1?
 
-No. 24 × 36 inches (ARCH D) is 610 × 914 mm, slightly larger than A1 and longer in proportion (2 : 3 against about 1 : 1.414). An A1 layout scaled to fit 24 × 36 leaves roughly 50 mm of length to fill.
+No. 24 × 36 inches (ARCH D) is 610 × 914 mm, slightly larger than A1 and longer in proportion (2 : 3 against about 1 : 1.414). An A1 layout scaled to the width of 24 × 36 leaves roughly 50 mm of length to fill.
+
+### Can I print an A1 board on 24 × 36 paper?
+
+Yes. Print it at 100%, centred. It leaves about 8 mm spare on each side and 37 mm at the top and bottom, and every drawing keeps its scale. A 24 × 36 board on A1 paper only fits at 92%, so its scales change.
 
 ### What resolution should images be for an A1 board?
 
-Aim for 300 dpi at the size each image will be printed for anything seen up close, and at least 150 dpi for large photographs and renders seen from a distance. Keep plans, sections and elevations as vector PDFs so they stay sharp at any size.
+At least 150 dpi at the size each image will be printed, and 300 dpi for anything read from close up. Check your plot room's limit first, because some ask for 150 dpi files. Keep plans, sections and elevations as vector PDFs so they stay sharp at any size.
 
 ### What size is an A0 sheet in inches?
 
@@ -1657,7 +1724,7 @@ About 33.1 × 46.8 inches (841 × 1189 mm), one square metre of paper. The neare
 
 ### What is ARCH D paper?
 
-ARCH D is the US architectural sheet of 24 × 36 inches (610 × 914 mm), the usual size for studio and review boards in the United States and Canada. It is the closest US size to A1, but longer in proportion: 2 : 3 against A1's 1 : 1.414.
+ARCH D is the US architectural sheet of 24 × 36 inches (610 × 914 mm), a common size for studio and review boards in the United States. It is the closest US size to A1, but longer in proportion: 2 : 3 against A1's 1 : 1.414.
 
 
 ---
@@ -2759,20 +2826,20 @@ Export the plan from CAD as a PDF at the scale you want, turn off Resize Image D
 ---
 
 Source: https://archistudioai.com/guides/how-to-photograph-architecture-models/
-Updated: 2026-11-07
+Updated: 2026-12-24
 
 # How to photograph architecture models for your board and jury, with a phone
 
-Good model photographs need very little equipment: a phone, a plain backdrop, one light coming low from the side, and something to hold the phone still. The difference between a snapshot and a board-ready photograph is mostly about where the light comes from, where the camera sits, and keeping every photograph in the series the same. Here is a method that works in a studio corner the night before a jury.
+Good model photographs need very little equipment: a phone, a plain backdrop, one light coming low from the side, and something to hold the phone still. The difference between a snapshot and a board-ready photograph is mostly about where the light comes from, where the camera sits, and keeping every photograph in the series the same. Here is a method for a studio corner the night before a jury, with lamp heights for real sun angles and the settings for your phone.
 
-By Archi Studio · How we make our guides · Updated 7 November 2026
+By Archi Studio · How we make our guides · Updated 24 December 2026 · first published 7 November 2026
 
 ## What you need
 
 - A phone. Any recent phone camera is good enough for an A1 board. Turn on the camera's grid lines; they help keep verticals straight.
 - Something to hold it still: a small tripod with a phone clamp, or a stack of books. A steady camera lets you use less light without blur.
 - A backdrop: a large sheet of white, light grey or black card, curved up behind the model so there is no visible line where the table meets the wall.
-- One light: a window with daylight, or a single desk lamp. One light gives clear shadows; several lights from different sides flatten the model.
+- One light: a window with daylight, or a single desk lamp. One light gives clear shadows, like the sun. Some schools do use more: Melbourne School of Design suggests two or three lights to soften shadows. Start with one.
 - White card to bounce a little light back into the shadows, and black card if you want them deeper.
 - Scale figures at the right scale for your model, if it doesn't have them already.
 
@@ -2787,22 +2854,38 @@ If the base is scruffy, put the model on a clean board or the backdrop itself. R
 - White or light grey is the safe choice for most boards: it sits quietly on a white or pale sheet and keeps the model the centre of attention. Grey is easier to expose than pure white.
 - Black gives drama and works well for white models, night views and lit interiors, but it can look heavy on a pale board and hides dark materials.
 
-Pick one and use it for every photograph of the project, so they read as a set on the board.
+Pick one and use it for every photograph of the project, so they read as a set on the board. Keep some space between the model and the backdrop, as New York City College of Technology tells its students, so the model's shadow doesn't climb the wall.
 
 ## Light: one source, low and from the side
 
-Light coming from directly above or from the camera makes a model look flat. Light from the side, fairly low, throws shadows across the surfaces and shows depth, openings and texture. Place your lamp or turn the model so the light rakes across the main facade at an angle, roughly like late-afternoon sun.
+Light coming from directly above or from the camera makes a model look flat. Light from the side, fairly low, throws shadows across the surfaces and shows depth, openings and texture. Place your lamp or turn the model so the light rakes across the main facade at an angle, roughly like late-afternoon sun. Switch the room lights off first.
 
 - Move the light, not just the camera. Try it from the left, the right and behind; a light slightly behind the model gives a bright rim and long shadows towards the camera.
 - Use the white card on the shadow side if the shadows go completely black and you lose detail.
 - Avoid the phone's flash. It flattens everything and puts hard reflections on any glossy surface.
 - For a sun study, point the light at the angle the sun really comes from at your site. Then the photograph is evidence, not only atmosphere.
 
+### Lamp heights for a real sun angle
+
+Noon sun height is 90° minus your latitude, plus 23.4° at midsummer or minus 23.4° at midwinter. Put the lamp on the model's south side (north in the southern hemisphere). Its height above the model is the distance times the tangent of that angle. Worked out for a lamp 1 m away:
+
+How high to hold a lamp 1 m from the model, for noon sun
+
+| Date | London (51.5° N) | New York (40.7° N)
+
+| 21 December | 15°, lamp 27 cm up | 26°, lamp 49 cm up
+
+| March and September equinox | 38.5°, lamp 80 cm up | 49°, lamp 1.16 m up
+
+| 21 June | 62°, lamp 1.87 m up | 73°, lamp 3.2 m up
+
+For summer sun, move the lamp to 50 cm away and halve the height. A lamp this near spreads its light, so shadows fan out a little more than real ones. That is fine for a board, but use your modelling software for a measured sun study.
+
 ## Put the camera where a person would stand
 
 Eye-level views often say the most to a jury, because they show the building as someone would experience it. Work out a person's eye height at your model's scale: about 1.6 m becomes roughly 32 mm at 1:50, 16 mm at 1:100 and 8 mm at 1:200. Bring the phone's lens down to that height, at the edge of the model, and look along the street or into the courtyard.
 
-A phone is thin enough to get surprisingly low. If the lens can't get close enough because of the phone's body, raise the model on a box at the edge of the table so the camera can sit level with its base.
+On most phones the lens sits near the top edge, so turn the phone upside down and it drops almost to the table. A phone is thin enough to get surprisingly low. If the lens can't get close enough because of the phone's body, raise the model on a box at the edge of the table so the camera can sit level with its base.
 
 ## A standard set of views
 
@@ -2819,12 +2902,26 @@ Shoot the same set for every model, so you always have what the board needs:
 - Keep verticals straight. Hold the phone level, not tilted down; use the grid lines. Converging verticals make a model look like a toy.
 - Focus on the part that matters. Tap the screen on the entrance, not the background. Close up, only part of the model will be sharp; for a fully sharp view, step back slightly and crop later.
 - Watch portrait mode. Its artificial blur often cuts edges of the model wrongly. Use the normal photo mode for anything you will put on a board.
-- Lock the exposure. A white backdrop fools the phone into making the picture too dark. On most phones you can press and hold on the model to lock focus and exposure, then slide brightness up a little.
+- Lock the exposure. A white backdrop fools the phone into making the picture too dark. Lock the focus and exposure on the model, then raise the brightness a little. The steps are below.
 - Shoot more than you need. Small changes of light and angle make big differences; choose later on a computer screen, not on the phone.
+
+## The settings on your phone
+
+Camera settings that matter for models, from the phone makers' help pages
+
+| Setting | iPhone | Google Pixel
+
+| Lock focus and exposure | Touch and hold until AE/AF Lock shows | Tap the subject, then tap Lock
+
+| Close-ups | Macro focuses from 2 cm on supported models | Macro Focus on Pixel 7 Pro, 8, 8 Pro, 9 and later
+
+| If part of the model is blurred | Step back and crop later | Step back and use 2× zoom
+
+For grid lines, an iPhone has Grid and Level switches under Settings, Camera. On a Samsung Galaxy, open the camera settings and look under Composition guides. Menus move between versions, so search the settings for "grid" if yours looks different.
 
 ## Edit honestly
 
-Light editing is normal and expected: crop, straighten verticals, balance the white, lift the shadows a little, clean up specks on the backdrop. Free apps such as Snapseed have a perspective tool for straightening.
+Light editing is normal and expected: crop, straighten verticals, balance the white, lift the shadows a little, clean up specks on the backdrop. Free apps such as Snapseed have a perspective tool for straightening. Snapseed can also fill the blank edges this leaves, by inventing picture. Crop them off instead.
 
 Changing the model itself is different. Adding people, trees, a sky or a context that wasn't there, removing a mistake, or having an AI tool regenerate the model in new light makes the photograph partly a rendering. That can be fine, but say so on the board ("model photo, AI-assisted lighting"), and check the result still matches your model and drawings exactly. Jurors who handle your model and then see a different one in the photograph lose trust in the whole board. Our AI tools roundup covers this in more detail.
 
