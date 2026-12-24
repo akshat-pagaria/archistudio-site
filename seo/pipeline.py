@@ -458,6 +458,7 @@ def render(slug: str, meta: dict, frag: str, group: str, related: list[str], pub
     p = sub1(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{esc(seo_title)}">', p)
     p = sub1(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{esc(desc)}">', p)
     p = sub1(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">', p)
+    p = sub1(r'<meta property="og:image" content="[^"]*">', f'<meta property="og:image" content="{SITE}/og.jpg?v=3">', p)   # its own picture comes later: share_picture()
     p = sub1(r'<meta property="og:image:alt" content="[^"]*">', f'<meta property="og:image:alt" content="{html.escape(og_alt, quote=False).replace(chr(34), "&quot;")}">', p)
 
     # JSON-LD: Article (author/publisher kept from the reference), BreadcrumbList, FAQPage
@@ -773,6 +774,20 @@ def update_sitemap(slugs_lastmod: dict[str, str]) -> None:
         else:
             xml = xml.replace("</urlset>", f"  <url><loc>{loc}</loc><lastmod>{lastmod}</lastmod></url>\n</urlset>")
     f.write_text(xml, encoding="utf-8")
+
+
+def share_picture(slug: str) -> list[str]:
+    """The guide's own share picture (tools/make_guide_og.py). If it can't be made, the page keeps the site's shared one."""
+    tool, pic = ROOT / "tools" / "make_guide_og.py", f"guides/{slug}/og.jpg"
+    try:
+        r = subprocess.run([sys.executable, str(tool), slug], cwd=ROOT, capture_output=True, text=True, timeout=180)
+        if r.returncode == 0 and (ROOT / pic).exists():
+            log("share picture:", r.stdout.strip())
+            return [pic]
+        log("no share picture, the shared one stays:", (r.stderr or r.stdout).strip()[-300:])
+    except (OSError, subprocess.TimeoutExpired) as e:
+        log("no share picture, the shared one stays:", e)
+    return []
 
 
 def update_llms() -> list[str]:
@@ -1102,6 +1117,7 @@ def main() -> int:
         llms = []
         log(e)
     TOPICS.write_text(json.dumps(topics, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    pics = share_picture(slug)
 
     _, frag = read_draft(slug)
     lede, body, faq = split_fragment(frag)
@@ -1120,7 +1136,7 @@ def main() -> int:
         return 0
 
     files = [f"guides/{slug}/index.html", "guides/index.html", "sitemap.xml", "seo/topics.json"] + \
-            [f"guides/{s}/index.html" for s in linked_from] + llms
+            [f"guides/{s}/index.html" for s in linked_from] + llms + pics
     git("add", "--", *files)
     git("commit", "-m", f"{'Refresh' if choice['mode'] == 'refresh' else 'New'} guide: {info['title']}\n\n"
         f"Target query: {choice['query']}\nWritten and checked by seo/pipeline.py (guide bot).")

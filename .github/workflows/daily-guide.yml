@@ -45,7 +45,8 @@ jobs:
       - name: Install tools
         run: |
           npm install -g @anthropic-ai/claude-code
-          pip install google-auth requests beautifulsoup4
+          pip install google-auth requests beautifulsoup4 playwright
+          python -m playwright install --with-deps chromium   # draws each guide's share picture
           python seo/test_blog.py
 
       - name: Git identity
