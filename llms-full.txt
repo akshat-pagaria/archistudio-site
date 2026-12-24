@@ -397,7 +397,7 @@ The test is simple. Cover the label and ask a friend what the diagram shows. If 
 
 ### The building in these drawings
 
-It is a small library invented for this guide: two wings around a courtyard with one tree, on a 24 × 24 m corner plot. The longer wing has two floors, with a reading room upstairs. Real projects are linked where an architect explains a building with the same kind of diagram.
+It is a small library invented for this guide: two wings around a courtyard with one tree, on a 24 × 24 m corner plot. The longer wing has two floors, with a reading room upstairs. Two other guides show how it got there: its brief, marked up, and three options and why this one won. Real projects are linked where an architect explains a building with the same kind of diagram.
 
 ## 1. From a source to a form
 
@@ -1939,47 +1939,77 @@ It depends on the school and the degree. Most professional architecture degrees 
 ---
 
 Source: https://archistudioai.com/guides/how-to-develop-an-architecture-concept/
-Updated: 2026-11-17
+Updated: 2026-12-24
 
-# How to develop an architecture concept, from brief to form
+# How to develop an architectural concept, from brief to form
 
-An architecture concept is the one idea that decides how your building answers its brief and its site, and you should be able to say it in a single sentence. You develop it by reading the brief, the site and the programme until you find the problem that matters most, choosing one clear response to it, and testing that response quickly in sketches and rough models. A concept is working when it starts making decisions for you, in the plan, the section and even the details. At the jury you say the sentence first, then show where the idea appears in every drawing.
+An architectural concept is the one idea that decides how your building answers its brief and its site, and you should be able to say it in a single sentence. To develop one, find the problem that matters most, draw at least three different answers to it, ask each of them the same questions, and keep the one that goes on making decisions for you in the plan, the section and the details. This guide does that with one small library, from its brief to a desk by the window.
 
-By Archi Studio · How we make our guides · Updated 17 November 2026
+By Archi Studio · How we make our guides · Updated 24 December 2026 · first published 17 November 2026
 
-## What a concept is, and what it is not
+## What an architectural concept is, and what it is not
 
-A concept is a reason, not a shape. "A building that looks like a leaf" is an image. "A reading room under one deep roof, because the site faces the hot afternoon sun" is a concept: it names a condition and a response, and it tells you what to draw next. That is a made-up example, as is every example here that isn't linked to a real building.
+A concept is a reason, not a shape. "A building that looks like a leaf" is an image. "A reading room under one deep roof, because the site faces the hot afternoon sun" is a concept: it names a condition and a response, and it tells you what to draw next. (That one is made up.)
 
 A concept is also not a concept diagram. The diagram shows the idea to someone else; the idea has to exist first. For the drawing side, see our concept diagram ideas.
 
 Good concepts come from this brief and this site, are simple enough to remember, and are specific enough to rule things out. Avoid words that could describe any project, like "a dialogue between old and new".
 
-## Start with the brief, the site and the programme
+## 1. Find the problem
 
-Ideas come from reading what you were given closely enough to notice what is difficult or unusual about it.
+Ideas come from reading what you were given closely enough to notice what is difficult about it.
 
-- The brief. Read it twice: once for what it asks, once for what it leaves open. Underline the words that carry values ("community", "a place to linger"), not only the numbers. If you can't say in your own words what the project is for, ask your tutor before you design.
-- The site. Visit, walk it, draw it. Look for the one or two conditions any good building here would have to answer: a slope, a busy edge, a view, an old tree, harsh sun, a neighbour that needs respect. Our site analysis guide covers what to look at.
-- The programme. List the spaces, then look at how they relate: which need each other, which must be apart, which are public, which need daylight. The most interesting part is often a conflict, such as a school that should be open to its neighbourhood and safe for its children.
+- The brief. Read it once for what it asks and once for what it leaves open. Our guide to reading a design brief does this line by line.
+- The site. Visit, walk it, draw it. Look for the one or two things any good building here would have to answer: a slope, a busy edge, a view, a tree, harsh sun. Our site analysis guide covers what to look at.
+- The programme. Ask which rooms need each other, which must be apart, and which need daylight. The interesting part is often a conflict, such as a school that should be open to its neighbours and safe for its children.
 
-Then write one line each: what the brief wants, what the site demands, what the programme struggles with. Your concept usually sits where two of them meet.
+Then write down two or three findings, one line each. The example in this guide is a small library we made up, on a 24 × 24 m corner plot. Its brief asks for “a room the neighbourhood does not have”. These are its findings:
 
-## Find one idea
+- A busy street. People pass all day on their way to the park, and nothing here makes them stop.
+- One big tree, which has to stay.
+- Too much building for one floor. Part of it has to go upstairs.
 
-Ideas usually come from one of these places. Pick one and let it lead.
+Put side by side, they turn into a question: could the missing room be outdoors, under the tree? A concept usually sits where two findings meet like this.
 
-- The site. For example, a made-up library on a sloping site that steps down the hill so each reading floor has its own entrance.
-- The programme. For example, a made-up school where the corridor widens into a street for lessons outside the classroom.
-- Light and climate. How the building takes in or shuts out sun, air and rain.
-- Structure and material. One way of building that shapes everything, such as heavy walls under a light roof.
-- People and culture. Something about the users: a ritual, a craft, a way of gathering.
+### If no question comes
 
-Write the idea as a sentence with "because" in it: because of this condition, the building does this. If it takes two sentences, you probably have two ideas and need to choose; keep the other in your sketchbook.
+Try each of these in turn and see which one your project has most to say about: the site, the way the rooms relate, light and climate, how it is built, or the people who will use it. Pick one and let it lead.
 
-Don't settle on the first idea just to have one. Sketch three different responses to the same problem and compare them before you commit.
+## 2. Draw three answers, not one
 
-## Test it in sketches and models
+You don’t need to finish the analysis first. A study of working architects by Jane Darke in 1978 found that they start from one strong idea early on; a paper from Aalborg University explains it and tries it with students. The risk is falling for the first idea you have. So start early, with three.
+
+- A. Set back. A long bar along the north edge, with a garden in front.
+- B. On the corner. A square block right by the street, with the open ground behind and beside it.
+- C. Around the tree. Two wings on two sides, and the end of one lifted to make a way in.
+
+There is some evidence that this pays. In an experiment at Stanford, 33 people each made five drafts of a web advert and then a final one. Those who made three drafts before hearing any comments ended up with better adverts, and more varied ones, than those who showed one draft at a time. Adverts are not buildings, so take it as a hint. Practices work this way too: the RIBA Plan of Work counts making concept options among the basic tasks of designing a building, wherever it is.
+
+## 3. Ask all three the same questions
+
+Choose four or five questions that come from your findings, and answer them with numbers where you can. You can measure all of these from a massing sketch.
+
+Three options for the library, compared
+
+| Question | A. Set back | B. On the corner | C. Around the tree
+
+| Sides of the open ground by the tree that the building holds | 1 | 1 | 2
+
+| From the pavement to the front door | 14 m | 0 m | 4 m, under cover
+
+| How deep the building is | 10 m | 15.5 m | 8 m
+
+| Open ground left | 336 m² | 336 m² | 288 m²
+
+| Outside wall to build | 544 m² | 496 m² | 608 m²
+
+In bold: the best answer in each row. C does not win everything. It leaves less open ground, and it needs 112 m² more outside wall than B, which costs money and loses heat. But it is the only one that makes the space by the tree feel like a room, with the building on two sides and the street and the park on the other two. That was the question, so C it is.
+
+It has a weak point too: the open side faces the street, so you will hear the cars. The answer is in the plan, where the quiet study goes at the far end, 16 m back.
+
+Now write the idea as a sentence with “because” in it: because people pass this corner all day and nothing makes them stop, the library makes an open-air room around the tree. If yours takes two sentences, you probably have two ideas. Keep the other one in your sketchbook, with the options you turned down.
+
+## 4. Test it in sketches and models
 
 An idea in words can't fail. Draw it and build it as soon as you can, so that it has the chance to.
 
@@ -1990,6 +2020,26 @@ An idea in words can't fail. Draw it and build it as soon as you can, so that it
 
 In the Law Garden sample, the student's intent was to anchor community and identity for the vendors of a cloth market in Ahmedabad. Their process sheet says the work started with exploratory sketches and models of sequences of spaces, and shows three models: a space hovering over the market, a court at the centre, and fabric screening. Fabric, seen as the vendors' identity, became a tensile roof on masts over the whole centre.
 
+## 5. Carry it through plan, section and detail
+
+A concept that lives only in the first diagram reads as a slogan. Take it into every drawing and let it decide things. In the library it decides four.
+
+- The way in is under the raised end of the wing, so you see the tree before the desk.
+- The corridors run along the court, not down the middle. You pass the tree on the way to every room downstairs.
+- The reading room goes upstairs, level with the leaves, and the lobby and café stay below where people come and go.
+- The desks run along the glass, so whoever reads there faces the tree.
+
+Here is a quick check. Cover the tree with your thumb. If the plan still makes sense without it, the tree is not your concept.
+
+Well-known buildings carry an idea all the way down too:
+
+- Kimbell Art Museum, Fort Worth: the galleries are concrete vaults, each split along its top by a slot that lets in daylight, bounced off reflectors across the curved ceilings. The light is built into the structure that makes the rooms.
+- Church of the Light, Ibaraki: a cross cut into the concrete wall behind the altar, floor to ceiling and wall to wall, lined up with the joints of the concrete. The same restraint reaches the benches and floorboards, made from scaffolding used in the construction.
+- Sydney Opera House: Utzon won the competition in 1957, but it was 1961 before the design team settled on cutting every shell from a single sphere, so that arches of different lengths could share one mould. The idea held; the geometry that made it buildable had to be found.
+- Villa Savoye, Poissy: Le Corbusier’s Five Points of Architecture in a single house, with a ramp that climbs to the living floor and on to the roof terrace. A concept can be a set of rules, as long as every part follows them.
+
+Next, choose the drawings that show the idea fastest. Our concept diagram guide draws this same library ten ways, and our guide to presenting plans and sections shows how to make the idea read in them.
+
 ## How to know when it is working
 
 - It makes decisions for you. Unsure where the stair goes or how big a window should be? The idea suggests an answer.
@@ -1997,26 +2047,18 @@ In the Law Garden sample, the student's intent was to anchor community and ident
 - It shows in plan and section, not only in an elevation or a render.
 - Someone else can say it back. Show a classmate one sketch and ask what the idea is.
 
-It isn't working if you need a paragraph to explain it, if it only works from one viewpoint, or if you started from a shape and found the reason afterwards. Simplify it, or go back to one of your other ideas; changing concept hurts more the later you leave it.
-
-## Carry it through plan, section and detail
-
-A concept that lives only in the first diagram reads as a slogan. A strong one shows at every scale: how the building meets the street, how the plan is organised, light and levels in section, and the joint or material where the idea becomes something you can touch. Ask of each drawing: where is the idea here?
-
-Well-known buildings carry it all the way down:
-
-- Kimbell Art Museum, Fort Worth: the galleries are concrete vaults, each split along its top by a slot that lets in daylight, bounced off reflectors across the curved ceilings. The light isn't added to the rooms; it is built into the structure that makes them.
-- Church of the Light, Ibaraki: a cross cut into the concrete wall behind the altar, floor to ceiling and wall to wall, lined up with the joints of the concrete. Light is the only ornament, and the restraint reaches the benches and floorboards, made from scaffolding used in the construction.
-- Sydney Opera House: Utzon won the competition in 1957, but it was 1961 before the design team settled on cutting every shell from a single sphere, so that arches of different lengths could share one mould. The idea held; the geometry that made it buildable had to be found.
-- Villa Savoye, Poissy: Le Corbusier's Five Points of Architecture in a single house, with a ramp, seen from nearly everywhere inside, that climbs to the living floor and on to the roof terrace. A concept can be a set of rules, as long as every part follows them.
-
-Our guide to presenting plans and sections shows how to draw them so the idea reads.
+It isn’t working if you need a paragraph to explain it, or if you started from a shape and found the reason afterwards. Make it simpler, or go back to one of your other two options. Changing concept hurts more the later you leave it.
 
 ## Explain it at the jury
 
-- Say the sentence in the first minute, before the plans: the condition, then the response.
-- Show where it came from: the site finding or programme problem.
-- Show the testing, including one model you rejected and why. Jurors trust an idea that has been tested.
+For the library, the first half-minute could go like this:
+
+“People pass this corner all day, between the street and the park, and nothing makes them stop. So the library makes an open-air room around the tree, with the building on two sides and the street and the park on the other two. I drew three versions. This one needs the most outside wall, and it is the only one that holds the space by the tree on two sides.”
+
+It names the problem, then the idea, then what it cost. In your own talk:
+
+- Say the sentence in the first minute, before the plans.
+- Show the options you turned down, and one reason for each. It shows the idea was tested.
 - Point to it in every drawing: "here, in the section, is where the light comes in".
 - Be honest about where it is weak. If part of the building doesn't follow the idea, say why.
 
@@ -2035,6 +2077,10 @@ A strong concept is specific to your project, fits in one sentence and helps you
 ### What if my tutor rejects my concept?
 
 Ask what exactly isn't working: the idea, or the way it is drawn and explained. Often the idea is sound but vague, and making it more specific is enough. If it really doesn't fit, go back to your other ideas; showing why you changed course makes a good story at the jury.
+
+### How many concepts should I draw before I choose one?
+
+At least three that are really different, not three versions of one. Draw them at the same scale on the same plot, ask them the same questions, and keep the two you turn down. If none of them answers the problem, the problem may need to be written again.
 
 
 ---
@@ -3367,82 +3413,161 @@ Yes, at reduced size or in tiles. Printing at A3 with Fit gives a half-size proo
 ---
 
 Source: https://archistudioai.com/guides/how-to-read-an-architecture-design-brief/
-Updated: 2026-12-08
+Updated: 2026-12-24
 
-# How to read and respond to an architecture design brief
+# How to read an architecture design brief, with a worked example
 
-A design brief tells you what to design, where, for whom and what to hand in. Read it three times: once for the whole picture, once with a pen to mark every requirement, and once for what it leaves open. Then turn it into three working documents: a checklist of deliverables and dates, an areas table for the programme, and a short list of questions for your tutor. A good response meets every requirement, and then answers the question underneath the brief in your own way.
+An architecture design brief tells you what to design, where, for whom, by which rules, and what to hand in. Read it three times: once for the whole picture, once with a pen to mark every requirement, and once for what it leaves open. Then do one sum that is easy to skip: add up the rooms and work out how big the whole building will be. This guide does all of it on a one-page example, and the areas table is yours to download.
 
-By Archi Studio · How we make our guides · Updated 8 December 2026
+By Archi Studio · How we make our guides · Updated 24 December 2026 · first published 8 December 2026
 
-## What a brief usually contains
+## What an architecture design brief contains
 
-Studio briefs differ from school to school, but most have the same parts. Find each one before you start sketching.
+Studio briefs differ from school to school, but most have the same six parts. Find each one before you start sketching.
 
-- The aim or theme: the question the studio is exploring, such as housing density, reuse of an old building or a public building for a small town. It is often in the first paragraph and the easiest to skim past.
-- The site: its address or boundary, what you are given (a map, a survey, photographs) and any visit dates.
-- The programme: the spaces the building needs, often as a list with areas. In the UK it may be called a schedule of accommodation, in the US a space program.
-- The users or client: who the building is for. Sometimes a real client, sometimes imagined.
-- Constraints: height limits, budget, materials, heritage rules, a plot to keep free, a tree to keep.
-- Deliverables: the drawings, models and boards required at each review, at which scales and sizes.
-- Assessment: the learning outcomes or criteria the jury marks against. This tells you what matters most.
-- Dates: reviews, pin-ups, the final jury and the hand-in.
+The parts of a design brief
+
+| Part | Also called | What to take from it
+
+| The aim | Theme, studio question | What the project is really about. It is often in the first paragraph, and the easiest part to skim past.
+
+| The site | Location, context | The boundary, what stands around it, and what you are given: a map, a survey, photographs, a visit date.
+
+| The spaces | Programme; schedule of accommodation (UK); space program (US) | Every room and its area. Check whether the areas are for the rooms or for the whole building.
+
+| The rules | Constraints | Height, budget, materials, heritage, a tree to keep, a part of the plot to leave empty.
+
+| What to hand in | Deliverables, submission | Every drawing and model, at which scale and size, for which review.
+
+| The marks | Assessment, learning outcomes | Where the points are, and so where your hours should go.
+
+In practice the client, or someone advising the client, writes the brief. The RIBA Plan of Work, the UK’s guide to the stages of a building project, asks for four things in it: what the project should achieve, how sustainable it should be, the quality hoped for, and the spaces needed. A tutor’s brief adds the drawings, the dates and the marks.
+
+## A one-page architecture design brief example
+
+We made this brief up so the method has something short to work on. It is for the small library in our concept diagram guide, one step earlier: before anyone had drawn a line.
 
 ## Read it three times
 
-### First reading: the whole picture
+### First: the whole picture
 
-Read it start to finish without stopping or taking notes. At the end, write one sentence: what is this project really about? If you can't write that sentence, read the aim again.
+Read from start to finish without taking notes. Then write one sentence: what is this project for? For the library it could be: “Give this neighbourhood a room it doesn’t have, and put a small library around it.” If you can’t write the sentence, read the aim again.
 
-### Second reading: with a pen
+### Second: with a pen
 
-Mark every requirement. One colour for what you must design (spaces, areas, site rules), another for what you must hand in (drawings, scales, dates). Underline words like "must", "required" and "at least". These are the things a jury will check.
+Mark every requirement in two colours. One for what you must design: rooms, areas, site rules. One for what you must hand in: drawings, scales, dates. Watch for “must”, “at least” and “no more than”. These are the things a jury can check.
 
-### Third reading: what it leaves open
+### Third: what it leaves open
 
-Now read for what the brief doesn't say. Is the number of floors fixed? Can the building leave part of the site empty? Is the programme a minimum or exact? Can you change a space's use? Whatever is left open is where your design choices live. Many of the strongest projects come from noticing a freedom other students didn't see.
+Now read for what the brief doesn’t say, and write each gap as a question. Our example leaves three:
 
-## Turn it into three working documents
+- Which room does the neighbourhood not have? The brief won’t tell you. That one is yours to answer, and the answer is your project.
+- Are the areas for the rooms, or for the whole building? There is no total, and the list has no stairs, toilets or walls. That one goes to your tutor.
+- How much of the plot should the building fill? Not said, but you can work it out. We do that below.
 
-### 1. A checklist of deliverables and dates
+Real briefs leave very different things open. The 1956 competition for the Sydney Opera House came with a 25-page booklet. By one Sydney architect’s account, most of those pages were photographs of the site, and the building requirements were an appendix with seat numbers and uses and little else. The brief for the library at Phillips Exeter Academy in New Hampshire went the other way. A school committee, working with its architect Louis Kahn, wrote down everything from the atmosphere to the air conditioning, and asked for brick. Both became famous buildings, so neither kind of brief is an excuse.
 
-List every review with what is due for it, then work backwards: when the site analysis must be finished, when the plan must be fixed, when the model must start, when photographs must be taken. Pin it above your desk. Most late nights before a jury come from a missing drawing that was in the brief all along.
+## Do the sum: how big is the building?
 
-### 2. An areas table
+The eight spaces in our brief add up to 312 m². That is not the size of the building. Nobody can use the rooms without walls, stairs, a lift, toilets, corridors and a plant room, and the list has none of them.
 
-Put the programme in a spreadsheet: each space, its area, how many, who uses it, and notes (needs daylight, needs to be quiet, next to the entrance). Add a column for your design's actual area and keep it updated. Remember circulation, walls, toilets, storage and plant, which briefs often leave out but every building needs; many students add a percentage for them and check it against their plans. When a juror asks whether the building meets the brief, you can answer with a number.
+The rooms are the net area. Everything inside the outside face of the walls, on every floor, is the gross area. To get from one to the other, divide by the share of a building that is usually rooms.
 
-### 3. Questions for your tutor
+For a library, about 65% is a fair start. Massachusetts’ rules for public library grants ask for at least 65%, and the University of New Mexico’s planning figures give libraries 62% to 68%. So:
 
-Write down everything that is unclear, and ask early, in the first or second tutorial. Good questions include:
+312 m² ÷ 0.65 = 480 m².
 
-- Is the programme a minimum, or can I change it if I can explain why?
-- Can the building go beyond the site boundary, under ground or over the street?
-- How important is each constraint: fixed, or open to argument?
+The extra 168 m² is more than half as much again as the rooms, and the brief never mentions it.
+
+Other buildings have other shares, so ask your tutor which figure suits yours. If your brief gives its own allowance, check what it covers. One student competition for a London library listed 18,000 m² of spaces and added 10%, but for circulation only. The same brief also said its areas were a guide, and that you could add or drop spaces if your panel explained why. Lines like that are easy to miss and worth finding.
+
+### The areas table
+
+Put the spaces in a table with a column for your own design, and keep it up to date. When a juror asks whether the building meets the brief, you answer with a number. Here it is for the library, measured from the plans in our concept guide:
+
+The library: brief against design, m²
+
+| Space | Brief | Design | What it needs
+
+| Lobby and desk | 24 | 23 | By the entrance
+
+| Café | 16 | 17.5 | Next to the lobby, sees the court
+
+| Children’s library | 52 | 52.5 | Ground floor, away from the street
+
+| Reading room | 96 | 96.8 | Quiet, faces the tree
+
+| Quiet study | 52 | 54.8 | Farthest from the street
+
+| Meeting room | 36 | 35.7 | Can open after hours
+
+| Staff office | 20 | 20 | Its own way in
+
+| Book store | 16 | 16.5 | Near the staff office
+
+| Rooms | 312 | 316.8 | 66% of the building
+
+| Whole building | 480 | 480 | 288 downstairs, 192 upstairs
+
+Download the areas table (Excel)
+
+No sign-up. Type in your rooms and it works out the whole building, how much ground is left on the plot, and which rooms have drifted by more than 10%. It also has a work-back calendar and a page for your tutor’s answers. It works in square metres or square feet, and Google Sheets and Numbers can open it too.
+
+## Check that it fits the plot
+
+The plot is 24 × 24 m, so 576 m². The tree takes some of that. In the UK the usual rule for building near a tree is to protect a circle around it with a radius of twelve times the trunk’s width. Say our tree’s trunk is 45 cm across. The circle is then 5.4 m in radius, and 76 m² of it falls inside the plot.
+
+On one floor, the building leaves 576 − 76 − 480 = 20 m². That is no bigger than the staff office, and the brief asks for a room the neighbourhood doesn’t have. On two floors of 240 m² each, 336 m² stays open.
+
+So the brief is asking for two floors, although it only says “at most”. This is the best thing a third reading can give you: a rule, a tree and a list of areas that together make a design decision. Rules for trees and for how much of a plot you can cover differ from place to place, so use your own city’s.
+
+## Work back from the dates
+
+Put each review on a line and count backwards. Our brief has two: week 5 and week 10.
+
+Then look at the marks. In our brief the idea and its development are worth 60%, and the drawings 25%, so three options drawn early earn more than one more render at the end. Real briefs vary: a branch library studio at the University of Illinois in autumn 2026 gives 70% to the project, 20% to research and presentations, and 10% to attitude and taking part.
+
+## Ask your tutor early
+
+Bring your questions to the first or second tutorial, while the answers can still change your design. Good ones include:
+
+- Are the areas for the rooms only, or for the whole building?
+- Can I change, merge or drop a space if I can explain why?
+- Which rules are fixed, and which are open to argument?
 - Which drawings matter most at the first review?
-- Is there a precedent or reading the studio expects us to know?
+- Is there a building or a text you expect us to know?
 
-Write down the answers. Tutors and juries change between reviews, and a note saying what was agreed is useful later.
+Write down who said what, and when. Tutors and juries change between reviews.
 
 ## Respond: meet it, then answer the question beneath it
 
-A response has two layers. First, meet every requirement: the areas, the site rules, the drawings. A jury will look for these, and a beautiful project that ignores them is marked down. Second, find the deeper question the brief is asking and answer it with a clear idea. That is what makes a project memorable.
+A good response has two layers. First, meet every requirement: the areas, the rules, the drawings. Second, answer the question underneath, in your own way.
 
-As an example, take a made-up brief for "a library for a small market town" with a list of reading rooms and a children's area. The surface answer is a building with those rooms. The question beneath it might be: what is a library for, when most information is online? One student might answer that it is the town's only free indoor public room, and design it around a large room for everyone. Another might answer that it is a workshop for learning and give half the space to making. Both meet the programme; each has an idea.
+In our example that question is which room the neighbourhood doesn’t have. One student might say a warm place to sit indoors without buying anything, and make the reading room huge. Another might say a place to stop outdoors, between the street and the park, and build the library around the tree. Both can fit the same eight rooms, and each has an idea. Our guide to developing an architectural concept takes the second one from this brief to a detail.
 
-Our guide to developing an architecture concept covers how to get from the brief's question to an idea. The site analysis is where much of the brief's question becomes specific; see how to present a site analysis.
+Schools look for both layers. In the US, accredited programmes must show that students can make design decisions that bring together what users need, the regulations, the site and access for everyone. Much of the site half comes from your site analysis.
 
 ## Keep checking against it
 
-Re-read the brief before every review. Projects drift: a space shrinks, a requirement is forgotten, a drawing type disappears. Tick the checklist and update the areas table each time. Before the final jury, read the assessment criteria once more and make sure each one has a drawing or a sentence that answers it; what architecture jurors look for explains how juries use them.
+Read the brief again before every review. Rooms shrink, a requirement is forgotten, a drawing disappears from the list. Update the areas table and tick off the drawings each time. Before the final jury, make sure each marking criterion has a drawing or a sentence that answers it; what architecture jurors look for explains how juries use them.
 
-When it is time to present, put a short statement on the board that names the brief's question and your answer to it. Once your drawings are ready, Archi Studio, our tool, can lay them out on an editable A1 board and a jury deck, from $6.49.
+If your design makes you question the brief, say so. In practice that is normal: the RIBA describes a brief that goes on changing during the concept stage, as the design shows what works. Agree the change with your tutor, and put it on the board.
+
+When it is time to present, put one short statement on the board that names the brief’s question and your answer to it. Once your drawings are ready, Archi Studio, our tool, can lay them out on an editable A1 board and a jury deck, from $6.49.
 
 ## Questions students ask
 
 ### What is a design brief in architecture?
 
-A document that sets out a design project: its aim, the site, the programme of spaces and areas, the users, the constraints, what to hand in and when, and how it will be assessed. In practice a client gives the architect a brief; in a school the studio tutor writes one.
+A document that sets out a design project: its aim, the site, the spaces and their areas, the users, the rules, what to hand in and when, and how it will be marked. In practice a client gives the architect a brief; in a school the studio tutor writes one.
+
+### What is the difference between a design brief and a programme?
+
+The programme is one part of the brief: the list of spaces, usually with their areas and what each one needs. The brief also has the aim, the site, the rules, the drawings to hand in and the marks. In the US, “program” is sometimes used for both, so check which one your tutor means.
+
+### How much area should I add for corridors, stairs and walls?
+
+Divide the total of the rooms by the share of the building that is usually rooms. For a library that is about 65%, so 312 m² of rooms becomes a building of 480 m². Other building types have other shares, so ask your tutor for a figure, then measure your own plans and compare.
 
 ### Can I change the programme in a design brief?
 
