@@ -17,7 +17,7 @@
     if (raw !== undefined) opt.body = raw;
     else if (body !== undefined) { opt.body = JSON.stringify(body); opt.headers["Content-Type"] = "application/json"; }
     const r = await fetch(API + path, opt).catch(() => {
-      throw Object.assign(new Error("We can't reach Portfolio Builder right now. Check your connection, or try again in a few minutes."), {offline: true});
+      throw Object.assign(new Error("We can't reach the AI Portfolio Generator right now. Check your connection, or try again in a few minutes."), {offline: true});
     });
     const d = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(d.error || "Something went wrong (" + r.status + "). Try again.");

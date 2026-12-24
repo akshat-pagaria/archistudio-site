@@ -8,45 +8,46 @@ To launch a tool: put its page in the site, set live=True below, run this. Tabs,
 "next" cards all follow. A tool that isn't live is never mentioned anywhere.
 
 The journey: find (tabs on every page, one page per tool) -> work (nav.js hides the tabs and everything but the
-form; the Board maker's own screens already do) -> finished (the tabs come back, with one useful next tool).
+form; the board tool's own screens already do) -> finished (the tabs come back, with one useful next tool).
 """
 import hashlib, json, os, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
+# Names (owner, 24 Dec 2026): "AI <what it makes> Generator". Tabs keep the short word so four fit on a phone.
 # Most used first: the order of the tabs, the footer and the shelf.
 TOOLS = [
-    dict(key="board", live=True, tab="Board", name="Board maker", path="", color="lime", when="Jury week",
+    dict(key="board", live=True, tab="Board", name="AI Board Generator", path="", color="lime", when="Jury week",
          price="from $6.49", time="5–7 min", out="Your messy drawings in, an A1 board and a matching jury deck out. Still editable.",
-         img="student-boards/P-014_deck_014.webp", size=(1200, 849), alt="An A1 presentation board made with the Board maker",
+         img="student-boards/P-014_deck_014.webp", size=(1200, 849), alt="An A1 presentation board made with the AI Board Generator",
          next_h="Jury coming up?", next_p="Turn the same drawings into an A1 board and a matching jury deck."),
-    dict(key="portfolio", live=True, tab="Portfolio", name="Portfolio Builder", path="portfolio-builder/", color="lilac", when="Applications",
+    dict(key="portfolio", live=True, tab="Portfolio", name="AI Portfolio Generator", path="portfolio-builder/", color="lilac", when="Applications",
          price="$14.49", time="5–10 min", out="Your project folders in, a print-ready portfolio out, laid out and written up, with a short version to send to firms.",
          img="portfolio-builder/samples/card.webp", size=(1200, 849),
-         alt="Four pages from a demo portfolio made with Portfolio Builder: the cover, a project opener with a view inside a library, a floor plan, and a section with an elevation",
+         alt="Four pages from a demo portfolio made with the AI Portfolio Generator: the cover, a project opener with a view inside a library, a floor plan, and a section with an elevation",
          next_h="Put this project in your portfolio", next_p="Add it to the rest of your studio work and get a laid-out book, ready to check and send.",
-         pricing="<tr><td><b>Portfolio Builder</b></td><td>US$14.49</td><td>One portfolio of up to 30 pages, A4 landscape: a screen PDF, a print PDF with bleed and a 5-page work sample.</td></tr>"),
-    dict(key="site", live=False, tab="Site analysis", name="Site Analysis Pack", path="site-analysis/", color="coral", when="Site visit",
+         pricing="<tr><td><b>AI Portfolio Generator</b></td><td>US$14.49</td><td>One portfolio of up to 30 pages, A4 landscape: a screen PDF, a print PDF with bleed and a 5-page work sample.</td></tr>"),
+    dict(key="site", live=False, tab="Site analysis", name="AI Site Analysis Generator", path="site-analysis/", color="coral", when="Site visit",
          price="$5.99", time="3 min", out="Any address in, 16 A3 sheets out: sun, shadow, wind, walking and the landmarks around you.",
          img="site-analysis/samples/london-opportunities.webp", size=(1400, 990), alt="A site analysis sheet: opportunities and constraints, South Bank, London",
          next_h="Starting a new site?", next_p="Type the address and get 16 A3 sheets on sun, wind, noise and views.",
-         pricing="<tr><td><b>Site Analysis Pack</b></td><td>US$5.99</td><td>One site: 16 A3 sheets as PDF, plus SVG and DXF.</td></tr>"),
-    dict(key="cad", live=False, tab="Sketch to CAD", name="Sketch to CAD", path="sketch-to-cad/", color="sun", when="First plans",
+         pricing="<tr><td><b>AI Site Analysis Generator</b></td><td>US$5.99</td><td>One site: 16 A3 sheets as PDF, plus SVG and DXF.</td></tr>"),
+    dict(key="cad", live=False, tab="Sketch to CAD", name="AI Sketch to CAD", path="sketch-to-cad/", color="sun", when="First plans",
          price="$2.49", time="2 min", out="A phone photo of your hand sketch in, a layered DXF at true scale out, with an A3 sheet and room areas.",
          img="sketch-to-cad/samples/card.webp", size=(1200, 702), alt="A drawing sheet made from a pencil sketch: hatched walls, rooms named with their areas, notes and a title block",
          next_h="Still sketching plans by hand?", next_p="Photograph the sketch and get clean walls, doors and windows in CAD layers.",
-         pricing="<tr><td><b>Sketch to CAD</b></td><td>US$2.49</td><td>One plan: a layered DXF at true scale, an A3 sheet and room areas.</td></tr>"),
+         pricing="<tr><td><b>AI Sketch to CAD</b></td><td>US$2.49</td><td>One plan: a layered DXF at true scale, an A3 sheet and room areas.</td></tr>"),
 ]
 # After finishing with one tool, what helps next (the first live one or two are shown).
 NEXT = {"board": ["portfolio", "site"], "portfolio": ["board", "cad"], "site": ["board", "cad"], "cad": ["board", "site"]}
-# Guides about another tool's job send people to that tool; every other guide sends them to the Board maker.
+# Guides about another tool's job send people to that tool; every other guide sends them to the board tool.
 GUIDE_TOOL = {"how-to-make-an-architecture-portfolio": "portfolio", "architecture-portfolio-vs-jury-board": "portfolio",
               "how-to-present-site-analysis": "site"}
 GUIDE_CTA = {
-    "portfolio": dict(go="Make a portfolio", img="/portfolio-builder/samples/share.jpg", alt="Three pages of a portfolio laid out by Portfolio Builder",
+    "portfolio": dict(go="Make a portfolio", img="/portfolio-builder/samples/share.jpg", alt="Three pages of a portfolio laid out by the AI Portfolio Generator",
                       top="Project folders → print-ready portfolio", end="Application due? Get your portfolio laid out.",
-                      sub="Portfolio Builder sorts your renders, drawings and CV into projects and lays out a book of up to 30 pages, with a 5-page work sample. US$14.49, one payment. If we can't make it, you get a full refund.",
+                      sub="The AI Portfolio Generator sorts your renders, drawings and CV into projects and lays out a book of up to 30 pages, with a 5-page work sample. US$14.49, one payment. If we can't make it, you get a full refund.",
                       btn="Start · $14.49", small="Pay once · ready in 5–10 minutes"),
 }
 BY = {t["key"]: t for t in TOOLS}
@@ -79,7 +80,7 @@ def foot_rows(up):
 def mini(up, t, ref):
     q = f'?ref={ref}'
     return (f'<a class="nx c-{t["color"]}" href="{up}{t["path"]}{q}"><img src="{up}{t["img"]}" width="{t["size"][0]}" height="{t["size"][1]}" alt="" loading="lazy">'
-            f'<span class="nx-t"><b>{t["next_h"]}</b><span>{t["next_p"]}</span><em>{t["name"]} · {t["price"]}</em></span><i aria-hidden="true">→</i></a>')
+            f'<span class="nx-t"><small>{t["name"]}</small><b>{t["next_h"]}</b><span>{t["next_p"]}</span><em>{t["price"]}</em></span><i aria-hidden="true">→</i></a>')
 
 
 def others(cur, n):

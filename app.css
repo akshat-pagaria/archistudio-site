@@ -1155,9 +1155,10 @@ body[data-screen="upload"] .btn.primary::after, body[data-screen="q"] .btn.prima
 .nx:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--shadow); }
 .nx img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border: 2px solid var(--line); border-radius: 10px; background: #fff; }
 .nx-t { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; min-width: 0; }
+.nx-t small { font: 700 14px/1.2 var(--body); color: var(--ink); }
 .nx-t b { font: 800 23px/1.05 var(--display); letter-spacing: -0.02em; text-wrap: balance; }
 .nx-t span { color: var(--muted); font-size: 16px; line-height: 1.4; }
-.nx-t em { font: 700 14px/1.2 var(--body); background: var(--tc); color: #1B1A17; border: 2px solid var(--line); border-radius: 999px; padding: 5px 11px; margin-top: 2px; }
+.nx-t em { font: 700 14px/1.2 var(--body); background: var(--tc); color: #1B1A17; border: 2px solid var(--line); border-radius: 999px; padding: 5px 11px; margin-top: 2px; white-space: nowrap; }
 .nx i { font: 800 20px var(--display); width: 40px; height: 40px; border-radius: 12px; border: 2px solid var(--line); display: grid; place-items: center; background: var(--tc); color: #1B1A17; }
 @media (min-width: 900px) { .nxs:has(> :nth-child(3)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .nxs:has(> :nth-child(3)) .nx { grid-template-columns: minmax(0, 1fr); align-items: start; align-content: start; padding: 14px 14px 18px; } .nxs:has(> :nth-child(3)) .nx i { display: none; } }

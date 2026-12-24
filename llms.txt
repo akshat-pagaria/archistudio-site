@@ -27,7 +27,7 @@
 
 One payment, no account, no subscription. All tools: https://archistudioai.com/tools/
 
-- [Portfolio Builder](https://archistudioai.com/portfolio-builder/): US$14.49. Upload your own studio work and get a laid-out architecture portfolio: a print PDF, a screen PDF and a short work sample, ready to check and send.
+- [AI Portfolio Generator](https://archistudioai.com/portfolio-builder/): US$14.49. Upload your own studio work and get a laid-out architecture portfolio: a print PDF, a screen PDF and a short work sample, ready to check and send.
 - If your portfolio can't be made, you get a full refund without asking. Refund policy: https://archistudioai.com/refund/
 
 ## Guides for architecture students
