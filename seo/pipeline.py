@@ -67,6 +67,7 @@ REVIEW_MODEL = os.environ.get("SEO_REVIEW_MODEL", "sonnet")
 MAX_TRIES = 4
 MAX_TOPICS = 3            # today's query + two spares
 LAST_START_MINUTES = 70   # no new topic after this many minutes, so the run ends inside the workflow's time limit
+MIN_FACTS = 4             # facts the editor must verify itself before a guide can pass
 MIN_QUALITY = 70          # claude-seo content_quality.py, 0-100 (the live guides score 77-97)
 WORDS_MIN, WORDS_MAX = 1100, 1950  # hard gate; the writer aims for 1,300-1,650
 GROUPS = ["Boards", "Drawings", "Juries", "Decks", "Portfolios", "Tools"]
@@ -394,6 +395,28 @@ def expand_figures(body: str, catalog: dict[str, dict]) -> str:
     return re.sub(r'<figure data-src="([^"]+)"\s*>(.*?)</figure>', one, body, flags=re.S)
 
 
+def label_tables(body: str) -> str:
+    """data-th="<column>" on every cell: phones show each table row as a labelled block (guides.css)."""
+    def table(m: re.Match) -> str:
+        tab = m.group(0)
+        head = re.search(r"<thead>.*?</thead>", tab, re.S)
+        cols = [strip_tags(c).strip() for c in re.findall(r"<th[^>]*>(.*?)</th>", head.group(0), re.S)] if head else []
+
+        def row(r: re.Match) -> str:
+            n = -1
+
+            def cell(c: re.Match) -> str:
+                nonlocal n
+                n += 1
+                if c.group(1) != "td" or n >= len(cols) or not cols[n]:
+                    return c.group(0)
+                attrs = re.sub(r'\s*data-th="[^"]*"', "", c.group(2))
+                return f'<td{attrs} data-th="{html.escape(html.unescape(cols[n]), quote=True)}">'
+            return re.sub(r"<(td|th)\b([^>]*)>", cell, r.group(0))
+        return re.sub(r"<tr\b.*?</tr>", lambda r: row(r) if "<td" in r.group(0) else r.group(0), tab, flags=re.S)
+    return re.sub(r'<table class="gtable">.*?</table>', table, body, flags=re.S)
+
+
 def page_to_draft(slug: str) -> str:
     """For a refresh: the live page's guide text as a draft fragment (figures kept verbatim)."""
     page = (GUIDES / slug / "index.html").read_text(encoding="utf-8")
@@ -417,7 +440,7 @@ def render(slug: str, meta: dict, frag: str, group: str, related: list[str], pub
     ref = (GUIDES / REF_SLUG / "index.html").read_text(encoding="utf-8")
     catalog = {i["src"]: i for i in json.loads(IMAGES.read_text(encoding="utf-8"))}
     lede, body, faq = split_fragment(frag)
-    body = expand_figures(body, catalog)
+    body = label_tables(expand_figures(body, catalog))
     url = f"{SITE}/guides/{slug}/"
     title, seo_title, desc = meta["title"].strip(), meta["seo_title"].strip(), meta["description"].strip()
     og_alt = (meta.get("og_alt") or "").strip() or "A student's rough drawing sheets beside the finished A1 presentation board made from them"
@@ -699,12 +722,22 @@ def review(choice: dict) -> list[str]:
     if choice.get("mode") == "refresh":
         note = "This is a REFRESH of an existing guide: judge the whole guide as it now reads."
     prompt = (SEO / "prompts" / "review.md").read_text(encoding="utf-8").format(
-        slug=choice["slug"], query=choice["query"], mode_note=note)
-    try:
-        res = parse_json(claude(prompt, REVIEW_MODEL, "Read,Glob,Grep,WebSearch,WebFetch", timeout=1500))
-    except Exception as e:
-        return [f"review could not run: {e}"]
-    log("review:", res.get("summary", ""))
+        slug=choice["slug"], query=choice["query"], mode_note=note, n_facts=MIN_FACTS)
+    for _ in range(2):
+        try:
+            res = parse_json(claude(prompt, REVIEW_MODEL, "Read,Glob,Grep,WebSearch,WebFetch", timeout=1500))
+        except Exception as e:
+            return [f"review could not run: {e}"]
+        checked = [c for c in res.get("checked", []) if isinstance(c, dict) and c.get("fact") and c.get("how")]
+        log("review:", res.get("summary", ""), "| facts checked:", json.dumps(checked, ensure_ascii=False)[:1500])
+        wrong = [f"wrong fact: {c['fact']} ({c['how']})" for c in checked if c.get("ok") is False]
+        if wrong:
+            return wrong + [str(p) for p in res.get("problems", [])]
+        if res.get("pass") is not True or len(checked) >= MIN_FACTS:
+            break
+        log("the editor passed it without checking enough facts; asking again")
+    else:
+        return [f"the editor could not verify {MIN_FACTS} facts; state facts a reader can check, with a source link where it helps"]
     if res.get("pass") is True:
         return []
     return [str(p) for p in res.get("problems", [])] or ["the editor rejected the draft without details"]

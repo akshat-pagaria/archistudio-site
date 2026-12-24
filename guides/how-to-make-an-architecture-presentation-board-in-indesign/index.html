@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=JetBrains+Mono:wght@500;600&display=swap">
 <link rel="stylesheet" href="../../app.css?v=3c2bdedf">
-<link rel="stylesheet" href="../guides.css?v=6de70990">
+<link rel="stylesheet" href="../guides.css?v=19ea0862">
 <script src="../../analytics.js"></script>
 <link rel="stylesheet" href="../../share.css?v=641a6eaf">
 <script src="../../share.js?v=ba595bf9" defer></script>
@@ -60,7 +60,7 @@
 <p>On a board page, parent items are locked; Ctrl+Shift+click one (Cmd+Shift+click on a Mac) to override it on that board only. Why these grid numbers work, and how to choose a reading order and a hero image, is in <a href="../how-to-lay-out-an-a1-architecture-board/">how to lay out an A1 architecture board</a>.</p>
 <h2>Step 3: Place linked drawings at true scale</h2>
 <p>Bring every drawing in with File &gt; Place (Ctrl+D or Cmd+D), never by copying and pasting. A placed file stays linked to the original, and the Links panel can report its resolution; a pasted image can do neither.</p>
-<div class="gtable-wrap"><table class="gtable"><caption>What to export before placing, by drawing type</caption><thead><tr><th scope="col">Drawing</th><th scope="col">Export it as</th><th scope="col">Check after placing</th></tr></thead><tbody><tr><th scope="row">Plans, sections, elevations</th><td>Vector PDF from CAD or Revit, at the board scale</td><td>Scale reads 100% in the Control panel; scale bar measures true</td></tr><tr><th scope="row">Renders and photos</th><td>PSD, TIFF or high-quality JPG, big enough for the frame</td><td>Effective PPI in the Links panel is at least 150</td></tr><tr><th scope="row">Diagrams</th><td>PDF or AI from Illustrator</td><td>Line weights still match the drawings beside them</td></tr></tbody></table></div>
+<div class="gtable-wrap"><table class="gtable"><caption>What to export before placing, by drawing type</caption><thead><tr><th scope="col">Drawing</th><th scope="col">Export it as</th><th scope="col">Check after placing</th></tr></thead><tbody><tr><th scope="row">Plans, sections, elevations</th><td data-th="Export it as">Vector PDF from CAD or Revit, at the board scale</td><td data-th="Check after placing">Scale reads 100% in the Control panel; scale bar measures true</td></tr><tr><th scope="row">Renders and photos</th><td data-th="Export it as">PSD, TIFF or high-quality JPG, big enough for the frame</td><td data-th="Check after placing">Effective PPI in the Links panel is at least 150</td></tr><tr><th scope="row">Diagrams</th><td data-th="Export it as">PDF or AI from Illustrator</td><td data-th="Check after placing">Line weights still match the drawings beside them</td></tr></tbody></table></div>
 <ul>
 <li><b>Plans at scale:</b> export the plan as a PDF at 1:100 or 1:200, tick Show Import Options in the Place dialog, and choose Crop to: Art or Trim so the frame hugs the drawing. Click once on the page instead of dragging a box; a single click places it at 100%. Then never resize it to fit.</li>
 <li><b>Renders in frames:</b> draw a frame on the grid, place the render into it, and use Object &gt; Fitting &gt; Fill Frame Proportionally. Double-click to move the image inside the frame.</li>

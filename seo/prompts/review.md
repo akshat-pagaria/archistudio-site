@@ -13,7 +13,9 @@ Check, in order:
    privacy, what it does or doesn't do) is supported by `seo/facts.md`. Any unsupported or contradicted claim is a
    FAIL. More than one in-text sales mention, or a pushy one, is a FAIL.
 2. Other facts: statements about software, paper sizes, drawing conventions, standards or schools are correct. If any
-   looks doubtful, check it with WebSearch/WebFetch on an official page. A wrong fact is a FAIL.
+   looks doubtful, check it with WebSearch/WebFetch on an official page. A wrong fact is a FAIL. In any case pick the {n_facts}
+   facts that would hurt a student most if wrong (a size, a scale, a menu name, a school's rule, a sum in a table), verify
+   each one now by opening a page or redoing the arithmetic, and list them in "checked". Don't rely on the brief's word.
 3. Search intent: the opening paragraph (the lede) directly answers "{query}" in 2–3 sentences, and the guide as a
    whole fully serves a student who searched it. Off-target or vague is a FAIL.
 4. Helpfulness: concrete steps, a worked example, specific mistakes and fixes; would a student prefer this over the
@@ -33,4 +35,5 @@ Check, in order:
 Minor style nits alone are not a FAIL; list them anyway so the writer can fix them.
 
 Reply with ONLY a JSON object, no code fence:
-{{"pass": true or false, "problems": ["specific problem and how to fix it", ...], "summary": "one sentence"}}
+{{"pass": true or false, "problems": ["specific problem and how to fix it", ...], "summary": "one sentence",
+  "checked": [{{"fact": "...", "how": "address opened, or the arithmetic", "ok": true or false}}]}}

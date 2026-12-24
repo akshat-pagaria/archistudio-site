@@ -90,5 +90,16 @@ body.gbar-pad { padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
 .gtable caption { text-align: left; font: 500 13px/1.4 var(--mono); color: var(--muted); padding-bottom: 6px; }
 .gtable th, .gtable td { text-align: left; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line, #1b1a1733); vertical-align: top; }
 .gtable thead th { font: 600 12px var(--mono); letter-spacing: .06em; text-transform: uppercase; }
-.gtable tbody th, .gtable td:nth-child(2), .gtable td:nth-child(3) { white-space: nowrap; }
-@media (max-width: 560px) { .gtable thead { display: none; } .gtable tr { display: grid; grid-template-columns: 5.2em auto 1fr; gap: 2px 10px; padding: 9px 0; border-bottom: 1px solid var(--line, #1b1a1733); } .gtable th, .gtable td { border: 0; padding: 0; } .gtable td:last-child { grid-column: 1 / -1; color: var(--muted); font-size: 14px; } }
+/* the sheet-sizes table: short values, one line each */
+.gtable.sizes tbody th, .gtable.sizes td:nth-child(2), .gtable.sizes td:nth-child(3) { white-space: nowrap; }
+@media (max-width: 560px) { .gtable.sizes thead { display: none; } .gtable.sizes tr { display: grid; grid-template-columns: 5.2em auto 1fr; gap: 2px 10px; padding: 9px 0; border-bottom: 1px solid var(--line, #1b1a1733); } .gtable.sizes th, .gtable.sizes td { border: 0; padding: 0; } .gtable.sizes td:last-child { grid-column: 1 / -1; color: var(--muted); font-size: 14px; } }
+/* every other table wraps its text; on a phone each row becomes a block, each cell labelled with its column (data-th) */
+.gtable:not(.sizes) td:last-child, .gtable:not(.sizes) thead th:last-child { padding-right: 0; }
+@media (max-width: 560px) {
+  .gtable:not(.sizes), .gtable:not(.sizes) caption, .gtable:not(.sizes) tbody, .gtable:not(.sizes) tr, .gtable:not(.sizes) tbody th, .gtable:not(.sizes) td { display: block; }
+  .gtable:not(.sizes) thead { display: none; }
+  .gtable:not(.sizes) tr { padding: 10px 0; border-bottom: 1px solid var(--line, #1b1a1733); }
+  .gtable:not(.sizes) th, .gtable:not(.sizes) td { border: 0; padding: 0; }
+  .gtable:not(.sizes) td { margin-top: 4px; }
+  .gtable:not(.sizes) td[data-th]::before { content: attr(data-th) ": "; color: var(--muted); }
+}

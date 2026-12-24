@@ -101,6 +101,26 @@ def test_plan_fallback():
         gp.claude = real
 
 
+def test_review_needs_checked_facts():
+    real, choice = gp.claude, {"slug": "x", "query": "q"}
+    facts = [{"fact": str(i), "how": "https://a.com", "ok": True} for i in range(4)]
+    try:
+        for reply, passes in (({"pass": True, "checked": facts}, True), ({"pass": True, "checked": facts[:1]}, False),
+                              ({"pass": True}, False), ({"pass": False, "problems": ["p"], "checked": facts}, False),
+                              ({"pass": True, "checked": facts[:3] + [{**facts[3], "ok": False}]}, False)):
+            gp.claude = lambda *a, r=reply, **k: json.dumps(r)
+            assert (gp.review(choice) == []) is passes, reply
+    finally:
+        gp.claude = real
+
+
+def test_table_labels():
+    t = ('<table class="gtable"><thead><tr><th>Drawing</th><th>Size &amp; scale</th></tr></thead><tbody><tr><th scope="row">Plan</th>'
+         "<td>1:100</td></tr></tbody></table>")
+    out = gp.label_tables(t)
+    assert '<td data-th="Size &amp; scale">1:100</td>' in out and gp.label_tables(out) == out
+
+
 def test_quality_gate():
     assert gp.quality_checks("<h2>Scale</h2><p>Print the plan at 1:100 and check one door against a ruler.</p>") == []
     junk = "<p>In today's fast-paced world, it is important to note that we delve into the ever-evolving landscape.</p>" * 40
