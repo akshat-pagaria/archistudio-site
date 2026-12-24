@@ -2,7 +2,7 @@
 
 Runs in GitHub Actions every day (.github/workflows/daily-guide.yml):
 
-  1. signals   Google autocomplete, Reddit questions, Search Console (when GSC_SERVICE_ACCOUNT_JSON is set)
+  1. signals   Google autocomplete, Search Console (when GSC_SERVICE_ACCOUNT_JSON is set)
   2. plan      Claude picks today's query from seo/topics.json + signals (Sundays, with Search Console data: a weak
                guide at positions 8-30 to expand instead)
   3. write     Claude researches the top results and writes seo/drafts/<slug>.html (an HTML fragment), and adds a
@@ -171,9 +171,12 @@ def existing_guides() -> list[dict]:
 
 # ------------------------------------------------------------------ signals
 
-AUTOCOMPLETE_STEMS = ["architecture presentation board", "architecture jury", "architecture thesis", "how to render * architecture",
-                      "architecture sheet", "architecture portfolio", "architecture diagram", "architecture site analysis",
-                      "architecture model", "a1 sheet architecture", "architecture students", "how to draw * architecture"]
+# How students phrase it (24 Dec 2026 check of ~8,400 suggestions): "sheet", "examples", "ai", "template", then "how to".
+AUTOCOMPLETE_STEMS = ["architecture presentation board", "architecture jury", "architecture thesis", "architecture sheet",
+                      "architecture portfolio", "architecture student portfolio", "site analysis sheet", "site analysis diagram",
+                      "architecture case study", "precedent study architecture", "architecture concept statement",
+                      "bubble diagram architecture", "sketch to cad", "sketch to render ai", "ai for architecture students",
+                      "architecture resume", "architecture model", "how to render * architecture", "how to draw * architecture"]
 
 
 def autocomplete() -> list[str]:
@@ -187,22 +190,7 @@ def autocomplete() -> list[str]:
                     seen.append(s)
         except Exception as e:  # signals are best effort
             log("autocomplete failed for", stem, e)
-    return seen[:90]
-
-
-def reddit() -> list[str]:
-    titles: list[str] = []
-    for sub in ("architecture", "ArchitectureStudents", "Architects"):
-        try:
-            data = json.loads(http_get(f"https://www.reddit.com/r/{sub}/search.json?q=board%20OR%20jury%20OR%20crit%20OR%20"
-                                       f"portfolio%20OR%20render%20OR%20thesis&restrict_sr=1&sort=top&t=month&limit=25"))
-            for c in data["data"]["children"]:
-                t = c["data"]["title"].strip()
-                if "?" in t or t.lower().startswith(("how", "can", "is there", "why", "best way", "what")):
-                    titles.append(t)
-        except Exception as e:
-            log("reddit failed for", sub, e)
-    return titles[:40]
+    return seen[:150]
 
 
 def search_console() -> list[dict]:
@@ -252,13 +240,13 @@ def plan_new(topics: dict, gsc: list[dict]) -> dict:
     pending = sorted((t for t in topics["items"] if t["status"] == "pending"), key=lambda t: -t.get("priority", 1))
     if not pending and not gsc:
         raise SystemExit("backlog is empty")
-    signals = {"autocomplete": autocomplete(), "reddit": reddit()}
+    signals = {"autocomplete": autocomplete()}
     gsc_q = sorted(({"q": r["query"], "imp": r["impressions"], "pos": r["position"]} for r in gsc),
                    key=lambda r: -r["imp"])[:60]
     prompt = (SEO / "prompts" / "plan.md").read_text(encoding="utf-8").format(
         existing="\n".join(f"- {g['title']} (/guides/{g['slug']}/, group {g['group']})" for g in guides),
         backlog="\n".join(f"- {t['query']} | {t['cluster']} | {t.get('priority', 1)}" for t in pending[:40]),
-        autocomplete=json.dumps(signals["autocomplete"]), reddit=json.dumps(signals["reddit"]), gsc=json.dumps(gsc_q),
+        autocomplete=json.dumps(signals["autocomplete"]), gsc=json.dumps(gsc_q),
         groups=", ".join(GROUPS))
     try:
         choice = parse_json(claude(prompt, REVIEW_MODEL, "Read,Glob,Grep", timeout=900))

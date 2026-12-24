@@ -3,8 +3,8 @@
 Every day at 03:23 UTC (08:53 IST), GitHub Actions (`.github/workflows/daily-guide.yml`) runs `seo/pipeline.py`,
 which publishes one new guide at `archistudioai.com/guides/<slug>/`:
 
-1. **Plan:** Claude picks one search query from `topics.json` plus fresh signals (Google autocomplete, Reddit
-   questions, Search Console) and adds new candidates to the backlog. On Sundays, if Search Console is connected, it
+1. **Plan:** Claude picks one search query from `topics.json` plus fresh signals (Google autocomplete,
+   Search Console) and adds new candidates to the backlog. On Sundays, if Search Console is connected, it
    instead expands an existing guide that sits at average positions 8–30.
 2. **Write:** Claude reads the top Google results and writes the guide as an HTML fragment in `seo/drafts/<slug>.html`
    (answer-first lede, 1,200–1,800 words, FAQ, 2–4 links to related guides, one in-text link to Archi Studio), and

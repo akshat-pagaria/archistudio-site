@@ -13,7 +13,6 @@ query clearly beats it:
 
 Fresh signals (may be empty):
 - Google autocomplete suggestions: {autocomplete}
-- Recent Reddit question titles from architecture-student communities: {reddit}
 - Search Console queries we already get impressions for (query, impressions, avg position): {gsc}
 
 Pick ONE query to write about today:
