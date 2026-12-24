@@ -482,7 +482,7 @@ def render(slug: str, meta: dict, frag: str, group: str, related: list[str], pub
     p = sub1(r'<p class="kicker">Guide · [^<]*</p>', f'<p class="kicker">Guide · {esc(group)}</p>', p)
     p = sub1(r'<h1 class="big">.*?</h1>', f'<h1 class="big">{esc(strip_tags(title).strip())}</h1>', p)
     p = sub1(r'<p class="lede">.*?</p>', f'<p class="lede">{lede}</p>', p)
-    byline = f'<p class="byline">By <a href="../../about/">Akshat Pagaria</a>, architect · Updated <time datetime="{modified}">{human_date(modified)}</time>'
+    byline = f'<p class="byline">By <a href="../../about/">Archi Studio</a> · <a href="../../how-we-make-our-guides/">How we make our guides</a> · Updated <time datetime="{modified}">{human_date(modified)}</time>'
     if published != modified:
         byline += f' · first published <time datetime="{published}">{human_date(published)}</time>'
     p = sub1(r'<p class="byline">.*?</p>', byline + "</p>", p)

@@ -10,7 +10,7 @@ about the product is not here, it must not appear in a guide. Taken from `index.
 - It turns a student's own plans, sections, elevations, sketches, renders and model photos into a jury-ready A1
   presentation board and a matching 10–15 slide jury deck.
 - It uses AI. Everything is digital; nothing physical is sent (no prints, no plotting).
-- Run by Akshat Pagaria, an architect (CEPT University). Guides are written in his voice ("an architect").
+- Run by Akshat Pagaria, an architect (CEPT University). Guides are published by Archi Studio and written with AI: never write as a person ("I", "in my practice", "as an architect"), and never claim first-hand experience, tests or student stories we do not have.
 
 ## How it works
 

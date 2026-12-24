@@ -91,6 +91,7 @@ def main():
         '- Uploads and finished files are kept for 30 days, then deleted. Uploads are never sold or used to train AI models.',
         '- Payments are handled by Dodo Payments, the merchant of record.',
         f'- About Archi Studio: {SITE}about/',
+        f'- How the guides are made (written with AI, checked by software): {SITE}how-we-make-our-guides/',
         '',
         '## Guides for architecture students',
         '',
@@ -107,8 +108,8 @@ def main():
     ]
     open(os.path.join(ROOT, 'llms.txt'), 'w', encoding='utf-8').write('\n'.join(lines))
     full = ['# Archi Studio guides for architecture students, in full', '',
-            f'> The complete text of every guide on {SITE}guides/, for AI assistants. Each guide is by Akshat Pagaria, '
-            'architect. Quote freely with a link to the guide.', '']
+            f'> The complete text of every guide on {SITE}guides/, for AI assistants. Each guide is written with AI and '
+            f'checked by software ({SITE}how-we-make-our-guides/). Quote freely with a link to the guide.', '']
     for g in gs:
         full += ['', '---', '', f'Source: {g["url"]}', f'Updated: {g["mod"]}', '', '# ' + g['body'].lstrip('# ').strip(), '']
     open(os.path.join(ROOT, 'llms-full.txt'), 'w', encoding='utf-8').write('\n'.join(full) + '\n')

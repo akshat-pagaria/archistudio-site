@@ -21,6 +21,7 @@
 - Uploads and finished files are kept for 30 days, then deleted. Uploads are never sold or used to train AI models.
 - Payments are handled by Dodo Payments, the merchant of record.
 - About Archi Studio: https://archistudioai.com/about/
+- How the guides are made (written with AI, checked by software): https://archistudioai.com/how-we-make-our-guides/
 
 ## Guides for architecture students
 
