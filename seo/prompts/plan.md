@@ -19,6 +19,8 @@ Reject a query if any of these is true:
 - the searcher isn't studying or practising building architecture (for example software architecture, a city's zoning
   map, a job listing);
 - they want a file to download, a tool to use or a place to buy, which a written guide can't give them;
+- it fails the owner's test: would a student in the middle of a project be glad they found this page? Search demand alone
+  is not enough;
 - the low competition only means the query is odd or nobody means it that way.
 
 From the rest pick the best {n}, best first. Weigh together: low competition; higher priority; how close the reader is
