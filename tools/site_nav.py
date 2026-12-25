@@ -128,7 +128,7 @@ def page(rel, s, ver):
     top = rel.split("/")[0]
     cur = next((t["key"] for t in TOOLS if t["path"] and rel == t["path"] + "index.html"), "board" if rel == "index.html" else None)
     slug = rel.split("/")[1] if rel.startswith("guides/") and rel.count("/") == 2 else None
-    tool = GUIDE_TOOL.get(slug)
+    tool = GUIDE_TOOL.get(slug) or ("portfolio" if slug and "portfolio" in slug else None)   # new guides by the blog bot
     tool = tool if tool and BY[tool]["live"] and tool in GUIDE_CTA else None
 
     def header(m):

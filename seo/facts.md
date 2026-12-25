@@ -2,7 +2,7 @@
 
 This file is the ONLY source the guide writer and reviewer may use for anything said about Archi Studio. If a claim
 about the product is not here, it must not appear in a guide. Taken from `index.html`, `pricing/index.html`,
-`refund/index.html` and `config.js` on 18 December 2026. When the site changes, change this file in the same commit.
+`refund/index.html` and `config.js` on 18 December 2026; the AI Portfolio Generator from its live page on 25 December 2026. When the site changes, change this file in the same commit.
 
 ## What it is
 
@@ -11,6 +11,8 @@ about the product is not here, it must not appear in a guide. Taken from `index.
   presentation board and a matching 10–15 slide jury deck.
 - It uses AI. Everything is digital; nothing physical is sent (no prints, no plotting).
 - Run by Akshat Pagaria, an architect (CEPT University). Guides are published by Archi Studio and written with AI: never write as a person ("I", "in my practice", "as an architect"), and never claim first-hand experience, tests or student stories we do not have.
+
+- There are two tools. This file's main part is about the board tool, the **AI Board Generator** (say "Archi Studio" in the text). The second, the **AI Portfolio Generator**, has its own section below. Never mix up their prices, files or refunds.
 
 ## How it works
 
@@ -40,7 +42,7 @@ about the product is not here, it must not appear in a guide. Taken from `index.
 - Nothing renews and there is nothing to cancel.
 - Payments are handled by Dodo Payments, the merchant of record. Archi Studio never sees card or bank details.
 - Allowed price strings in guides: "$6.49", "$9.34", "US$6.49", "US$9.34", "₹499", "₹749". Say "from $6.49" for the
-  starting price. No other prices for Archi Studio exist.
+  starting price. The only other price is the AI Portfolio Generator's, in its own section.
 
 ## Refunds and redo
 
@@ -65,6 +67,18 @@ about the product is not here, it must not appear in a guide. Taken from `index.
 - No sizes other than the A1 board and the 10–15 slide deck are promised (don't claim A0, A2, ARCH D or 24 × 36 output).
 - No integrations or plugins (no Revit, Rhino, SketchUp or AutoCAD plugin). It works from exported images and PDFs.
 - No user counts, ratings, reviews, school partnerships or awards exist. Never invent any.
+
+## AI Portfolio Generator (live since 25 December 2026, https://archistudioai.com/portfolio-builder/)
+
+Mention it only in guides about portfolios, applications or work samples, as `<a href="/portfolio-builder/?ref=guides-text">AI Portfolio Generator</a>, our tool`.
+- Price: US$14.49 ("$14.49"), one payment for one portfolio. No subscription. No free preview.
+- You upload renders, drawings, model photos, sketches and a CV (DOCX or TXT): up to 150 files, 100 MB each, 1 GB in all. Pictures can be JPG, PNG, TIFF, WebP, HEIC or PDF.
+- It sorts them into projects, picks the strongest pictures, writes short captions from the student's own notes and drawings, and lays out the book. Claude, an AI model, does the sorting and writing. It never invents awards, clients or numbers.
+- You get three PDFs, A4 landscape: a screen PDF, a print PDF with bleed and a 5-page work sample. 15 to 30 pages from three to five projects, about 7 to 12 from one. Ready in 5 to 10 minutes. The link works for 30 days.
+- **PDF only.** Never say editable, PowerPoint, InDesign, US Letter or A3. No page limit can be promised: tell readers to check their school's limit and its rule on AI, and to read every page before sending.
+- If it can't make the portfolio: full refund, without asking. If something is wrong: email within 7 days for a fix or a refund. There is no "free redo" for this tool.
+- Files are used only to make the portfolio, never to train AI or published, and are deleted 30 days after the order.
+- Its demo book uses other people's projects (CC BY 4.0). Never show or describe it in a guide.
 
 ## How to recommend it honestly
 

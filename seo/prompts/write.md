@@ -77,6 +77,8 @@ Body rules:
 - Call to action: exactly ONE natural in-text mention linking to Archi Studio, written as
   `<a href="/?ref=guides-text">Archi Studio</a>`, in the place where it truly fits (usually where the reader has
   the drawings and needs the board or deck). Say it is our tool and say one concrete thing it does, from facts.md.
+  If the guide's slug contains "portfolio", link `<a href="/portfolio-builder/?ref=guides-text">AI Portfolio Generator</a>` instead,
+  and use only that tool's section of facts.md.
   The page template already adds the boxed calls to action; don't add others, and don't write a sales section.
 - Be fair and genuinely helpful: the guide must work for someone who never uses Archi Studio. Teach the method.
 - External links: at most 3, only to official or clearly authoritative pages you actually opened, written as

@@ -71,7 +71,7 @@ MIN_FACTS = 4             # facts the editor must verify itself before a guide c
 MIN_QUALITY = 70          # claude-seo content_quality.py, 0-100 (the live guides score 77-97)
 WORDS_MIN, WORDS_MAX = 1100, 1950  # hard gate; the writer aims for 1,300-1,650
 GROUPS = ["Boards", "Drawings", "Juries", "Decks", "Portfolios", "Tools"]
-ALLOWED_PRICES = {"$6.49", "$9.34", "US$6.49", "US$9.34", "₹499", "₹749"}
+ALLOWED_PRICES = {"$6.49", "$9.34", "US$6.49", "US$9.34", "₹499", "₹749", "$14.49", "US$14.49"}   # 14.49 = AI Portfolio Generator
 BANNED = ["in today's", "delve", "unlock", "game-changer", "game changer", "seamless", "effortless", "elevate your",
           "revolutioniz", "revolutionis", "look no further", "in this article, we", "in this guide, we", "ultimate guide",
           "fast-paced world", "whether you're a seasoned"]
@@ -540,6 +540,9 @@ def file_hashes() -> dict[str, str]:
     return out
 
 
+CTA_LINK = {False: '<a href="/?ref=guides-text">Archi Studio</a>', True: '<a href="/portfolio-builder/?ref=guides-text">AI Portfolio Generator</a>'}
+
+
 def draft_checks(choice: dict, meta: dict, frag: str, original_page: str = "") -> list[str]:
     probs: list[str] = []
     slug = choice["slug"]
@@ -605,9 +608,12 @@ def draft_checks(choice: dict, meta: dict, frag: str, original_page: str = "") -
 
     # links
     hrefs = re.findall(r'<a [^>]*href="([^"]+)"', frag)
-    cta = [h for h in hrefs if h.startswith("/?ref=") or h in ("/", "../../")]
+    cta = [h for h in hrefs if h.startswith(("/?ref=", "/portfolio-builder/")) or h in ("/", "../../")]
+    pf = "portfolio" in slug   # guides about portfolios send people to that tool (tools/site_nav.py does the same for the boxes)
     if choice.get("mode") != "refresh" and len(cta) != 1:
-        probs.append(f'write exactly one in-text call to action, <a href="/?ref=guides-text">Archi Studio</a> (found {len(cta)})')
+        probs.append(f'write exactly one in-text call to action, {CTA_LINK[pf]} (found {len(cta)})')
+    elif choice.get("mode") != "refresh" and cta[0].startswith("/portfolio-builder/") != pf:
+        probs.append(f"this guide's in-text call to action must be {CTA_LINK[pf]}")
     guides_linked = {m for h in hrefs for m in re.findall(r"^\.\./([a-z0-9-]+)/$", h)}
     if choice.get("mode") != "refresh" and not 2 <= len(guides_linked) <= 4:
         probs.append(f"link to 2-4 existing guides in the body as ../<slug>/ (found {len(guides_linked)})")
@@ -800,6 +806,15 @@ def share_picture(slug: str) -> list[str]:
     except (OSError, subprocess.TimeoutExpired) as e:
         log("no share picture, the shared one stays:", e)
     return []
+
+
+def stamp_menu() -> None:
+    """The header tabs, footer and call-to-action boxes, with the site's own tools/site_nav.py."""
+    tool = ROOT / "tools" / "site_nav.py"
+    if tool.exists():
+        r = subprocess.run([sys.executable, str(tool)], cwd=ROOT, capture_output=True, text=True, timeout=120)
+        if r.returncode != 0:
+            raise RuntimeError(f"tools/site_nav.py failed: {(r.stderr or r.stdout)[-500:]}")
 
 
 def update_llms() -> list[str]:
@@ -1125,6 +1140,7 @@ def main() -> int:
                                     "slug": slug, "published": TODAY, "source": "planner"})
     update_sitemap(lastmods)
     try:
+        stamp_menu()
         llms = update_llms()
     except Exception as e:
         llms = []

@@ -1276,7 +1276,7 @@ Your boards are still useful here. Their reading order tells you which drawings 
 
 Make the jury board for the jury, from your drawings, laid out in your reading order. After the jury, while you still remember the feedback, make the portfolio pages for that project from the same drawings, revised if the jury pointed to something worth fixing. Doing this one project at a time is much easier than rebuilding three years of work in the week before an application deadline.
 
-For the board side of that work, Archi Studio builds an A1 board and a jury deck from your drawings, in files you can edit, which gives you a laid-out starting point to then adapt. The portfolio pages are still worth making by hand, because the selection and the captions are where your own judgement shows.
+We make a tool for each side. Archi Studio builds an A1 board and a jury deck from your drawings, in files you can edit. The AI Portfolio Generator lays out several projects as a portfolio, in PDF. Either way, choosing the work and checking the captions is your job, because that is where your judgement shows.
 
 ## A quick test for each
 
@@ -2467,21 +2467,49 @@ A study model can take an hour. A presentation model of a studio project often t
 ---
 
 Source: https://archistudioai.com/guides/how-to-make-an-architecture-portfolio/
-Updated: 2026-11-17
+Updated: 2026-12-25
 
 # How to make an architecture portfolio for a master's or a job
 
-An architecture portfolio is a short, edited book of your best work: usually three to five strong projects, each told in a few pages with a hero image, plans, sections and a line or two of context, plus a little of your sketching, model making or other work. For a master's or grad school application it should show how you think; for a job it should show what you can do in an office. Open with your strongest or most relevant project, keep one layout system throughout, and send it as a single PDF small enough for the school's or firm's upload limit. Many firms also ask for a short work sample of a few pages, so make that version too.
+An architecture portfolio is a short, edited book of your best work: usually three to five projects, each told in a few pages with one large picture, plans, a section and a line or two of text, plus some sketches and models. Before you lay out a page, look up the page and file size limits where you are applying. The master’s courses we checked range from 10 to 35 pages and from 10 to 35 MB. Put your strongest project first, keep one layout throughout, and send one PDF.
 
-By Archi Studio · How we make our guides · Updated 17 November 2026
+By Archi Studio · How we make our guides · Updated 25 December 2026 · first published 17 November 2026
 
 ## Three versions of one portfolio
 
 Most students need the same work cut three ways: make the full one first and cut the others from it.
 
-- The academic portfolio, for a master's, grad school, a transfer or a scholarship. The readers are tutors on an admissions panel. They look for ideas, process, research and range: how you got from the brief to the building, not only the final render.
+- The academic portfolio, for a master’s, grad school, a transfer or a scholarship. The readers are tutors on an admissions panel. They look for ideas, process, research and range: how you got from the brief to the building, not only the final render.
 - The professional portfolio, for a job or internship. The readers are architects who need to know whether you can be useful on a project. They look for clear drawings, technical understanding, software skills and, if you have it, work from an office or a built project.
 - The work sample, which many firms ask for with a CV. It is a few pages, often with a page count or file size given in the advert, and it often decides whether anyone opens the full portfolio. Think of it as a trailer: your best images and drawings, one or two per project, with your name on every page.
+
+## Check the limits first
+
+The limit decides how many projects fit, so find it before you choose them. These are the rules for eight master’s courses, read on each school’s own page on 25 December 2026. They can change, so open the page again before you send anything.
+
+Portfolio limits for a Master of Architecture
+
+| School | Pages | File size | Watch for
+
+| Columbia GSAPP | 20 or fewer | 32 MB | Cover and contents count; any use of AI must be disclosed
+
+| University of Washington | 20 | 30 MB | Cover and contents don’t count
+
+| MIT | 30 | Not on the page | Cover and contents count; a two-page spread counts as one page
+
+| University of Kansas | 30 | 30 MB | Work made or helped by generative AI must be labelled
+
+| UT Austin | Not on the page | 25 MB | Avoid double-page spreads
+
+| New York Tech, Track I | 10 to 15 | 35 MB | They tell you how to name the file
+
+| Manchester School of Architecture | 35 | Not on the page | Say how long each project took and in which year
+
+| University of Melbourne | Depends on your route | 10 MB | One PDF, landscape
+
+Look at the last column. The same 20 pages can mean 18 pages of work at one school and 20 at another. If you are applying to several, build the book for the strictest one and add pages for the others.
+
+Some US deadlines are very close: Yale’s is 2 January, Columbia’s M.Arch is 3 January and MIT’s is 7 January 2027.
 
 ## What goes in
 
@@ -2490,40 +2518,40 @@ Most students need the same work cut three ways: make the full one first and cut
 - A CV or résumé, if the school or firm wants it inside the portfolio. Many ask for it separately; check.
 - Three to five main projects. Your best, not all of them.
 - Smaller work at the end: sketches, physical models, photography, competitions, a workshop, built work. A page or two of these shows the person behind the projects.
-- For professional portfolios: office work, with the practice credited, your role stated, and the practice's permission to show it. Offices often treat drawings as confidential, so ask before you include anything.
+- For professional portfolios: office work, with the practice credited, your role stated, and the practice’s permission to show it. Offices often treat drawings as confidential, so ask before you include anything.
 
-## The order
+## Plan it page by page
 
-Put your strongest or most relevant project first. Readers often decide within the first few pages whether to read closely, so your first-year project should rarely open the book.
+Put your strongest or most relevant project first. Readers often decide in the first few pages whether to read closely, so your first-year project should rarely open the book.
 
-An example order for a master's application (made up, to show the idea):
+Here is a 20-page book for a master’s application, where the cover and contents count. The projects are made up.
 
-- Cover and contents.
-- Thesis or final-year project, the strongest and most developed.
-- A project that shows a different skill, such as housing or a detailed building.
-- A project that matches the course you are applying to, such as urban design or landscape.
-- One shorter project.
-- Sketches, models and other work.
+Each project does a different job. The thesis shows depth, the housing shows you can handle many rooms and stairs, the urban project shows a bigger scale, and the small building can be the one you took down to details.
 
-For a job, reorder. Lead with what is closest to the practice's own work, and bring technical drawings, details and any office work forward. This is why a portfolio should be adjusted for each application, not sent unchanged everywhere.
+If the limit is 10 pages, don’t shrink everything. Drop projects: a cover, the thesis on four pages, two projects on two pages each, and one page of sketches and models makes 10.
 
-## How many projects and pages
+For a job, reorder it. Lead with what is closest to the firm’s own work, and move technical drawings, details and any office work forward.
 
-Three to five main projects usually show more than eight uneven ones. Two to six pages per project is a common range, with more for your best project and fewer for minor ones. Schools and firms often set a page limit or a file size limit; check the school's or firm's own requirements and follow them exactly, because an over-long portfolio can be set aside before anyone reads it. Cutting a weak project almost always improves a portfolio.
+Three to five projects usually show more than eight uneven ones, and cutting a weak one almost always helps. The University of Washington’s tips for applicants say one or two pages are usually enough for a project, if the images are chosen carefully. That is shorter than our plan, so if a page only repeats the one before it, cut it.
 
-## How to tell each project
+## Tell each project in four steps
 
-Each project is a short story a stranger can follow without you in the room:
+Each project is a short story that a stranger can follow without you in the room. On four pages it goes like this:
 
-- An opening page with the project's name, type, place, year of study and one or two sentences on the idea.
-- The hero image, large: a render, a model photograph or a strong drawing.
-- The drawings that explain it: site plan, plans, at least one section, maybe an elevation. Show them big enough to read on a laptop.
-- The process that changed the design: one or two sketches or study models that show a real turning point, not every iteration.
-- One detail or close-up, if the project has one worth showing.
+- Opening. The name, place, year and length of the project, one sentence on the idea, and one large picture: a render, a model photograph or a strong drawing.
+- What changed it. The options, sketches or study models that show a real turning point, not every version.
+- Plans. Big enough to read on a laptop, with a site plan if the place matters.
+- Section and detail. One long section, and one close-up if you have one worth showing.
+
+Notice how little text there is. The first page names the project, the year and how long it took, and says whose work it is. After that, short captions say what to look at. It is the same library as in our concept guide, where you can see the drawings large.
 
 On group work, say plainly what you did yourself: "Group project of four; my part was the site analysis, the ground floor plan and the model."
 
-If your projects only exist as jury boards, don't shrink the boards onto pages. Rebuild the pages from the original drawings; portfolio vs jury board goes through how, step by step.
+## Don’t shrink your jury boards
+
+An A1 board made to fit an A4 page is about a third of its width, and so is its text. A 14 pt caption ends up at 5 pt, which nobody can read, and thin lines run together.
+
+Go back to the original drawings, choose one or two per page, and write the caption again. Portfolio vs jury board goes through it step by step.
 
 ## Page layout
 
@@ -2540,10 +2568,15 @@ Design for the screen first. Most portfolios are read on a laptop, some on a pho
 ## File size, format and sending it
 
 - A single PDF, unless asked for something else. Name it clearly, for example Firstname-Lastname-Portfolio.pdf.
-- Keep it small. Many applications ask for a PDF of limited size, and email attachments have limits too. Export images at a sensible resolution for a screen (around 150 pixels per inch at the page size is usually enough) rather than print resolution, and use the PDF export settings that compress images. Then open the file at full screen and check that the drawings are still sharp.
-- The work sample should be small enough to attach to an email without trouble; a few megabytes is plenty.
+- Do the sum. Divide the limit by your pages. 30 MB over 20 pages leaves 1.5 MB a page, which is comfortable. 10 MB over 20 pages leaves 0.5 MB, so use fewer photographs and renders and compress them more. Keep line drawings as vectors if you can: they stay sharp and are usually small.
+- Export for a screen. At 150 pixels per inch, a full A4 landscape page is 1,754 × 1,240 pixels, enough for most laptops. Then open the PDF full screen and check that the thinnest lines and the captions still read.
+- The work sample goes by email, so make it smaller still. If a firm gives no limit, Syracuse Architecture’s advice to its students is 5 MB or less for the letter, résumé and sample pages together.
 - Printed copies, if you take one to an interview, can be at a higher resolution. Print a test page first.
 - An online portfolio on a personal site is a useful extra, but most applications still want the PDF.
+
+## If you use AI, check the rules
+
+Some schools say so on the admissions page. Columbia wants any use of AI tools disclosed and cited. Kansas wants work made or helped by generative AI labelled, and leaves out unlabelled images that look AI-made. Other pages say nothing about it, so ask. When you did use AI, say where, in a line on the page.
 
 ## Common mistakes
 
@@ -2560,9 +2593,15 @@ Design for the screen first. Most portfolios are read on a laptop, some on a pho
 
 Choose your projects first. Then gather the original drawings and photographs, set up the grid, lay out one project completely and ask a tutor or a working architect for feedback before doing the rest. Give yourself several weeks before a deadline, with time at the end for checking and cutting.
 
-It is far easier to make a project's portfolio pages straight after its jury than to rebuild three years of work at once. If a project never had a clean set of drawings, Archi Studio, our tool, turns your own drawings into an editable A1 board and jury deck, from $6.49; the cleaned-up drawings and layout can then be adapted into that project's portfolio pages.
+It is far easier to make a project’s portfolio pages straight after its jury than to rebuild three years of work at once.
+
+If the deadline is close and the work is still in folders, the AI Portfolio Generator, our tool, sorts your drawings and renders into projects, writes short captions from your own notes and lays out the book, for $14.49. It makes PDFs, A4 landscape, 15 to 30 pages from three to five projects, plus a 5-page work sample. So check your school’s page limit and its rule on AI first, and read every page before you send it.
 
 ## Questions students ask
+
+### How many pages should an architecture portfolio be for a master’s?
+
+As many as the school allows and your good work fills. Of the courses we checked in December 2026, Columbia and the University of Washington set 20 pages, MIT and Kansas 30, and Manchester 35. Check whether the cover and contents count, because schools differ on that too.
 
 ### How many projects should an architecture portfolio have?
 
