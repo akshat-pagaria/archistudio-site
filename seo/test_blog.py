@@ -140,6 +140,19 @@ def test_quality_gate():
     assert gp.quality_checks(junk)
 
 
+
+def test_portfolio_guides_link_to_their_own_tool():
+    frag = '<p class="lede">x</p><h2>a</h2><p>{} costs {}.</p><section class="gfaq"><h3>Q?</h3><p>A.</p></section>'
+    meta = {"title": "t", "seo_title": "t", "description": "d"}
+
+    def cta(slug, link, price):
+        probs = gp.draft_checks({"slug": slug, "query": "q", "mode": "new", "cluster": "c"}, meta, frag.format(link, price))
+        return [x for x in probs if "call to action" in x or x.startswith("price")]
+    board, book = gp.CTA_LINK[False], gp.CTA_LINK[True]
+    assert not cta("school-portfolio-test", book, "$14.49") and not cta("a1-board-test", board, "$6.49")
+    assert cta("school-portfolio-test", board, "$6.49") and cta("a1-board-test", book, "$14.49")
+    assert cta("a1-board-test", board, "$12.99")
+
 if __name__ == "__main__":
     tests = [(n, f) for n, f in list(globals().items()) if n.startswith("test_")]
     for n, f in tests:
