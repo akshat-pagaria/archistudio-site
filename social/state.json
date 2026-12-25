@@ -85,6 +85,23 @@
     }
    },
    "run": "https://github.com/akshatpagariya909-svg/archistudio-site/actions/runs/51391809999"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "value",
+   "topic_key": "guide:how-to-render-a-section-in-photoshop",
+   "title": "Rendered section: five greys that show depth in Photoshop",
+   "hook": "Your section looks flat. *Five greys* fix it.",
+   "slides": 9,
+   "platforms": {
+    "x": {
+     "made": "browser",
+     "images": 4,
+     "ai_images": false,
+     "run_id": "51632451045"
+    }
+   },
+   "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/51632451045"
   }
  ]
 }
