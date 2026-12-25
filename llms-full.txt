@@ -3312,13 +3312,13 @@ Google allows Maps and Earth images to be printed for non-commercial or personal
 ---
 
 Source: https://archistudioai.com/guides/how-to-print-an-a1-architecture-sheet/
-Updated: 2026-12-19
+Updated: 2026-12-25
 
 # How to print an A1 architecture sheet: PDF, bleed, colour, paper and proofing
 
 To print an A1 architecture sheet, export a PDF at exactly 594 × 841 mm with fonts and images embedded, check it at 100% zoom, print an A3 proof, then ask the print shop to plot it at actual size (never "fit to page") on the paper you choose. Add a 3 mm bleed only if colour or images run to the edge of the sheet, and stay in RGB unless the shop asks for CMYK.
 
-By Archi Studio · How we make our guides · Updated 19 December 2026
+By Archi Studio · How we make our guides · Updated 25 December 2026 · first published 19 December 2026
 
 ## Step 1: Export a PDF at the real A1 size
 
@@ -3377,6 +3377,8 @@ For line weights, also look at one area at full size, either on screen at 100% z
 ## Step 6: Print at actual size
 
 When the board is plotted, the print scaling must be Actual Size, or 100%. In the Acrobat print dialog, Page Sizing & Handling offers Fit, Actual Size, Shrink Oversize Pages and Custom Scale; only Actual Size prints the board without resizing it. "Fit" shrinks the board to the printable area, so it comes out a few percent small and every drawing is slightly off scale.
+
+Here is the sum. If a plotter keeps 10 mm clear on every side, Fit has to squeeze 594 mm into 574 mm, which is about 97%. A 10 m scale bar at 1:200 should measure 50 mm, and it now measures 48 mm.
 
 On a school plotter, select the A1 paper size or roll in the dialog itself. At a shop, write "A1, actual size, no scaling, [paper]" on the order. When you collect it, measure a scale bar with a ruler before you leave. Our free board templates include true-size scale bars and a 100 mm check line you can copy.
 
