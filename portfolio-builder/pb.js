@@ -153,6 +153,8 @@
       location.href = d.checkout_url;
     } catch (ex) { err("e-pay", ex.message); $("pay").disabled = false; }
   });
+  // Back from Dodo without paying: the browser shows this page as it was left, with the button still off
+  addEventListener("pageshow", (e) => { if (e.persisted) $("pay").disabled = false; });
 
   /* ---------- step 4: progress and downloads ---------- */
   const NAMES = {"portfolio.pdf": ["Portfolio", "screen PDF, for e-mail"], "portfolio-print.pdf": ["Print PDF", "with bleed, for a print shop"],
