@@ -21,23 +21,25 @@ TOOLS = [
     dict(key="board", live=True, tab="AI Board", name="AI Board Generator", path="", color="lime", when="Jury week",
          price="from $6.49", time="5–7 min", out="Your messy drawings in, an A1 board and a matching jury deck out. Still editable.",
          img="student-boards/P-014_deck_014.webp", size=(1200, 849), alt="An A1 presentation board made with the AI Board Generator",
-         next_h="Jury coming up?", next_p="Turn the same drawings into an A1 board and a matching jury deck."),
+         next_h="Jury coming up?", next_p="Turn the same drawings into an A1 board and a matching jury deck.",
+         plans=[("Polish", "6.49", "One A1 board and one jury deck. Your drawings cleaned up and lined up, up to 10 new images made by AI, captions, labels, scale bars and north."),
+                ("Transform", "9.34", "One A1 board and one jury deck. Everything in Polish, with up to 15 new images: hero view, plans and sections redrawn, new diagrams in the same family.")]),
     dict(key="portfolio", live=True, tab="AI Portfolio", name="AI Portfolio Generator", path="portfolio-builder/", color="lilac", when="Applications",
          price="$14.49", time="5–10 min", out="Your project folders in, a print-ready portfolio out, laid out and written up, with a short version to send to firms.",
          img="portfolio-builder/samples/card.webp", size=(1200, 849),
          alt="Four pages from a demo portfolio made with the AI Portfolio Generator: the cover, a project opener with a view inside a library, a floor plan, and a section with an elevation",
          next_h="Put this project in your portfolio", next_p="Add it to the rest of your studio work and get a laid-out book, ready to check and send.",
-         pricing="<tr><td><b>AI Portfolio Generator</b></td><td>US$14.49</td><td>One portfolio of up to 30 pages, A4 landscape: a screen PDF, a print PDF with bleed and a 5-page work sample.</td></tr>"),
+         plans=[("One portfolio", "14.49", "One portfolio of up to 30 pages, A4 landscape: a screen PDF, a print PDF with bleed and a 5-page work sample.")]),
     dict(key="site", live=False, tab="Site analysis", name="AI Site Analysis Generator", path="site-analysis/", color="coral", when="Site visit",
          price="$5.99", time="3 min", out="Any address in, 16 A3 sheets out: sun, shadow, wind, walking and the landmarks around you.",
          img="site-analysis/samples/london-opportunities.webp", size=(1400, 990), alt="A site analysis sheet: opportunities and constraints, South Bank, London",
          next_h="Starting a new site?", next_p="Type the address and get 16 A3 sheets on sun, wind, noise and views.",
-         pricing="<tr><td><b>AI Site Analysis Generator</b></td><td>US$5.99</td><td>One site: 16 A3 sheets as PDF, plus SVG and DXF.</td></tr>"),
+         plans=[("One site", "5.99", "One site: 16 A3 sheets as PDF, plus SVG and DXF.")]),
     dict(key="cad", live=False, tab="Sketch to CAD", name="AI Sketch to CAD", path="sketch-to-cad/", color="sun", when="First plans",
          price="$2.49", time="2 min", out="A phone photo of your hand sketch in, a layered DXF at true scale out, with an A3 sheet and room areas.",
          img="sketch-to-cad/samples/card.webp", size=(1200, 702), alt="A drawing sheet made from a pencil sketch: hatched walls, rooms named with their areas, notes and a title block",
          next_h="Still sketching plans by hand?", next_p="Photograph the sketch and get clean walls, doors and windows in CAD layers.",
-         pricing="<tr><td><b>AI Sketch to CAD</b></td><td>US$2.49</td><td>One plan: a layered DXF at true scale, an A3 sheet and room areas.</td></tr>"),
+         plans=[("One plan", "2.49", "One plan: a layered DXF at true scale, an A3 sheet and room areas.")]),
 ]
 # After finishing with one tool, what helps next (the first live one or two are shown).
 NEXT = {"board": ["portfolio", "site"], "portfolio": ["board", "cad"], "site": ["board", "cad"], "cad": ["board", "site"]}
@@ -50,6 +52,7 @@ GUIDE_CTA = {
                       sub="The AI Portfolio Generator sorts your renders, drawings and CV into projects and lays out a book of up to 30 pages, with a 5-page work sample. US$14.49, one payment. If we can't make it, you get a full refund.",
                       btn="Start · $14.49", small="Pay once · ready in 5–10 minutes"),
 }
+PAPER = "#FCF7EE"   # app.css --paper; the browser's own bar takes this colour on every page
 BY = {t["key"]: t for t in TOOLS}
 LIVE = [t for t in TOOLS if t["live"]]
 
@@ -72,9 +75,10 @@ def links(up, here):
 
 def foot_rows(up):
     a = lambda p, n: f'<a class="link" href="{href(up, p)}">{n}</a>'
-    return ('<p class="row foot-tools"><b>Tools</b> ' + " · ".join(a(t["path"], t["name"]) for t in LIVE) + " · " + a("tools/", "All tools") + "</p>"
-            '<p class="row">' + " · ".join(a(p, n) for p, n in (("guides/", "Guides"), ("pricing/", "Pricing"), ("about/", "About"),
-                                                               ("terms/", "Terms"), ("privacy/", "Privacy"), ("refund/", "Refund policy"))) + "</p>")
+    # no dots between the links: on a phone they wrapped onto a line of their own (26 Dec 2026); the gap does the job
+    return ('<p class="row foot-tools"><b>Tools</b>' + "".join(a(t["path"], t["name"]) for t in LIVE) + a("tools/", "All tools") + "</p>"
+            '<p class="row">' + "".join(a(p, n) for p, n in (("guides/", "Guides"), ("pricing/", "Pricing"), ("about/", "About"),
+                                                             ("terms/", "Terms"), ("privacy/", "Privacy"), ("refund/", "Refund policy"))) + "</p>")
 
 
 def mini(up, t, ref):
@@ -110,6 +114,23 @@ def shelf(up):
         f'      <div class="ts-bd"><h2>{t["name"]}</h2><p>{t["out"]}</p>\n'
         f'        <div class="ts-row"><span class="ts-chip {t["color"]}">{t["price"]}</span><span class="ts-chip">{t["time"]}</span><span class="ts-go">Open <i aria-hidden="true">→</i></span></div></div></a></li>'
         for t in LIVE) + "\n  </ul>"
+
+
+def price_cards(up):
+    """/pricing/: one card per thing you can buy, in the tools' order. Each card says what it is, what it costs, what
+    you get and where to start (owner, 26 Dec 2026: the table became cards with a button). tools/make_llms.py reads the
+    prices from data-plan and data-price here."""
+    out = []
+    for t in LIVE:
+        many = len(t["plans"]) > 1
+        for plan, usd, text in t["plans"]:
+            label = t["name"] + (", " + plan if many else "")
+            out.append(
+                f'<li class="pc c-{t["color"]}" data-plan="{label}" data-price="US${usd}"><p class="pc-tool">{t["name"]}</p>'
+                f'<h2 class="pc-name">{plan}</h2><p class="pc-price"><b>${usd}</b><span>US dollars · pay once</span></p>'
+                f'<p class="pc-get">{text}</p><p class="pc-meta">Ready in {t["time"]}</p>'
+                f'<a class="btn on pc-go" href="{href(up, t["path"])}?ref=pricing">{"Start with " + plan if many else "Start"}<i aria-hidden="true">→</i></a></li>')
+    return '<ul class="pcs">' + "".join(out) + "</ul>"
 
 
 def sub(pat, new, s, what, need=True):
@@ -149,9 +170,15 @@ def page(rel, s, ver):
 
     s = sub(r'<header class="top lnav">.*?</header>', header, s, rel, need=False)
     s = sub(r'(<footer class="lfoot wrap">.*?</p>)\s*<p class="row.*?(?=\s*</footer>)', lambda m: m[1] + foot_rows(up), s, rel, need=False)
+    s = re.sub(r'(<meta name="theme-color" content=")#[0-9A-Fa-f]{6}(")', r"\g<1>" + PAPER + r"\2", s)
+    # ab.js (A/B tests and time-on-page) sits right after analytics.js on every page that counts visits
+    s = re.sub(r'(<script src="((?:\.\./)*)analytics\.js"></script>)(?:\s*<script src="(?:\.\./)*ab\.js[^"]*"></script>)?',
+               lambda m: m[1] + '\n<script src="' + m[2] + "ab.js?v=" + ver["ab.js"] + '"></script>', s)
     s = re.sub(r"app\.css\?v=[0-9a-z]+", "app.css?v=" + ver["app.css"], s)
     s = re.sub(r"(?<!\w)app\.js\?v=[0-9a-z]+", "app.js?v=" + ver["app.js"], s)
     s = re.sub(r"nav\.js(\?v=[0-9a-z]+)?\"", "nav.js?v=" + ver["nav.js"] + '"', s)
+    s = re.sub(r"guides\.css\?v=[0-9a-z]+", "guides.css?v=" + ver["guides/guides.css"], s)
+    s = re.sub(r"tools\.css(\?v=[0-9a-z]+)?\"", "tools.css?v=" + ver["tools/tools.css"] + '"', s)
     if cur:
         s = mark("more", more(up, cur), s, rel, True)
         s = mark("next", next_cards(up, cur), s, rel, True)
@@ -160,7 +187,7 @@ def page(rel, s, ver):
     if rel == "tools/index.html":
         s = mark("shelf", shelf(up), s, rel, True)
     if rel == "pricing/index.html":
-        s = mark("prices", "".join(t["pricing"] for t in LIVE if t.get("pricing")), s, rel, True)
+        s = mark("prices", price_cards(up), s, rel, True)
     if tool:
         c = GUIDE_CTA[tool]
         for end in ("top", "end"):
@@ -178,7 +205,7 @@ def page(rel, s, ver):
 
 def main():
     check = "--check" in sys.argv
-    ver = {f: hashlib.md5((ROOT / f).read_bytes()).hexdigest()[:8] for f in ("app.css", "app.js", "nav.js")}
+    ver = {f: hashlib.md5((ROOT / f).read_bytes()).hexdigest()[:8] for f in ("app.css", "app.js", "nav.js", "ab.js", "guides/guides.css", "tools/tools.css")}
     stale = []
     for p in sorted(ROOT.rglob("*.html")):
         rel = p.relative_to(ROOT).as_posix()

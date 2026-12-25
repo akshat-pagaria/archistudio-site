@@ -1,41 +1,44 @@
 /* The tool shelf (archistudioai.com/tools/), option A picked by the owner on 22 Dec 2026.
-   One big card per tool, two across on a laptop, a row each on a phone. Uses app.css colours, so dark mode works. */
-.ts-hero { padding: 56px 0 8px; text-align: center; }
-.ts-hero .lh1 .huge { max-width: 15ch; margin: 14px auto 18px; }
-.ts-hero .lede { margin: 0 auto; font-size: 21px; max-width: 46ch; }
-.ts-shelf { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px; margin: 44px 0 0; padding: 0; list-style: none; }
-.ts-tool { display: grid; grid-template-rows: auto 1fr; color: var(--ink); text-decoration: none; background: var(--card); border: 2px solid var(--line); border-radius: 20px; box-shadow: 5px 5px 0 var(--shadow); overflow: hidden; transition: transform .15s ease, box-shadow .15s ease; height: 100%; }
-.ts-tool:hover, .ts-tool:focus-visible { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--shadow); }
-.ts-ph { height: 290px; border-bottom: 2px solid var(--line); padding: 28px 34px 0; overflow: hidden; position: relative; }
-.ts-ph img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; border: 2px solid #1B1A17; border-bottom: 0; border-radius: 10px 10px 0 0; box-shadow: 4px 0 0 #1B1A17; background: #fff; }
-.ts-ph.b-lime { background: #CFF25A; } .ts-ph.b-coral { background: #FFD2C6; } .ts-ph.b-sun { background: #FFE89A; } .ts-ph.b-lilac { background: #E4DAFF; }
-.ts-tag { position: absolute; left: 18px; top: 16px; font: 700 14px/1 var(--body); background: #fff; color: #1B1A17; border: 2px solid #1B1A17; border-radius: 999px; padding: 6px 12px; }
+   One big card per tool, two across on a laptop, a row each on a phone. Uses app.css colours.
+   26 Dec 2026, the drafted look: the headline starts on the page line like every other page, each picture sits on its
+   tool's tint (not the full colour), and the small labels are drawing-sheet mono. A card can be pressed, so it keeps its outline. */
+.ts-hero { padding: 56px 0 8px; }
+.ts-hero .lh1 .huge { margin: 0; }
+.ts-hero .lede { margin: 0; font-size: 20px; max-width: 46ch; }
+.ts-shelf { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; margin: 36px 0 0; padding: 0; list-style: none; }
+.ts-tool { display: grid; grid-template-rows: auto 1fr; color: var(--ink); text-decoration: none; background: var(--card); border: 2px solid var(--line); border-radius: 16px; box-shadow: 4px 4px 0 var(--shadow); overflow: hidden; transition: transform .15s ease, box-shadow .15s ease; height: 100%; }
+.ts-tool:hover, .ts-tool:focus-visible { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--shadow); }
+.ts-ph { height: 300px; border-bottom: var(--hair); padding: 44px 40px 0; overflow: hidden; position: relative; }
+.ts-ph img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; border: 1.5px solid #1B1A17; border-bottom: 0; border-radius: 6px 6px 0 0; box-shadow: 4px 0 0 #1B1A17; background: #fff; }
+.ts-ph.b-lime { background: var(--t-lime); } .ts-ph.b-coral { background: var(--t-coral); } .ts-ph.b-sun { background: var(--t-sun); } .ts-ph.b-lilac { background: var(--t-lilac); } .ts-ph.b-sky { background: var(--t-sky); }
+.ts-tag { position: absolute; left: 16px; top: 14px; font: 500 10.5px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; background: #fff; color: #1B1A17; border: 1px solid #1B1A17; border-radius: 5px; padding: 6px 8px; }
 .ts-bd { padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; }
-.ts-bd h2 { font: 800 34px/1.02 var(--display); letter-spacing: -0.02em; margin: 0; }
-.ts-bd p { color: var(--muted); font-size: 18px; margin: 0; }
-.ts-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: auto; padding-top: 6px; }
-.ts-chip { display: inline-flex; align-items: center; border: 2px solid var(--line); border-radius: 999px; padding: 5px 12px; font: 700 14px/1.2 var(--body); background: var(--card); white-space: nowrap; }
-.ts-chip.lime { background: #CFF25A; color: #1B1A17; } .ts-chip.coral { background: #FFD2C6; color: #1B1A17; } .ts-chip.sun { background: #FFE89A; color: #1B1A17; } .ts-chip.lilac { background: #E4DAFF; color: #1B1A17; }
+.ts-bd h2 { font: 800 30px/1.05 var(--display); letter-spacing: -0.02em; margin: 0; }
+.ts-bd p { color: var(--muted); font-size: 17px; line-height: 1.45; margin: 0; max-width: 46ch; }
+.ts-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: auto; padding-top: 14px; border-top: 1px solid var(--rule); }
+.ts-chip { display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; font: 700 14px/1.2 var(--body); background: var(--card); white-space: nowrap; }
+.ts-chip.lime { background: var(--t-lime); } .ts-chip.coral { background: var(--t-coral); } .ts-chip.sun { background: var(--t-sun); } .ts-chip.lilac { background: var(--t-lilac); } .ts-chip.sky { background: var(--t-sky); }
 .ts-go { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; font: 800 18px var(--display); }
-.ts-go i { font-style: normal; width: 40px; height: 40px; border-radius: 12px; border: 2px solid var(--line); display: grid; place-items: center; background: #CFF25A; color: #1B1A17; box-shadow: 2px 2px 0 var(--shadow); }
-.ts-trust { display: flex; justify-content: center; gap: 12px 34px; flex-wrap: wrap; margin: 40px 0 0; padding: 0; list-style: none; color: var(--muted); font-weight: 600; font-size: 17px; }
+.ts-go i { font-style: normal; width: 38px; height: 38px; border-radius: 10px; border: 2px solid var(--line); display: grid; place-items: center; background: #CFF25A; color: #1B1A17; box-shadow: 2px 2px 0 var(--shadow); }
+.ts-trust { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 44px 0 0; padding: 0; list-style: none; color: var(--muted); font-size: 15px; border-top: var(--hair); }
+.ts-trust > li { display: flex; flex-direction: column; gap: 2px; padding: 14px 18px 0 !important; border-left: 1px solid var(--rule); } .ts-trust > li:first-child { padding-left: 0 !important; border-left: 0; }
+.ts-trust b { font: 800 20px/1.15 var(--display); letter-spacing: -0.01em; }
 .ts-trust b { color: var(--ink); }
-.ts-guides { display: flex; align-items: center; gap: 18px; margin: 48px auto 0; max-width: 760px; padding: 18px 22px; border: 2px dashed var(--line); border-radius: 18px; color: var(--ink); text-decoration: none; }
+.ts-guides { display: flex; align-items: center; gap: 18px; margin: 44px 0 0; padding: 18px 0 0; border-top: var(--hair); color: var(--ink); text-decoration: none; }
 .ts-guides b { font: 800 22px var(--display); display: block; color: var(--ink); }
 .ts-guides span { color: var(--muted); }
-.ts-guides em { margin-left: auto; font-style: normal; font-weight: 700; white-space: nowrap; }
+.ts-guides em { margin-left: auto; font-style: normal; font-weight: 700; white-space: nowrap; border-bottom: 2px solid var(--ink); padding-bottom: 2px; }
 @media (max-width: 720px) {
-  .ts-hero { padding: 28px 0 0; text-align: left; }
-  .ts-hero .lh1 .huge { margin: 10px 0 12px; }
-  .ts-hero .lede { margin: 0; font-size: 18px; }
+  .ts-hero { padding: 28px 0 0; }
+  .ts-hero .lede { font-size: 18px; }
   .ts-shelf { grid-template-columns: 1fr; gap: 18px; margin-top: 26px; }
   .ts-tool { grid-template-columns: 116px 1fr; grid-template-rows: auto; }
-  .ts-ph { height: auto; min-height: 150px; padding: 12px 12px 0; border-bottom: 0; border-right: 2px solid var(--line); }
+  .ts-ph { height: auto; min-height: 150px; padding: 14px 12px 0; border-bottom: 0; border-right: var(--hair); }
   .ts-tag, .ts-go { display: none; }
   .ts-bd { padding: 14px; gap: 6px; }
   .ts-bd h2 { font-size: 24px; }
   .ts-bd p { font-size: 15.5px; line-height: 1.38; }
-  .ts-trust { justify-content: flex-start; font-size: 15px; gap: 8px 18px; margin-top: 26px; }
+  .ts-trust { font-size: 13px; margin-top: 28px; } .ts-trust > li { padding: 12px 10px 0 !important; } .ts-trust b { font-size: 16px; }
   .ts-guides { flex-wrap: wrap; gap: 6px; margin-top: 30px; }
   .ts-guides em { margin-left: 0; }
 }
@@ -44,4 +47,5 @@
 .land .ts-main.wrap { padding-top: 0; }
 .ts-shelf, .ts-trust { padding-left: 0 !important; margin-left: 0 !important; margin-right: 0 !important; }
 .ts-shelf > li, .ts-trust > li { margin: 0; padding: 0; }
-.land .ts-hero.wrap { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.land .ts-hero.wrap { padding-top: 52px; }
+@media (max-width: 720px) { .land .ts-hero.wrap { padding-top: 30px; } }

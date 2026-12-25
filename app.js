@@ -1697,7 +1697,7 @@
   /* the upload panel's own version: a cover that appears over the whole files panel while files are dragged or chosen */
   const DZMSG = '<div class="dzmsg" aria-hidden="true">' + DROPICO + '<b>Drop your sheets anywhere here</b><span>PNG, JPG, WebP or PDF</span></div>';
   const heroDrop = () => '<div class="hdwrap" id="hdwrap"><div class="hdrop" id="hdrop" data-act="hpick" role="button" tabindex="0" aria-label="Choose or drop your drawings to start' + (PAYWALL ? '' : ' a free preview') + '">' + DROPICO +
-    '<div class="hdt"><b><span class="hd-a">Drop your sheets here</span><span class="hd-b" aria-hidden="true">Drop your sheets anywhere here</span></b><span class="hd-sub"><u>or choose files</u> · ' + (PAYWALL ? 'pay once, from ' + FROM : 'PDF, JPG, PNG · free, no login') + '</span></div>' +
+    '<div class="hdt"><b><span class="hd-a">Drop your sheets here</span><span class="hd-b" aria-hidden="true">Drop your sheets anywhere here</span></b><span class="hd-sub"><u>or choose files</u> · ' + (PAYWALL ? (HERO_B ? 'pay once, from ' + FROM : 'PDF, JPG, PNG or WebP') : 'PDF, JPG, PNG · free, no login') + '</span></div>' +
     '<input id="hadd" type="file" multiple accept="image/png,image/jpeg,image/webp,application/pdf,.pdf,.png,.jpg,.jpeg,.webp" hidden></div></div>';
   /* "What you download" (owner, 7 Nov 2026: "this is the main deliverable", seen right away): one tile per file,
      each saying what it holds and which apps open it. File-type icons, not app logos: Microsoft and Adobe don't
@@ -1709,6 +1709,12 @@
     ['IDML', '#E4DAFF', 'InDesign', 'A1 board, every frame editable']];
   const outsStrip = () => '<section class="wrap louts" aria-labelledby="louts-h"><h2 class="kicker" id="louts-h">What you download</h2><ul class="outs">' +
     OUTS.map(([f, c, t, d]) => '<li>' + DOCICO(f, c) + '<div><b>' + t + '</b><span>' + d + '</span></div></li>').join('') + '</ul></section>';
+  /* Three facts under the upload box (owner, 26 Dec 2026, the drafted look): price, time and what comes out, on one ruled
+     line like a drawing's title block. Every tool page has the same three, in the same place. */
+  /* A/B test 'hero-facts' (ab.js): version B has no facts line and keeps the price in the upload box's small text, as before. */
+  const HERO_B = !!(window.AB && window.AB.is && window.AB.is('hero-facts', 'B'));
+  const HFACTS = '<ul class="hfacts" aria-label="In short"><li><small>Price</small><b>from ' + FROM + '</b><span>pay once</span></li>' +
+    '<li><small>Time</small><b>5–7 min</b><span>to make</span></li><li><small>You get</small><b>Board + deck</b><span>A1, still editable</span></li></ul>';
   /* files dropped or chosen in the hero go straight onto the upload screen */
   function heroFiles(list) {
     if (!list || !list.length) return;
@@ -1910,8 +1916,8 @@
       /* one H1 that names the product for search (owner, 29 Oct 2026): the small line plus the big headline, same look */
       '<h1 class="lh1"><span class="kicker">AI architecture presentation generator · for students and studios<span class="sr">: </span></span><span class="huge">Messy drawings. <span class="hl">Jury-ready board.</span></span></h1>' +
       '<p class="lede">Upload your plans, sections and sketches. Get an A1 board and a matching jury deck, written and laid out, still editable.</p>' +
-      heroDrop() + savedJobRow() + '</div>' +
-      heroArt() + '</section>' + studentProof('landing') + outsStrip() +
+      heroDrop() + savedJobRow() + HFACTS + '</div>' +
+      '<div class="hpanel c-lime">' + heroArt() + '</div></section>' + studentProof('landing') + outsStrip() +
       '<section class="wrap" id="how"><h2 class="kicker">How it works</h2><p class="big hd">' + (PAYWALL ? 'Four steps. Pay once, from ' + FROM + '.' : 'Four steps. The first three are free.') + '</p><div class="lsteps">' +
       steps.map((t, i) => '<div class="lstep card"><span class="lnum">' + (i + 1) + '</span><svg viewBox="0 0 24 24" aria-hidden="true">' + sico[t[2]] + '</svg><h3 class="h3">' + t[0] + '</h3><p>' + t[1] + '</p></div>').join('') + '</div></section>' +
       watch() + (PAYWALL ? seeFirst() : previewShow()) +

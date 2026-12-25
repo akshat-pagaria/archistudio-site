@@ -55,7 +55,8 @@ def guides():
 
 def prices():
     h = read('pricing/index.html')
-    return dict(re.findall(r'<td><b>(?:AI Board Generator, )?(Polish|Transform)</b></td><td>(US\$[0-9.]+)</td>', h))
+    # the price cards are written by tools/site_nav.py (price_cards): data-plan and data-price on each card
+    return dict(re.findall(r'data-plan="AI Board Generator, (Polish|Transform)" data-price="(US\$[0-9.]+)"', h))
 
 
 TOOL_TEXT = {
