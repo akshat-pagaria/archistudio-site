@@ -26,7 +26,8 @@
 @media (max-width: 899px) { .pb-hero { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 480px) { .pb-desk figcaption { font-size: 12px; padding: 5px 11px; white-space: nowrap; } }
 @media (max-width: 560px) { .pb-book { grid-template-columns: 1fr 1fr; } .pb-book img { grid-column: 1 / -1; grid-row: 1; } .pb-turn { width: 100%; } .pb-strip button { width: 104px; } }
-.pb-chips { list-style: none; padding: 0; margin: 18px 0; display: flex; flex-wrap: wrap; gap: 10px; }
+/* four facts as a tidy two-by-two block: the boxes in a column share one width */
+.pb-chips { list-style: none; padding: 0; margin: 18px 0; display: grid; grid-template-columns: repeat(2, minmax(0, max-content)); gap: 10px; width: fit-content; max-width: 100%; }
 .pb-chips li { color: #1B1A17; border: 2px solid var(--ink, #1B1A17); border-radius: 12px; padding: 8px 14px; background: #fff; display: flex; flex-direction: column; min-width: 92px; }
 .pb-chips li.price { background: #CFF25A; }
 .pb-chips b { font: 800 22px var(--display, "Bricolage Grotesque", sans-serif); }

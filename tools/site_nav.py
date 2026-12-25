@@ -18,11 +18,11 @@ ROOT = Path(__file__).resolve().parent.parent
 # Names (owner, 24 Dec 2026): "AI <what it makes> Generator". Tabs keep the short word so four fit on a phone.
 # Most used first: the order of the tabs, the footer and the shelf.
 TOOLS = [
-    dict(key="board", live=True, tab="Board", name="AI Board Generator", path="", color="lime", when="Jury week",
+    dict(key="board", live=True, tab="AI Board", name="AI Board Generator", path="", color="lime", when="Jury week",
          price="from $6.49", time="5–7 min", out="Your messy drawings in, an A1 board and a matching jury deck out. Still editable.",
          img="student-boards/P-014_deck_014.webp", size=(1200, 849), alt="An A1 presentation board made with the AI Board Generator",
          next_h="Jury coming up?", next_p="Turn the same drawings into an A1 board and a matching jury deck."),
-    dict(key="portfolio", live=True, tab="Portfolio", name="AI Portfolio Generator", path="portfolio-builder/", color="lilac", when="Applications",
+    dict(key="portfolio", live=True, tab="AI Portfolio", name="AI Portfolio Generator", path="portfolio-builder/", color="lilac", when="Applications",
          price="$14.49", time="5–10 min", out="Your project folders in, a print-ready portfolio out, laid out and written up, with a short version to send to firms.",
          img="portfolio-builder/samples/card.webp", size=(1200, 849),
          alt="Four pages from a demo portfolio made with the AI Portfolio Generator: the cover, a project opener with a view inside a library, a floor plan, and a section with an elevation",
@@ -60,7 +60,7 @@ def href(up, path):
 
 def tabs(up, cur):
     return '<nav class="tabs" aria-label="Tools">' + "".join(
-        f'<a class="tab c-{t["color"]}" href="{href(up, t["path"])}"' + (' aria-current="page"' if t["key"] == cur else "") + f'>{t["tab"]}</a>'
+        f'<a class="tab c-{t["color"]}" href="{href(up, t["path"])}"' + (' aria-current="page"' if t["key"] == cur else "") + f'><span class="tab-l">{t["name"]}</span><span class="tab-s">{t["tab"]}</span></a>'
         for t in LIVE) + "</nav>"
 
 

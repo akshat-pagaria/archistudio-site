@@ -1120,6 +1120,8 @@ body[data-screen="upload"] .btn.primary::after, body[data-screen="q"] .btn.prima
   font: 700 16px/1 var(--body); color: var(--ink); text-decoration: none; white-space: nowrap; align-self: flex-end; transition: background .12s, min-height .12s; }
 .tab:hover { background: var(--tc); color: #1B1A17; min-height: 44px; }
 .tab[aria-current] { min-height: 48px; background: var(--tc); color: #1B1A17; border-bottom-color: var(--tc); font-family: var(--display); font-weight: 800; font-size: 17px; }
+/* the full name where there is room, the short one on phones */
+.tab-s { display: none; }
 .c-lime { --tc: #CFF25A; } .c-lilac { --tc: #E4DAFF; } .c-coral { --tc: #FFD2C6; } .c-sun { --tc: #FFE89A; }
 .lnav .llinks a[aria-current] { border-bottom-color: var(--coral); }
 .nav-exit { display: none; }
@@ -1131,6 +1133,7 @@ body[data-screen="upload"] .btn.primary::after, body[data-screen="q"] .btn.prima
 }
 @media (max-width: 640px) {
   .tab { flex: 1 1 auto; padding: 0 6px; font-size: 15px; }
+  .tab-l { display: none; } .tab-s { display: inline; }
   .tab[aria-current] { font-size: 15.5px; }
 }
 @media (max-width: 410px) {
