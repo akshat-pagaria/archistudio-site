@@ -102,6 +102,23 @@
     }
    },
    "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/51632451045"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "value",
+   "topic_key": "guide:architecture-jury-questions-and-answers",
+   "title": "What to say when you don't know a juror's answer",
+   "hook": "Juror asks. You don't know. *Say this, don't bluff.*",
+   "slides": 9,
+   "platforms": {
+    "x": {
+     "made": "browser",
+     "images": 4,
+     "ai_images": false,
+     "run_id": "51820251042"
+    }
+   },
+   "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/51820251042"
   }
  ]
 }
