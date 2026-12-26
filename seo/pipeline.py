@@ -65,6 +65,7 @@ TODAY = dt.date.today().isoformat()
 WRITER_MODEL = os.environ.get("SEO_WRITER_MODEL", "opus")
 REVIEW_MODEL = os.environ.get("SEO_REVIEW_MODEL", "sonnet")
 MAX_TRIES = 4
+MAX_LINKS = 3             # links to other sites; a topic in seo/topics.json can ask for more with "max_links"
 MAX_TOPICS = 3            # today's query + two spares
 LAST_START_MINUTES = 70   # no new topic after this many minutes, so the run ends inside the workflow's time limit
 MIN_FACTS = 4             # facts the editor must verify itself before a guide can pass
@@ -301,8 +302,9 @@ def plan_new(topics: dict, gsc: list[dict], short: list[dict]) -> list[dict]:
         while (GUIDES / slug).exists() or slug in taken:
             slug = (slug[:54] + "-guide").strip("-") if not slug.endswith("-guide") else slug + "-2"
         taken.add(slug)
-        notes = next((t.get("notes") for t in topics["items"] if t["query"] == c["query"]), None)
-        if notes:
+        topic = next((t for t in topics["items"] if t["query"] == c["query"]), {})
+        c["max_links"] = topic.get("max_links", MAX_LINKS)
+        if notes := topic.get("notes"):
             c["angle"] = f"{c.get('angle') or ''} Notes from the research (check each before using it): {notes}".strip()
         c.update({"mode": "new", "slug": slug, "angle": c.get("angle") or "",
                   "group": c.get("group") if c.get("group") in GROUPS else "Drawings"})
@@ -626,8 +628,8 @@ def draft_checks(choice: dict, meta: dict, frag: str, original_page: str = "") -
         if tgt is not None and not tgt.exists():
             probs.append(f"link {h} doesn't resolve to a page on the site")
     external = [h for h in hrefs if h.startswith("http") and HOST not in h]
-    if len(external) > 3 and choice.get("mode") != "refresh":
-        probs.append("use at most 3 external links")
+    if len(external) > (most := choice.get("max_links", MAX_LINKS)) and choice.get("mode") != "refresh":
+        probs.append(f"use at most {most} external links")
     for h in external:
         try:
             http_get(h, timeout=15)
@@ -960,6 +962,7 @@ def write_guide(choice: dict) -> tuple[list[str], dict, dict[str, str], str]:
                      "these instructions win.")
     prompt = (SEO / "prompts" / "write.md").read_text(encoding="utf-8").format(
         query=choice["query"], cluster=choice["cluster"], angle=choice["angle"], slug=slug, group=choice["group"],
+        max_links=choice.get("max_links", MAX_LINKS),
         related=", ".join(f"../{s}/" for s in choice["related"]), today=TODAY, mode_note=mode_note)
 
     problems: list[str] = []

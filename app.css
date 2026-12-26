@@ -1140,6 +1140,8 @@ body[data-screen="upload"] .btn.primary::after, body[data-screen="q"] .btn.prima
 .lnav .fga-share { margin-left: 10px; min-height: 38px; box-shadow: none; border-width: 1px; }
 .nav-exit { display: none; }
 @media (max-width: 1599px) { .tabs:has(> :nth-child(3)) .tab-l { display: none; } .tabs:has(> :nth-child(3)) .tab-s { display: inline; } }
+/* four tools never fit the page line with their full names, at any width */
+.tabs:has(> :nth-child(4)) .tab-l { display: none; } .tabs:has(> :nth-child(4)) .tab-s { display: inline; }
 .lnav .logo, .lnav .llinks, .lnav .btn { flex: none; white-space: nowrap; }
 @media (max-width: 1080px) {
   /* two rows: the first scrolls away, the tool cells stay in reach and scroll sideways when there are many */
@@ -1154,6 +1156,15 @@ body[data-screen="upload"] .btn.primary::after, body[data-screen="q"] .btn.prima
 @media (max-width: 640px) {
   .tab { padding: 0 14px; font-size: 14.5px; gap: 7px; }
   .tab-l { display: none; } .tab-s { display: inline; }
+  /* three tools: one row of equal cells, without the numbers. Four: a two-by-two block, so no tool hides off the screen's
+     edge (owner, 25 Dec 2026: boxes in a group sit as an aligned block, never one left over); it no longer follows the scroll. */
+  .tabs:has(> :nth-child(3)) .tab { flex: 1 1 0; min-width: 0; padding: 0 6px; font-size: 13.5px; }
+  .tabs:has(> :nth-child(3)):not(:has(> :nth-child(4))) .tab::before { content: none; }
+  .tabs:has(> :nth-child(4)) { display: grid; grid-template-columns: 1fr 1fr; overflow: visible; }
+  .tabs:has(> :nth-child(4)) .tab { justify-content: flex-start; min-height: 40px; padding: 0 var(--edge); font-size: 14.5px; }
+  .tabs:has(> :nth-child(4)) .tab:nth-child(even) { border-right: 0; padding-left: 14px; }
+  .tabs:has(> :nth-child(4)) .tab:nth-child(n+3) { border-top: var(--hair); }
+  .lnav:has(.tabs > :nth-child(4)) { position: static; }
 }
 /* working: only the form, the logo and one way out */
 .at-work .tabs, .at-work .llinks, .at-work [data-nav="start"], .at-work .fga-share, .at-work .lfoot, .at-work main > section:not(#make) { display: none !important; }
