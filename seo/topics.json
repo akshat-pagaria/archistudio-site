@@ -9,7 +9,23 @@
    "next": 1,
    "source": "research",
    "added": "2026-12-24",
-   "notes": "For applicants to a first architecture degree, many with no architecture work yet; our other portfolio guide covers master's and jobs, so link to it rather than repeat it. Say what tutors want to see (observational drawing, models, photography, process) and give a page-by-page example. Dates seen on 24 Dec 2026: UCAS equal consideration 13 January 2027 (ucas.com dates page); Cornell B.Arch regular decision 2 January (aap.cornell.edu/admissions/undergraduate/architecture). Give only dates opened on the school's own page, name the year, and tell readers to check their school. Cover the UK, US and Canada."
+   "notes": "For applicants to a first architecture degree, many with no architecture work yet; our other portfolio guide covers master's and jobs, so link to it rather than repeat it. Say what tutors want to see (observational drawing, models, photography, process) and give a page-by-page example. Dates seen on 24 Dec 2026: UCAS equal consideration 13 January 2027 (ucas.com dates page); Cornell B.Arch regular decision 2 January (aap.cornell.edu/admissions/undergraduate/architecture). Give only dates opened on the school's own page, name the year, and tell readers to check their school. Cover the UK, US and Canada.",
+   "competition": 22,
+   "checked": "2026-12-26",
+   "serp": [
+    "https://newschoolarch.edu/how-to-apply/portfolio-requirements/",
+    "https://newschoolarch.edu/?p=5933",
+    "https://www.sheffield.ac.uk/architecture-landscape/undergraduate/apply/portfolio",
+    "https://www.aru.ac.uk/science-and-engineering/engineering-and-the-built-environment/school-of-architecture-and-planning/portfolio-preparation",
+    "https://soa.syr.edu/admissions/undergraduate/application-process/portfolio/",
+    "https://newschoolarch.edu/?p=1844",
+    "https://www.anglia.ac.uk/science-and-engineering/engineering-and-the-built-environment/school-of-architecture-and-planning/portfolio-preparation",
+    "https://sheffield.ac.uk/architecture/undergraduate/how-apply/portfolio-submission-guidance",
+    "https://sheffield.ac.uk/architecture-landscape/undergraduate/apply/portfolio/architecture",
+    "https://www.liverpool.ac.uk/architecture/study-with-us/undergraduate/portfolio/"
+   ],
+   "failed": 1,
+   "note": "failed checks: School rules are mostly unsourced. In the article only Cornell and Toronto Metropolitan link to their own pages. Sheffield, Liverpool, Salford, Syracuse, UMass Amherst, Carleton, Waterloo and UTS in t"
   },
   {
    "query": "what to do with site analysis before massing",
@@ -19,7 +35,21 @@
    "next": 2,
    "source": "research",
    "added": "2026-12-24",
-   "notes": "Students keep asking how findings turn into a design move. One worked example from finding to massing decision, step by step. Our site analysis guide covers doing and presenting the analysis: link to it, don't repeat it."
+   "notes": "Students keep asking how findings turn into a design move. One worked example from finding to massing decision, step by step. Our site analysis guide covers doing and presenting the analysis: link to it, don't repeat it.",
+   "competition": 17,
+   "checked": "2026-12-26",
+   "serp": [
+    "https://Www.Wikipedia.org/wiki/Site_analysis",
+    "https://cdn11.bigcommerce.com/s-die3xeedyr/content/Architect/Course_PDF/Influences_on_Site_Design.pdf",
+    "https://www.mastt.com/guide/site-analysis",
+    "https://www.slideshare.net/OhoudKamal1/edwardtwhite-site-analysispdf",
+    "https://sketchup.trimble.com/blog/fr-FR/article/4-essential-elements-of-site-analysis",
+    "https://www.archdaily.com/989059/4-essential-elements-of-site-analysis/{{url}}",
+    "https://issuu.com/zoranrao6009/docs/year_2_sem_2_portfolio/s/24413367",
+    "https://monograph.com/blog/guide-to-site-analysis",
+    "https://sketchup.trimble.com/zh-cn/blog/article/4-essential-elements-of-site-analysis",
+    "https://techniques-ingenieur.fr/en/resources/article/ti264/building-with-the-site-tba1426/v1/layout-and-massing-3"
+   ]
   },
   {
    "query": "how to recover after a bad architecture crit",
@@ -29,7 +59,21 @@
    "next": 3,
    "source": "research",
    "added": "2026-12-24",
-   "notes": "The most repeated, emotional question on student forums. A calm plan for the next hour, day and week: write down what was said, sort it, choose what to act on, book the tutor. Use both words, crit and jury. No invented stories. Mention school support services plainly for anyone struggling."
+   "notes": "The most repeated, emotional question on student forums. A calm plan for the next hour, day and week: write down what was said, sort it, choose what to act on, book the tutor. Use both words, crit and jury. No invented stories. Mention school support services plainly for anyone struggling.",
+   "competition": 3,
+   "checked": "2026-12-26",
+   "serp": [
+    "https://architizer.com/blog/practice/details/crunch-time-7-tips-to-help-you-nail-your-final-project-review/",
+    "https://dzone.com/articles/on-architects-architecture-and-failures",
+    "https://architizer.com/blog/?p=13366",
+    "https://www.infoq.com/articles/architectural-retrospectives",
+    "https://www.softwareseni.com/architecture-decision-case-studies-and-recovery-strategies",
+    "https://www.inkl.com/news/advice-for-student-architects-how-to-survive-the-crit",
+    "https://www.plushcap.com/content/multiplayer/blog/multiplayer-how-to-recover-your-architecture-after-drift-and-erosion",
+    "https://app.podcastguru.io/podcast/703046563/episode/088-are-mentor-course-correcting-after-failure-3cc6f1791c08333ce992926e9aa9f837",
+    "https://www.teamblind.com/post/change-of-architectural-design-gtkerlpq",
+    "https://dzone.com/articles/5-signs-youve-built-a-secretly-bad-architecture?edition=952908"
+   ]
   },
   {
    "query": "site analysis sheet architecture",
@@ -56,7 +100,7 @@
   {
    "query": "convert hand drawn floor plan to cad",
    "cluster": "software-ai",
-   "status": "pending",
+   "status": "skipped",
    "priority": 3,
    "source": "autocomplete",
    "added": "2026-12-24",
@@ -73,7 +117,8 @@
     "https://www-live.dfki.de/fileadmin/user_upload/import/5675_4520a864.pdf",
     "https://www.proquest.com/docview/1965590133",
     "https://fiverr.com/azm_artstyle/redraw-hand-sketch-into-autocad-floor-plan"
-   ]
+   ],
+   "note": "planner: Searchers want a conversion tool or a paid drafting service to do the job for them."
   },
   {
    "query": "architecture student portfolio examples",
@@ -166,7 +211,7 @@
   {
    "query": "ai architecture presentation board generator",
    "cluster": "software-ai",
-   "status": "pending",
+   "status": "skipped",
    "priority": 3,
    "source": "research",
    "added": "2026-12-18",
@@ -183,7 +228,8 @@
     "https://www.archdaily.com/catalog/us/products/37234/how-to-create-architectural-presentation-boards-lumion",
     "https://miro.com/presentations/slides-architecture-firms/",
     "https://miro.com/presentations/"
-   ]
+   ],
+   "note": "planner: Searchers want a tool to use, not a written guide."
   },
   {
    "query": "sun path diagram architecture",
@@ -430,7 +476,7 @@
   {
    "query": "architecture entourage people",
    "cluster": "drawings",
-   "status": "pending",
+   "status": "skipped",
    "priority": 3,
    "source": "autocomplete",
    "added": "2026-12-24",
@@ -447,7 +493,8 @@
     "https://www.mak.at/en/program/exhibitions/entourage",
     "https://www.archdaily.com/page/2549",
     "https://wikipedia.com/wiki/Architecture"
-   ]
+   ],
+   "note": "planner: Searchers mainly want cut-out or vector people files to download, which a written guide can't give them."
   },
   {
    "query": "architecture competition board layout",
@@ -651,7 +698,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 19,
+   "checked": "2026-12-26",
+   "serp": [
+    "https://blog.hubspot.com/marketing/hero-image?authuser=2",
+    "https://blog.hubspot.com/marketing/hero-image?afsrc=1",
+    "https://www.canva.com/learn/hero-images/",
+    "https://blog.hubspot.com/marketing/hero-image",
+    "https://quillbot.com/blog/?p=85836",
+    "https://www.sitepoint.com/create-perfect-hero-image-portfolio-site/",
+    "https://tympanus.net/codrops/2022/11/15/how-to-design-the-ideal-hero-image-for-your-online-portfolio/",
+    "https://www.builder.io/c/docs/create-a-hero",
+    "https://mailchimp.com/de/resources/website-hero-image/",
+    "https://creativemarket.com/blog/design-hero-image-scene-creators"
+   ]
   },
   {
    "query": "how much text on an architecture presentation board",
@@ -659,7 +720,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 11,
+   "checked": "2026-12-26",
+   "serp": [
+    "https://www.slideshare.net/NYCCTfab/presentation-board-layout",
+    "https://openlab.citytech.cuny.edu/arch1191fall2013/files/2012/03/Page-Layout-Lecture-and-Samples.pdf",
+    "https://openasset.com/blog/best-architecture-presentation-board-ideas/",
+    "https://www.slideshare.net/slideshow/presentation-board-layout/48490394",
+    "https://medium.com/dpro/architecture-presentation-board-layout-techniques-in-photoshop-df500bf2ce01",
+    "https://issuu.com/haandmad/docs/architecture_presentation_board_tips",
+    "https://www.archdaily.com/1113735/competition-board-layout-dos-and-donts",
+    "https://illustrarch.com/articles/architectural-presentation/14026-successful-architectural-presentation-boards-2.html",
+    "https://illustrarch.com/bio/go/134149/bb3a572070321/?i=3&lang=en",
+    "https://visualizingarchitecture.com/?p=863"
+   ]
   },
   {
    "query": "architecture project title ideas for boards",
@@ -667,7 +742,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 6,
+   "checked": "2026-12-26",
+   "serp": [
+    "https://openasset.com/?p=15825",
+    "https://openasset.com/blog/best-architecture-presentation-board-ideas/",
+    "https://www.e-architect.com/articles/important-architecture-presentation-board-tips",
+    "https://www.archdaily.com/projects/page/319?toWww=1",
+    "https://www.archdaily.com/projects/page/14?text=%3C",
+    "https://www.archdaily.com/page/892?f=selected",
+    "https://forums.welltrainedmind.com/topic/514788-help-me-with-a-name",
+    "https://www.archdaily.com/selected-projects/page/85?sa=u",
+    "https://www.archdaily.com/projects/page/314?text=1",
+    "https://www.archdaily.com/projects/page/288"
+   ]
   },
   {
    "query": "how to print an a1 architecture sheet",
@@ -685,7 +774,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 46,
+   "checked": "2026-12-26",
+   "serp": [
+    "https://openasset.com/blog/best-architecture-presentation-board-ideas/",
+    "https://www.slideshare.net/NYCCTfab/presentation-board-layout",
+    "https://www.slideshare.net/slideshow/presentation-board-layout/48490394",
+    "https://illustrarch.com/bio/go/134149/bb3a572070321/?i=3&lang=en",
+    "https://illustrarch.com/articles/11097-successful-architectural-presentation-boards.html",
+    "https://miro.com/presentations/slides-architecture-firms/",
+    "https://www.alibaba.com/product-insights/digital-presentation-boards.html",
+    "https://wonderslide.com/blog/?p=1010",
+    "https://illustrarch.com/articles/architectural-presentation/11097-successful-architectural-presentation-boards.html",
+    "https://slidemodel.com/architecture-project-presentation/"
+   ]
   },
   {
    "query": "landscape vs portrait architecture presentation board",
@@ -693,7 +796,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 17,
+   "checked": "2026-12-26",
+   "serp": [
+    "https://openasset.com/blog/best-architecture-presentation-board-ideas/",
+    "https://openasset.com/?p=15825",
+    "https://www.e-architect.com/articles/important-architecture-presentation-board-tips",
+    "https://illustrarch.com/?p=11097",
+    "https://www.ionos.com/digitalguide/online-marketing/online-sales/powerpoint-portrait-view.md",
+    "https://support.microsoft.com/en-US/PowerPoint/can-i-use-portrait-and-landscape-slide-orientation-in-the-same-presentation",
+    "https://fcit.usf.edu/matrix/?p=12859",
+    "https://www.scribd.com/document/686605287/BOARD-PRESENTATION",
+    "https://illustrarch.com/articles/architectural-presentation/11097-successful-architectural-presentation-boards.html",
+    "https://openlab.citytech.cuny.edu/arch1191fall2013/files/2012/03/Page-Layout-Lecture-and-Samples.pdf"
+   ]
   },
   {
    "query": "how to show design process on an architecture board",
@@ -1012,10 +1129,26 @@
   {
    "query": "how to present at a desk crit or pin-up",
    "cluster": "juries-thesis",
-   "status": "pending",
+   "status": "done",
    "priority": 3,
    "source": "fga-weekly-guides",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 0,
+   "checked": "2026-12-26",
+   "serp": [
+    "https://illustrarch.com/?p=111187",
+    "https://illustrarch.com/articles/architectural-presentation/111187-architecture-crit-presentation.html",
+    "https://www.archinect.com/features/article/150145350/the-architecture-student-s-presentation-roadmap",
+    "https://medium.com/bleacher-report-design/part-2-presenting-your-work-42527be7cfb4",
+    "https://insidesamfox.wustl.edu/?p=405",
+    "https://medium.com/getty-images-design/8-tips-for-presenting-designs-in-a-crit-f41c1253fc20",
+    "https://medium.com/bleacher-report-design/part-1-introduction-2282140ddf0b",
+    "https://www.coroflot.com/blog/58925/Nine-Tips-For-Giving-a-Presentation-That-Kills",
+    "https://medium.com/ux-power-tools/how-to-present-design-work-to-your-design-team-a9920fa2af6e",
+    "https://dhum73000.commons.gc.cuny.edu/wp-content/blogs.dir/7819/files/2019/08/pinups_D73000.pdf"
+   ],
+   "slug": "how-to-present-at-a-desk-crit-or-pin-up",
+   "published": "2026-12-26"
   },
   {
    "query": "online architecture jury presentation tips",
@@ -1529,7 +1662,21 @@
    "status": "pending",
    "priority": 3,
    "source": "fga-weekly-guides",
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "competition": 18,
+   "checked": "2026-12-26",
+   "serp": [
+    "https://www.safaribooksonline.com/library/view/the-process-of/9780321617484/",
+    "https://s3.amazonaws.com/samples.leanpub.com/practical-software-architecture-sample.pdf",
+    "https://informit.com/store/process-of-software-architecting-9780321357489",
+    "https://s3.amazonaws.com/samples.leanpub.com/practical-software-architecture-sample.epub",
+    "https://www.oreilly.com/library/view/the-process-of/9780321617484/pr03.html",
+    "https://www.informit.com/store/process-of-software-architecting-9780321617453",
+    "https://www.informit.com/store/process-of-software-architecting-rough-cuts-9780321617477",
+    "https://www.oreilly.com/library/view/software-systems-architecture/9780132906135/ch13.html",
+    "https://www.oreilly.com/library/view/the-process-of/9780321617484/pr01.html",
+    "https://oreilly.com/library/view/designing-software-architectures/9780134390857/ch03.xhtml"
+   ]
   },
   {
    "query": "how to write an architecture cv for an internship",
@@ -1546,6 +1693,206 @@
    "priority": 2,
    "source": "fga-weekly-guides",
    "added": "2026-12-24"
+  },
+  {
+   "query": "interior design presentation board examples",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "interior design presentation board layout",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "interior design presentation board ideas",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "interior design presentation board canva",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "landscape architecture presentation board layout",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "landscape design presentation board",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "landscape architecture presentation poster",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "urban planning presentation board",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "architecture jury presentation",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "architecture jury sheets",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "architecture jury panel",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "architecture jury outfit",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "architecture jury meaning",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "architecture jury poster",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "architecture jury board",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "architecture jury room",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "architecture final review boards",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "architecture final review poster",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "uva architecture final reviews",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "ub architecture final review",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "final architecture trilogy review",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "final architecture series review",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "architecture review example",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "architecture thesis sheets behance",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
+  },
+  {
+   "query": "architecture thesis sheets presentation",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-26"
   }
  ],
  "refreshed": {}

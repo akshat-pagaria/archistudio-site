@@ -913,7 +913,7 @@ Put yourself on the other side of the table. The jurors have probably seen many 
 
 What they are looking for is simple to state and hard to fake: a clear intention, drawings that prove it, and a student who can think on their feet when the scheme is questioned. They are not looking for every iteration you made, and they are not counting hours.
 
-It may not be an exam at all. MIT's architecture department says a review is not an academic evaluation of the project, and encourages students to ask for clarification and examples. Other schools do use it to assess work, so ask how yours is marked.
+It may not be an exam at all. MIT's architecture department says a review is not an academic evaluation of the project, and encourages students to ask for clarification and examples. Other schools do use it to assess work, so ask how yours is marked. For an informal session with unfinished work, see how to present at a desk crit or pin-up.
 
 ## Open with the idea, in one or two sentences
 
@@ -2047,7 +2047,7 @@ Next, choose the drawings that show the idea fastest. Our concept diagram guide 
 - It shows in plan and section, not only in an elevation or a render.
 - Someone else can say it back. Show a classmate one sketch and ask what the idea is.
 
-It isn’t working if you need a paragraph to explain it, or if you started from a shape and found the reason afterwards. Make it simpler, or go back to one of your other two options. Changing concept hurts more the later you leave it.
+It isn’t working if you need a paragraph to explain it, or if you started from a shape and found the reason afterwards. Make it simpler, or go back to one of your other two options. Changing concept hurts more the later you leave it. If you can't choose, take two options to your tutor: our desk crit and pin-up scripts show how to ask.
 
 ## Explain it at the jury
 
@@ -3123,6 +3123,200 @@ Usually black, white and grey read best. If you use colour, use one accent with 
 
 ---
 
+Source: https://archistudioai.com/guides/how-to-present-at-a-desk-crit-or-pin-up/
+Updated: 2026-12-26
+
+# How to present at a desk crit or pin-up: two short scripts for unfinished work
+
+To present at a desk crit or pin-up, put out the few drawings that show one open decision, say what has changed, and ask one specific question about it. At a desk crit, reach the question within about a minute, then draw with your tutor. At a pin-up, explain the project in a sentence first, because some of the group may never have seen it.
+
+By Archi Studio · How we make our guides · Updated 26 December 2026
+
+## What is the difference between a desk crit and a pin-up?
+
+A desk crit is a working conversation with your tutor over your drawings; a pin-up puts work on the wall for a group to discuss. The University of Michigan describes them in much the same way.
+
+How the two sessions usually differ
+
+| | Desk crit | Pin-up
+
+| Who is there | Your tutor and you | Tutor, classmates, sometimes guests
+
+| What they know | Probably the last version | For some, nothing yet
+
+| Where the work is | Flat, at arm's length | On a wall, a few steps away
+
+| Your job | Get one decision moving | Make the project readable, then ask
+
+Names and formats vary: in the UK, a one-to-one session is often called a tutorial. Ask how long you will get and whether it is marked.
+
+## What should you put out when the work is unfinished?
+
+Put out the drawings that show one open question, and keep the rest in a folder within reach. A full pile invites comments on parts you have already settled.
+
+The example in this guide is invented: a shared pottery workshop, 18 × 8 m, on two floors, with its short end on the street. The stair takes up 2.5 m of the length and 3.7 m of the depth. The open question is where it goes: A, at the street end, or B, in the middle. The sums ignore wall thickness.
+
+### Choose the scale for the distance
+
+- On a desk, 1:100. Each plan is 180 × 80 mm, so both options fit on one A3 sheet with room to draw.
+
+- On a wall, 1:50. The plan becomes 360 × 160 mm. It nearly fills the width of an A3 landscape sheet and reads from further back.
+
+- In feet and inches, a similar 60 × 26 ft building is 7.5 × 3.25 in at 1/8" = 1'-0", for the desk. At 1/4" = 1'-0" it is 15 × 6.5 in, which fits an 11 × 17 in sheet for the wall.
+
+### Replace what is missing
+
+What to show in place of a missing drawing
+
+| Missing | Put this out instead | Say
+
+| The section | A freehand section at the plan's scale, with floor heights | "The heights are set. The roof is not."
+
+| A decision | Both options, same scale, same way up | "I'm choosing between these two."
+
+| The render | A plain model view or sketch with one person in it | "Look at the size of the room, not the materials."
+
+| The model | The loose pieces, on the site plan | "These two are fixed. This one can move."
+
+| Anything new | Last session's drawing, with your attempts on tracing paper | "I got stuck here, and this is why."
+
+Circle the open part in one colour and write "in progress" beside it, so nobody spends time on a gap you already know about.
+
+## How do you open with a specific question?
+
+Name two options, say what each one gives you, and ask which to develop: "I'm deciding between X and Y. X gives me this, Y gives me that. Which would you develop, and what am I missing?" If no drawing on the table shows the choice, sketch it first or ask something else.
+
+Questions to ask at a desk crit or pin-up
+
+| Vague | Specific
+
+| "What do you think?" | "Does the stair work better at the street end or in the middle?"
+
+| "Is my concept okay?" | "My idea is one long shared room. Where does the plan stop doing that?"
+
+| "What should I do next?" | "I can draw the section or the entrance by Friday. Which will tell us more?"
+
+| "Does it look good?" | "From where you're standing, can you find the way in?"
+
+If the idea itself is still unclear, develop the concept into two or three quick options first.
+
+## A desk crit script
+
+In a desk crit, talk for about two minutes and leave the rest for your tutor. This example fits a ten-minute slot. In a shorter one, keep the change, the question and the read-back.
+
+Ten minutes at the desk
+
+| Time | Do | Say
+
+| 0:00 | Put last session's drawing beside the new one | "Last time we agreed on one big workshop. Since then I've tested two places for the stair."
+
+| 0:45 | Point at the circled stair | "My question is which one to develop."
+
+| 1:00 | Compare A, then B | "A leaves one room 15.5 metres long, but it's a long walk to the far end upstairs. B shortens the walk but makes two rooms of about 7.75 metres. I lean towards A, because the work needs the long room."
+
+| 2:00 | Offer a pencil and tracing paper | Nothing. Let them look.
+
+| 8:30 | Read your notes back | "So I develop A, draw the section, and test the light at the far end. Is that the right order?"
+
+Saying which way you lean gives your tutor something to push against. Tracing paper keeps the original clean. Reading back catches a misunderstanding while you can still correct it.
+
+If your tutor moves to another subject, follow it. Before the end, ask, "Can we take one minute on the stair?"
+
+## A pin-up script
+
+In a pin-up presentation, introduce the project before you ask anything. Suppose the same workshop goes on the wall instead, with the stair still undecided.
+
+Pin four A3 landscape sheets in a 2 × 2 block, together the size of one A1 sheet (in the US, four 11 × 17 in sheets make 34 × 22 in):
+
+- Top row: ground floor plans A and B at 1:50, side by side so the group can compare them.
+
+- Bottom row: a long section of A at 1:50, then a site sketch with your question written large.
+
+Three minutes at the wall
+
+| Time | Point at | Say
+
+| 0:00 | Site sketch | "This is a shared pottery workshop on a narrow plot. The plan is in progress and the outside isn't designed yet."
+
+| 0:30 | Plan A, then B | "The stair can go at the street end or in the middle. One keeps a single long room. The other makes two, joined by a gap beside the stair."
+
+| 1:45 | Section | "The heights are set. I don't yet know how light reaches the far end."
+
+| 2:30 | Written question | "Which one would you rather walk into from the street, and what in the drawing makes you say so?"
+
+Classmates are fresh readers, so ask what they can read in the drawings, not only what they would do. If the group is quiet, ask for one thing that is clear and one that isn't.
+
+For a longer, formal talk, use our jury presentation tips. A pin-up doesn't need a polished board. When the design is settled and a jury is next, Archi Studio, our tool, sets your own drawings on an A1 board with a matching 10–15 slide deck, from $6.49. It uses AI, so check your school's rules and every drawing.
+
+## How do you take notes without losing the conversation?
+
+Write as little as possible during the crit, and tie each comment to a place on a drawing.
+
+- At a desk crit, put a number on the plan, and the same number beside a few words in your notebook.
+
+- At a pin-up, swap with a classmate: they write for you, you write for them. Virginia Tech's pin-up tips also suggest having a friend take notes.
+
+- Afterwards, photograph any tracing paper sketches before they are rolled up.
+
+## How do you turn comments into the next session's tasks?
+
+Turn each comment into a drawing you can finish, the same day if possible, while you remember what was meant.
+
+- Group comments about the same thing.
+
+- Write each group as one drawing, with a scale and a point at which it is done.
+
+- Put them in order, and choose two or three you can finish.
+
+Invented comments on the workshop, turned into tasks
+
+| Comment | Task | Done when
+
+| "I can't see how the far end gets light." | Redraw the long section at 1:50 with two window options | You can point to where light enters in each
+
+| "The entrance feels like an afterthought." | Three entrance sketches at 1:100 | One is chosen, with a reason
+
+| "The stair is different in the section." | Correct the section from the plan | Both show the same stair
+
+| "Have you looked at other workshops?" | Redraw one built plan at 1:100 | You can say what you took from it
+
+Start with anything that changes the plan, because it makes later drawings out of date. Then fix drawings that disagree, one of the things jurors look for. New ideas come next, presentation last. Keep the rest on a "not now" list.
+
+If two people disagree, sketch both versions at the same scale and make that your next question.
+
+## Common mistakes at desk crits and pin-ups
+
+- Giving a full jury talk at a desk. It uses up the slot. Start with what changed.
+
+- Showing only a screen. It is hard to draw on. Print the drawing that matters.
+
+- Opening with an apology. It points at the gap, not the question. Say what is in progress and move on.
+
+- Leaving without a next step. Read your notes back before you go.
+
+Next, write your one question on a sticky note and pull out only the drawings that help answer it. After the session, your finished tasks become the opening line of the next one: "Last time we agreed… Since then I've…"
+
+## Questions students ask
+
+### What should I bring to a desk crit?
+
+Bring last session's drawing, two or three new drawings to scale, tracing paper, a pencil, a scale ruler and a notebook. Add one written question.
+
+### Should I go to a desk crit with nothing new?
+
+Usually yes, if you can show where you got stuck. Bring the last drawing and the attempts that didn't work. Some studios expect new work every time, so check your course rules.
+
+### How long should a pin-up presentation be?
+
+Follow the time your studio gives you. If none is set, we suggest planning for about three minutes and leaving the rest for comments.
+
+### Can I show work on a laptop at a desk crit?
+
+Yes, if your tutor accepts it. Print the drawing you most want to discuss, so that you can both mark it.
+
+
+---
+
 Source: https://archistudioai.com/guides/how-to-present-site-analysis/
 Updated: 2026-12-24
 
@@ -4126,7 +4320,7 @@ By Archi Studio · How we make our guides · Updated 24 December 2026 · first p
 
 ## How this differs from presentation tips
 
-Our jury presentation tips are about how to talk. This guide is about what is being judged while you talk, so you can fix the project, not just the delivery. Run through it a few days before the jury, when there is still time to change a drawing.
+Our jury presentation tips are about how to talk. This guide is about what is being judged while you talk, so you can fix the project, not just the delivery. Run through it a few days before the jury, when there is still time to change a drawing. Earlier in the term, use desk crits and pin-ups to test one decision at a time.
 
 ## Where this list comes from
 
