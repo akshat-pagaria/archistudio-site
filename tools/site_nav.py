@@ -172,7 +172,7 @@ def page(rel, s, ver):
     s = sub(r'(<footer class="lfoot wrap">.*?</p>)\s*<p class="row.*?(?=\s*</footer>)', lambda m: m[1] + foot_rows(up), s, rel, need=False)
     s = re.sub(r'(<meta name="theme-color" content=")#[0-9A-Fa-f]{6}(")', r"\g<1>" + PAPER + r"\2", s)
     # ab.js (A/B tests and time-on-page) sits right after analytics.js on every page that counts visits
-    s = re.sub(r'(<script src="((?:\.\./)*)analytics\.js"></script>)(?:\s*<script src="(?:\.\./)*ab\.js[^"]*"></script>)?',
+    s = re.sub(r'(<script src="(/|(?:\.\./)*)analytics\.js"></script>)(?:\s*<script src="(?:/|(?:\.\./)*)ab\.js[^"]*"></script>)?',
                lambda m: m[1] + '\n<script src="' + m[2] + "ab.js?v=" + ver["ab.js"] + '"></script>', s)
     s = re.sub(r"app\.css\?v=[0-9a-z]+", "app.css?v=" + ver["app.css"], s)
     s = re.sub(r"(?<!\w)app\.js\?v=[0-9a-z]+", "app.js?v=" + ver["app.js"], s)
