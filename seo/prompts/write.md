@@ -81,7 +81,7 @@ Body rules:
   and use only that tool's section of facts.md.
   The page template already adds the boxed calls to action; don't add others, and don't write a sales section.
 - Be fair and genuinely helpful: the guide must work for someone who never uses Archi Studio. Teach the method.
-- External links: at most 3, only to official or clearly authoritative pages you actually opened, written as
+- External links: at most {max_links}, only to official or clearly authoritative pages you actually opened, written as
   `<a href="https://…" rel="noopener">…</a>`.
 - Images (optional, at most 2): only pictures from `seo/images.json`, and only where one really illustrates the
   point. Write `<figure data-src="/sample/…">Caption</figure>` (the pipeline adds the image, its size and its alt

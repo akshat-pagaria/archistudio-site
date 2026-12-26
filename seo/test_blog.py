@@ -153,6 +153,26 @@ def test_portfolio_guides_link_to_their_own_tool():
     assert cta("school-portfolio-test", board, "$6.49") and cta("a1-board-test", book, "$14.49")
     assert cta("a1-board-test", board, "$12.99")
 
+
+def test_topic_can_ask_for_more_links():
+    links = "".join(f'<a href="https://a{i}.example/">x</a>' for i in range(5))
+    real, gp.http_get = gp.http_get, lambda *a, **k: ""
+    try:
+        def over(**extra):
+            choice = {"slug": "x", "query": "q", "mode": "new", "cluster": "c", **extra}
+            probs = gp.draft_checks(choice, {"title": "t", "seo_title": "t", "description": "d"}, f'<p class="lede">{links}</p>')
+            return any("external links" in p for p in probs)
+        assert over() and over(max_links=4) and not over(max_links=5)
+    finally:
+        gp.http_get = real
+    real, gp.claude = gp.claude, lambda *a, **k: '{"picks": [{"query": "many"}, {"query": "few"}]}'
+    try:
+        items = [{"query": q, "cluster": "c", "competition": 1, **e} for q, e in (("many", {"max_links": 12}), ("few", {}))]
+        assert [c["max_links"] for c in gp.plan_new({"items": items}, [], items)] == [12, gp.MAX_LINKS]
+    finally:
+        gp.claude = real
+
+
 if __name__ == "__main__":
     tests = [(n, f) for n, f in list(globals().items()) if n.startswith("test_")]
     for n, f in tests:

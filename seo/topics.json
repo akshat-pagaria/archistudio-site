@@ -9,7 +9,7 @@
    "next": 1,
    "source": "research",
    "added": "2026-12-24",
-   "notes": "For applicants to a first architecture degree, many with no architecture work yet; our other portfolio guide covers master's and jobs, so link to it rather than repeat it. Say what tutors want to see (observational drawing, models, photography, process) and give a page-by-page example. Dates seen on 24 Dec 2026: UCAS equal consideration 13 January 2027 (ucas.com dates page); Cornell B.Arch regular decision 2 January (aap.cornell.edu/admissions/undergraduate/architecture). Give only dates opened on the school's own page, name the year, and tell readers to check their school. Cover the UK, US and Canada.",
+   "notes": "For applicants to a first architecture degree, many with no architecture work yet; our other portfolio guide covers master's and jobs, so link to it rather than repeat it. Say what tutors want to see (observational drawing, models, photography, process) and give a page-by-page example. Dates seen on 24 Dec 2026: UCAS equal consideration 13 January 2027 (ucas.com dates page); Cornell B.Arch regular decision 2 January (aap.cornell.edu/admissions/undergraduate/architecture). Give only dates opened on the school's own page, name the year, and tell readers to check their school. Cover the UK, US and Canada. Every school whose rule, size, page count or date you give must link to that school's own page where the rule stands, in the table or the text (up to 12 outside links). If you can't open or link a school's page, leave that school out: eight well-sourced schools beat twelve.",
    "competition": 22,
    "checked": "2026-12-26",
    "serp": [
@@ -25,7 +25,8 @@
     "https://www.liverpool.ac.uk/architecture/study-with-us/undergraduate/portfolio/"
    ],
    "failed": 1,
-   "note": "failed checks: School rules are mostly unsourced. In the article only Cornell and Toronto Metropolitan link to their own pages. Sheffield, Liverpool, Salford, Syracuse, UMass Amherst, Carleton, Waterloo and UTS in t"
+   "note": "failed checks: School rules are mostly unsourced. In the article only Cornell and Toronto Metropolitan link to their own pages. Sheffield, Liverpool, Salford, Syracuse, UMass Amherst, Carleton, Waterloo and UTS in t",
+   "max_links": 12
   },
   {
    "query": "what to do with site analysis before massing",
