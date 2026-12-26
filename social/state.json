@@ -119,6 +119,23 @@
     }
    },
    "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/51820251042"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "product",
+   "topic_key": "product-plan-before-after",
+   "title": "Before and after: grey floor plan to clean board plan",
+   "hook": "One floor plan, two drawings. Which reads from *2 metres*?",
+   "slides": 8,
+   "platforms": {
+    "x": {
+     "made": "browser",
+     "images": 4,
+     "ai_images": true,
+     "run_id": "51974721339"
+    }
+   },
+   "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/51974721339"
   }
  ]
 }
