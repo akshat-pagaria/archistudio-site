@@ -1030,13 +1030,21 @@ Follow what your school expects. If there is a screen, a short deck that follows
 ---
 
 Source: https://archistudioai.com/guides/architecture-jury-questions-and-answers/
-Updated: 2026-12-22
+Updated: 2026-12-26
 
-# Common architecture jury questions and how to answer them, drawing by drawing
+# 32 architecture jury questions and how to answer them, drawing by drawing
 
-The most common architecture jury questions are about seven things: your concept, the site, the programme, the plan and section, the structure, the climate, and access for everyone. Answer each one the same way: give the decision in one sentence, point to the drawing that shows it, then give the reason. If you don't know, say so and say how you would find out.
+Most architecture jury questions are about seven things: your concept, the site, the programme, the plan and section, the structure, the climate, and access for everyone. Answer each one the same way: give the decision in one sentence, point to the drawing that shows it, then give the reason. If you don't know, say so and say how you would find out.
 
-By Archi Studio · How we make our guides · Updated 22 December 2026
+By Archi Studio · How we make our guides · Updated 26 December 2026 · first published 22 December 2026
+
+Below are 28 questions in those seven groups, plus four for thesis students. You can also print all 32 on one page.
+
+## What order do the questions come in?
+
+Often the first ones only check that the jury has understood you. Two authors from EPFL, a university in Switzerland, watched the architecture school's final reviews in December 2022. They describe the usual order like this: students pin up and present, guests ask questions to understand the project, guests comment, and the teacher closes.
+
+So "Where do I come in?" is probably not an attack. Answer it in one sentence, with a finger on the plan. Save the longer reasons for the comments that follow. Your school may do it differently, so ask your tutor.
 
 ## How do you answer any jury question?
 
@@ -1050,9 +1058,11 @@ Answer in four short steps, and stop talking after the fourth.
 
 - Give the reason, and the cost if there was one. "It is quieter and safer for children, but it is harder to find, so the porch projects to the corner."
 
-The sample answers below come from one invented project: a two-storey, 1,200 square metre public library in a hot climate, on a corner plot with a busy road to the west, a quiet lane to the south and one old tree. Swap in your own facts; don't learn the lines.
+The sample answers below come from one invented project: a two-storey public library of about 1,200 square metres in a hot climate, on a corner plot with a busy road to the west, a quiet lane to the south and one old tree. Swap in your own facts; don't learn the lines.
 
-## Concept: "What is your idea, and where can I see it?"
+The two drawings show where to put your finger. Each number is one group of questions below.
+
+## 1. Concept: "What is your idea, and where can I see it?"
 
 Concept questions ask you to connect one idea to real decisions. Expect these:
 
@@ -1062,13 +1072,15 @@ Concept questions ask you to connect one idea to real decisions. Expect these:
 
 - Why this form and not a simpler one?
 
+- What is lost if you take the idea away?
+
 What the juror is testing: whether the idea shaped the building or was added afterwards.
 
 Sample answer: "The library is a reading room around a tree. Here on the ground floor plan, the courtyard sits where the tree already stands, and every public room opens onto it. A plain block would have been cheaper, but the tree would have gone."
 
-If you don't have an answer: don't invent a theory. Say, "The form came first and the idea became clear later. The part that shows it best is this courtyard. The east wing doesn't follow it yet."
+If you don't have an answer: don't invent a theory. Say, "The form came first and the idea became clear later. The part that shows it best is this courtyard. The stores in the corner don't follow it yet."
 
-## Site: "Why is the building here, and why does it face this way?"
+## 2. Site: "Why is the building here, and why does it face this way?"
 
 Site questions ask what you did because of this place. Expect these:
 
@@ -1078,13 +1090,15 @@ Site questions ask what you did because of this place. Expect these:
 
 - What happens at the boundary, and who are the neighbours?
 
+- Would this building work on the plot next door?
+
 What the juror is testing: whether your analysis led to a decision or only filled a sheet.
 
 Sample answer: "The west road is loud, so the entrance is here on the south lane, where children already walk to school. You can see it on the site plan: the porch meets their route."
 
 If you don't have an answer: say what you observed and what you didn't. "I only visited in the morning, so I don't know how the lane works at night. I would go back in the evening before fixing the lighting and the gate."
 
-## Programme: "Who uses this, and why is that room there?"
+## 3. Programme: "Who uses this, and why is that room there?"
 
 Programme questions check that the rooms, their sizes and their neighbours make sense for real users. Expect these:
 
@@ -1094,13 +1108,15 @@ Programme questions check that the rooms, their sizes and their neighbours make 
 
 - Where are the toilets, storage and service entrance?
 
+- What happens here when the building is closed?
+
 What the juror is testing: whether you have walked through the building in your head as a visitor, and again as staff.
 
 Sample answer: "The children's room is on the ground floor beside the courtyard because it is noisy and needs to open outside. The quiet reading room is above the book stacks, not above the children."
 
-If you don't have an answer: admit the gap and place it. "I haven't drawn enough storage. It could take this bay beside the staff room, which would shorten the office."
+If you don't have an answer: admit the gap and place it. "I haven't drawn enough storage. It could take this end of the office, which would lose one desk."
 
-## Plan and section: "Take me through the building"
+## 4. Plan and section: "Take me through the building"
 
 Plan and section questions test whether you can read your own drawings and whether they agree. Expect these:
 
@@ -1110,13 +1126,15 @@ Plan and section questions test whether you can read your own drawings and wheth
 
 - Does that stair fit?
 
+- Which single drawing explains the project best?
+
 What the juror is testing: whether you know the size of things, and whether the building exists in three dimensions.
 
 Sample answer: "The floor-to-floor height is 4.2 metres. The stair has 28 risers of 150 millimetres in two equal flights, so with 300 millimetre goings each flight is 3.9 metres long. Here it is in the plan, and here in the section."
 
 If you don't have an answer: measure it in front of them. Use the scale bar, give the figure, and say if it looks wrong. Our guide to presenting plans and sections covers the cut lines and scale bars that make this easy.
 
-## Structure: "How does it stand up?"
+## 5. Structure: "How does it stand up?"
 
 Structure questions ask you to follow the load from the roof to the ground. Expect these:
 
@@ -1126,13 +1144,15 @@ Structure questions ask you to follow the load from the roof to the ground. Expe
 
 - What holds up that cantilever?
 
+- In what order would it be built?
+
 What the juror is testing: whether the structure was part of the design. In most studio juries they want a believable principle, not a calculation.
 
 Sample answer: "It is a reinforced concrete frame. The beams span 9 metres across the reading room, with columns every 6 metres along it. In the section, those columns continue down through the book stacks to the ground."
 
 If you don't have an answer: separate what you know from what you guessed. "The load goes from this beam to these two columns. The beam depth is my estimate, and I would check it with a structural engineer."
 
-## Climate: "What happens at three o'clock in summer?"
+## 6. Climate: "What happens at three o'clock in summer?"
 
 Climate questions ask how sun, air and rain changed the building. Expect these:
 
@@ -1142,13 +1162,15 @@ Climate questions ask how sun, air and rain changed the building. Expect these:
 
 - Where does the rainwater go?
 
+- What keeps the heat out, or in?
+
 What the juror is testing: whether the arrows on your diagram match openings in your drawings. A blue ventilation arrow passing through a solid wall is easy to spot.
 
 Sample answer: "The west side gets low afternoon sun, so I put the stair and stores there as a buffer. The reading room takes its main light from the courtyard. In the section, air can enter from the courtyard side and leave through these high windows opposite."
 
 If you don't have an answer: name the test. "I haven't checked the courtyard in midsummer. I would run a sun study for the longest day, at noon and at three, and deepen the overhang if needed."
 
-## Access and safety: "How does a wheelchair user get in?"
+## 7. Access and safety: "How does a wheelchair user get in?"
 
 Access questions ask whether everyone can arrive, move around and get out. Expect these:
 
@@ -1158,6 +1180,8 @@ Access questions ask whether everyone can arrive, move around and get out. Expec
 
 - How do people escape in a fire?
 
+- How wide is this door or corridor?
+
 What the juror is testing: whether you thought about access while designing, and whether the numbers fit.
 
 Sample answer: "The ground floor is 450 millimetres above the lane. The ramp is 1 in 12, so it is 5.4 metres long plus landings, and it arrives at the same door as the steps. The lift is here, beside the main stair."
@@ -1165,6 +1189,36 @@ Sample answer: "The ground floor is 450 millimetres above the lane. The ramp is 
 That slope is the steepest the US Access Board's ramp guide gives for a ramp run. Your own country's code may differ, so check it and say which one you used.
 
 If you don't have an answer: don't guess a regulation. "I haven't checked the escape distances against the code. The second stair is here, and that is the first thing I would test."
+
+## What will the second question be?
+
+A good answer often brings a harder question. Think one step ahead, and look for the drawing that answers it.
+
+Library answers and the question likely to follow
+
+| You said | They may ask | You could say
+
+| The library is a room around a tree. | What if the tree dies? | "The court still brings light and air to the rooms. I would plant a young tree there now."
+
+| The entrance is on the quiet lane. | How do I find it from the main road? | "The porch runs to the corner, so you see it from the road."
+
+| There is a column every 6 metres. | What do they do to the room below? | "They stay in its two long walls, so the book stacks have none in the middle."
+
+| The stores block the west sun. | And the court at midday? | "The roof overhang shades the glass. I still need a sun study for the paving."
+
+## What extra questions does a thesis jury ask?
+
+Expect the same seven groups, plus questions about the research:
+
+- Why this topic, and why now?
+
+- What did you find that you didn’t expect?
+
+- Which design decision came from the research?
+
+- What does the thesis not answer?
+
+Prepare one clear pair: a finding, and the drawing it changed. For the last question, name one thing you left out on purpose and say why.
 
 ## What do you say when you don't know or didn't design it?
 
@@ -1192,19 +1246,25 @@ Most weak answers fail because they leave the drawings behind.
 
 - Answering only the surface question. "Why no windows here?" may really be about a dark room. Answer the worry too.
 
+## Print the 32 questions
+
+All of them on one page, with a line under each for the drawing you will point at. No sign-up.
+
+US Letter (PDF) A4 (PDF)
+
 ## How should you practise before the jury?
 
-Practise with your drawings on the wall, not with a script. Pick one question from each of the seven groups, answer it aloud in under 30 seconds, and touch the drawing that proves it. Where your hand has nowhere to go, you have found a missing drawing. The checklist of what architecture jurors look for helps you find weak spots.
+Practise with your drawings on the wall, not with a script. Pick one question from each of the seven groups, answer it aloud in under 30 seconds, and touch the drawing that proves it. Write that drawing on the sheet. An empty line means a drawing is missing. Earlier in the term, a desk crit or pin-up is a good place to try your weakest answer. The checklist of what architecture jurors look for helps you find weak spots.
 
-If your drawings are scattered across files, bring them together first. Lay out the board yourself, or use Archi Studio, our tool, which sets your own drawings on an A1 board with a matching 10–15 slide jury deck. It uses AI, so check your school's rules and every drawing, label and scale bar.
+If your drawings are scattered across files, bring them together first. Lay out the board yourself, or use Archi Studio, our tool, which sets your own drawings on an A1 board with a matching 10–15 slide jury deck. It uses AI, so check your school's rules and every drawing, label and scale bar. Here is what schools really say about AI.
 
 Next, ask a classmate to put the seven questions to you in random order. Then rehearse the talk itself with our jury presentation tips.
 
 ## Questions students ask
 
-### What questions are asked in an architecture thesis jury?
+### What is the first question a jury asks?
 
-Expect the usual design questions plus ones about the research: why this topic, what you found, and which design decision came from it. Prepare one clear pair, a finding and the drawing it changed. Also be ready to say what the thesis doesn't cover.
+Often a simple one, to check they have understood: what the building is, where you enter, or what a drawing shows. Answer in one sentence and point to the drawing.
 
 ### How long should an answer to a juror be?
 
