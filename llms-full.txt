@@ -3894,13 +3894,13 @@ Keep a checklist of every requirement and an areas table comparing the brief's a
 ---
 
 Source: https://archistudioai.com/guides/how-to-render-a-floor-plan-in-photoshop/
-Updated: 2026-12-23
+Updated: 2026-12-27
 
 # How to render a floor plan in Photoshop: scale, poché, textures and shadows
 
 To render a floor plan in Photoshop, export the linework from CAD as a PDF at its final scale, place it at 100% on a 300 ppi canvas, and build up colour beneath it: solid poché for the cut walls first, then floor textures, shadows and furniture. Size every texture from the plan's scale (at 1:100 and 300 ppi, one metre is 118 pixels) and keep it paler than the walls.
 
-By Archi Studio · How we make our guides · Updated 23 December 2026
+By Archi Studio · How we make our guides · Updated 27 December 2026 · first published 23 December 2026
 
 ## What size and DPI should the Photoshop file be?
 
@@ -3918,7 +3918,7 @@ How much texture to show at each scale
 
 | 1:200 | 59 px | 0.75 mm | Flat tones, poché, trees
 
-My rule of thumb: if the joints in a material fall less than 1 mm apart on paper, use a flat tone.
+A rule of thumb: if the joints in a material fall less than 1 mm apart on paper, use a flat tone.
 
 ## Step 1: Export and place the linework at scale
 
