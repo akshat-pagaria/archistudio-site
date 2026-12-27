@@ -17,6 +17,7 @@ def text(fragment):
     s = re.sub(r'<(script|style)\b.*?</\1>', '', fragment, flags=re.S)
     s = re.sub(r'<aside\b.*?</aside>', '', s, flags=re.S)            # the Archi Studio cards
     s = re.sub(r'<figure\b.*?</figure>', '', s, flags=re.S)          # pictures (their captions don't read alone)
+    s = re.sub(r'<div class="fit".*?</div></div>\n', '\n', s, flags=re.S)   # the scale checker: form fields don't read as text
     s = re.sub(r'<h2[^>]*>', '\n\n## ', s)
     s = re.sub(r'<h3[^>]*>', '\n\n### ', s)
     s = re.sub(r'<li[^>]*>', '\n- ', s)

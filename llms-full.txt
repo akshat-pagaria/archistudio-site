@@ -257,13 +257,19 @@ Yes, a few tools now do parts of it: general slide makers lay out text and image
 ---
 
 Source: https://archistudioai.com/guides/architectural-scales-explained/
-Updated: 2026-11-24
+Updated: 2026-12-27
 
 # Architectural scales explained: 1:500 to 1:5, and 1/8" = 1'-0"
 
-An architectural scale tells you how much smaller the drawing is than the real thing: at 1:100, one centimetre on paper is one metre in the building. Small scales such as 1:500 suit sites, 1:100 and 1:50 suit whole buildings, and 1:20 to 1:5 suit rooms and details. In the United States the same jobs are done by inch scales, such as 1/8" = 1'-0" (1:96) and 1/4" = 1'-0" (1:48). The number is only true at one print size, so every drawing also needs a scale bar.
+An architectural scale tells you how much smaller the drawing is than the real thing: at 1:100, one centimetre on paper is one metre in the building. Small scales such as 1:500 suit sites, 1:100 and 1:50 suit whole buildings, and 1:20 to 1:5 suit rooms and details. In the United States the same jobs are done by inch scales, such as 1/8" = 1'-0" (1:96) and 1/4" = 1'-0" (1:48). The number is only true at one print size, so every drawing also needs a scale bar. To pick a scale now, use the fit checker.
 
-By Archi Studio · How we make our guides · Updated 24 November 2026
+By Archi Studio · How we make our guides · Updated 27 December 2026 · first published 24 November 2026
+
+## Will your drawing fit the sheet?
+
+Type the real size of the plan, section or site: how wide and how high it sits on the page. The checker shows the largest common scale that fits, and how much of the sheet the drawing takes.
+
+It keeps 20 mm clear around the sheet and 10 mm between drawings. Titles, labels and the scale bar need room too, so if the fit is tight, go one scale smaller. To do the sum by hand, divide the real length by the space on the sheet and round up to the next common scale.
 
 ## What a scale ratio means
 
@@ -275,7 +281,7 @@ US scales give a length on paper for one foot of building. At 1/4" = 1'-0", a qu
 
 ## The common scales and what each is for
 
-These are typical uses, not rules. If your brief or school asks for something else, follow it.
+The metric steps come from an international standard, ISO 5455: 1:2, 1:5, 1:10, then 1:20, 1:50, 1:100, and so on by tens. Scales in between, such as 1:25 or 1:75, are for when none of those works. The uses below are typical, not rules. If your brief or school asks for something else, follow it.
 
 - 1:2500 to 1:1000: the wider area, location plans, urban studies.
 - 1:500: the site and its neighbours, masterplans, large site plans.
@@ -288,17 +294,29 @@ These are typical uses, not rules. If your brief or school asks for something el
 
 Anything drawn without a true scale, such as a concept diagram, is marked NTS, "not to scale".
 
+Planning departments ask for similar numbers. One English council, Folkestone & Hythe, asks for location plans at 1:1250 or 1:2500, elevations at 1:50 or 1:100, and details such as joinery at 1:5, 1:10 or 1:20, with a scale bar on every drawing.
+
+### How much to draw at each scale
+
 ## Metric and US imperial side by side
 
-The exact ratios, with the nearest metric scale:
+US architectural scales, their exact ratios and the nearest metric scale
 
-- 1/16" = 1'-0" is 1:192 (near 1:200).
-- 1/8" = 1'-0" is 1:96 (near 1:100).
-- 1/4" = 1'-0" is 1:48 (near 1:50).
-- 1/2" = 1'-0" is 1:24 (near 1:20 or 1:25).
-- 3/4" = 1'-0" is 1:16.
-- 1" = 1'-0" is 1:12 (near 1:10).
-- 3" = 1'-0" is 1:4 (near 1:5).
+| US scale | Exact ratio | Nearest metric | A 20 ft wall on paper
+
+| 1/16" = 1'-0" | 1:192 | 1:200 | 1 1/4 in
+
+| 1/8" = 1'-0" | 1:96 | 1:100 | 2 1/2 in
+
+| 1/4" = 1'-0" | 1:48 | 1:50 | 5 in
+
+| 1/2" = 1'-0" | 1:24 | 1:20 or 1:25 | 10 in
+
+| 3/4" = 1'-0" | 1:16 | none close | 15 in
+
+| 1" = 1'-0" | 1:12 | 1:10 | 20 in
+
+| 3" = 1'-0" | 1:4 | 1:5 | 60 in
 
 US site plans often use engineering scales instead: 1" = 20' is 1:240 and 1" = 40' is 1:480 (near 1:500).
 
@@ -314,7 +332,7 @@ Each edge also works at ten times or a tenth of its scale: the 1:100 edge reads 
 
 ### US architect's scale
 
-The triangular architect's scale usually carries eleven scales: full size in sixteenths of an inch, plus five pairs (3/32 and 3/16, 1/8 and 1/4, 1/2 and 1, 3/8 and 3/4, 1 1/2 and 3). Each pair shares an edge, read from opposite ends, so check the label at the end you are reading from.
+The US Fire Administration has a short practice sheet with lines to measure, for both US rulers. The triangular architect's scale usually carries eleven scales: full size in sixteenths of an inch, plus five pairs (3/32 and 3/16, 1/8 and 1/4, 1/2 and 1, 3/8 and 3/4, 1 1/2 and 3). Each pair shares an edge, read from opposite ends, so check the label at the end you are reading from.
 
 Beyond each zero, one foot is divided into inches (or groups of inches on the smallest scales). Put a whole-foot mark on one end of the line so the other end falls in that divided foot, and add the inches to the feet.
 
@@ -326,7 +344,7 @@ This one is divided into 10, 20, 30, 40, 50 and 60 parts per inch, for site plan
 
 Choose a scale by measuring the space, not by habit: divide the real length by the space on the sheet, then round up to the next common scale. For example, a 120 m site in 250 mm of board: 120,000 mm divided by 250 mm is 480, so use 1:500, and the site is 240 mm long.
 
-Another example: a building 60 m by 25 m is 600 × 250 mm at 1:100, wider than a portrait A1 sheet (594 mm). Draw it at 1:200 (300 × 125 mm) or turn the board. Sheet dimensions are in our sheet sizes guide.
+Another example: a building 60 m by 25 m is 600 × 250 mm at 1:100, wider than a portrait A1 sheet (594 mm). Draw it at 1:200 (300 × 125 mm) or turn the board. That is the example the checker opens with. Sheet dimensions are in our sheet sizes guide.
 
 - Plans, sections and elevations at one scale, so the jury can compare them and a section lines up with its plan.
 - The site plan two to five times smaller, such as 1:500 with 1:100 plans.
@@ -1715,7 +1733,7 @@ Four ways to put an A1 board on 24 × 36 in
 
 If the plot is tomorrow, print at 100%. It is the only quick option that keeps every scale correct. If there is time, re-lay the board: the same number of columns, new widths, and a taller hero image to use the extra length. Our free board templates include both sizes with the grid already set.
 
-Going from 24 × 36 to A1, the board only fits at 92%. A plan at 1:100 becomes about 1:109, which no scale ruler can measure. Re-place the drawings at their true scale instead.
+Going from 24 × 36 to A1, the board only fits at 92%. A plan at 1:100 becomes about 1:109, which no scale ruler can measure. Re-place the drawings at their true scale instead. Our fit checker shows the largest scale each drawing can take on the new sheet.
 
 ## Scaling drawings between sizes
 
@@ -2379,7 +2397,7 @@ Give one drawing the most space. This is the hero: the image that shows your ide
 
 If everything is the same size, the jury has to decide what matters, and they will decide differently from you. One clear hero beats three medium images competing.
 
-Where your brief asks for drawings at a stated scale, place those first. A plan at 1:100 or 1:200 has a fixed size on the sheet, and everything else fits around it. A plan you have shrunk to fit the space is a plan nobody can measure, and a sharp juror will notice.
+Where your brief asks for drawings at a stated scale, place those first. A plan at 1:100 or 1:200 has a fixed size on the sheet (check which scale fits), and everything else fits around it. A plan you have shrunk to fit the space is a plan nobody can measure, and a sharp juror will notice.
 
 ## Give text its own places
 
@@ -3886,7 +3904,7 @@ By Archi Studio · How we make our guides · Updated 23 December 2026
 
 ## What size and DPI should the Photoshop file be?
 
-Make the canvas the size the plan will occupy on the board, at 300 ppi, rather than a full A1 sheet. An A3 canvas (420 × 297 mm, 4961 × 3508 pixels) holds a building up to about 38 m long at 1:100, and you can test it on an ordinary A3 printer. Choose the scale first; architectural scales explained shows how to fit one to the space you have.
+Make the canvas the size the plan will occupy on the board, at 300 ppi, rather than a full A1 sheet. An A3 canvas (420 × 297 mm, 4961 × 3508 pixels) holds a building up to about 38 m long at 1:100, and you can test it on an ordinary A3 printer. Choose the scale first (our fit checker does the sum); architectural scales explained shows how to fit one to the space you have.
 
 The scale then decides the detail:
 
