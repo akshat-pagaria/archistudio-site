@@ -2266,13 +2266,13 @@ Yes. Cut the model with a section plane (SketchUp), a clipping plane (Rhino) or 
 ---
 
 Source: https://archistudioai.com/guides/how-to-draw-an-exploded-axonometric/
-Updated: 2026-12-01
+Updated: 2026-12-28
 
 # How to draw an exploded axonometric, by hand or in Rhino, Revit and SketchUp
 
 An exploded axonometric pulls a building apart vertically, layer by layer, so a reader can see how it is put together: ground, floors, structure, envelope, roof. To draw a good one, decide first what it explains, keep it to four to six layers, draw it from one parallel-projection angle with equal or deliberately chosen gaps, and join the layers with thin dashed lines at the corners and columns. Use heavier lines for outlines and lighter ones inside, one accent colour for the layer you are talking about, and labels set neatly to one side.
 
-By Archi Studio · How we make our guides · Updated 1 December 2026
+By Archi Studio · How we make our guides · Updated 28 December 2026 · first published 1 December 2026
 
 ## What an exploded axonometric is for
 
@@ -2284,6 +2284,17 @@ A plan shows one floor and a section shows one cut. An exploded axonometric show
 - A kit of parts: a prefabricated or repeated building, where the parts are the idea.
 
 If you can't say in one sentence what the drawing explains, it will turn into a parts catalogue. Write that sentence before you start; it decides everything else.
+
+## A worked example: five layers, one point
+
+This is an invented bike workshop with a café, 12 × 7 m. The sentence it explains is: six timber beams rest on the walls and carry the roof, so the rooms need no columns.
+
+- The front wall is cut low, so you can see into the rooms.
+- Dashed lines sit at the four corners only. More would tangle with the beams.
+- Labels share one left edge, each level with its own layer.
+- Outlines are heavier than the lines inside each layer.
+
+The same building is drawn as a matching plan and section in our guide to presenting plans and sections.
 
 ## Choose the layers
 
@@ -2300,6 +2311,8 @@ Exploded drawings are parallel projections: lines that are parallel in the build
 - Plan oblique, often called an axonometric in architecture schools. The plan is drawn at its true shape, rotated, usually at 45/45 or 30/60 degrees, and the verticals are drawn straight up. It is quick to draw from a plan you already have, and right angles in plan stay right angles.
 - Isometric. All three axes are at 120 degrees to one another, so the plan is distorted but the view is more even, with less of the roof dominating.
 
+In all three, draw every length along the three directions at its true scale length, as Aalto University's drawing guide does. Strictly, a true isometric view would shrink them all to about 0.82, but drawing at full length is simpler and keeps the lengths easy to measure.
+
 Pick the angle that shows the most important faces, and keep the same angle for every axonometric in the project so they read as a set. Turn the building so the entrance or the main facade faces the viewer.
 
 ## Gaps and alignment lines
@@ -2308,9 +2321,25 @@ Pick the angle that shows the most important faces, and keep the same angle for 
 - Alignment lines. Thin dashed or dotted lines join the layers at their corners, at columns and at the core, so the reader can see what sits on what. Use a few, not every corner.
 - Vertical order. Explode upwards in the order the building is built, with the ground at the bottom. Readers expect gravity.
 
+### Will it fit? Work out the height first
+
+Exploded drawings run out of paper upwards. Add three things: the slanted plan, the height of the building at its back corner, and all the gaps. For an isometric, the slanted plan is half of length plus width. At 45/45 it is 0.71 of length plus width.
+
+Height on paper at 1:100: a 12 × 7 m building, 3.5 m high at the back corner, five layers
+
+| Each gap | Isometric | Plan oblique, 45/45
+
+| 1.5 m | 190 mm | 229 mm
+
+| 3 m | 250 mm | 289 mm
+
+| 5 m | 330 mm | 369 mm
+
+For example, the middle isometric is 95 mm of plan, 35 mm of building and four gaps of 30 mm. Halve the numbers for 1:200 and double them for 1:50. Then add the ground you show around the building.
+
 ## Line weights, colour and labels
 
-- Line weights: the thickest line for the outline of each layer, a medium one for walls and edges, and the thinnest for patterns, hatching and alignment lines. Leave out hidden lines.
+- Line weights: the thickest line for the outline of each layer, a medium one for walls and edges, and the thinnest for patterns, hatching and alignment lines. Use the same pen sizes as your plans; our guide to plans and sections has a set you can copy. Leave out hidden lines.
 - Colour: keep the drawing mostly in one or two greys and use a single accent colour for the layer or system being explained, matching the accent you use elsewhere on the board. The guide to presentation fonts and colours covers choosing it.
 - Labels: set them in a column to one side, each with a thin leader line to its layer, all in the same size of text. Short labels work best: "CLT floor slab", "Steel frame", "Green roof".
 
@@ -2326,9 +2355,9 @@ Pick the angle that shows the most important faces, and keep the same angle for 
 
 All three programs below can produce one, and the method is similar: separate the model into layers, move each layer up by the gap, set a parallel view, and export line work you can finish in a drawing program.
 
-- Rhino. Put each part of the building on its own layer, move each one up with the Gumball or the Move command, set the viewport to a parallel projection, then use Make2D to turn the view into line drawings you can adjust and give line weights.
-- Revit. In a 3D view, the Displace Elements tool moves chosen elements apart without changing the model; add displacement paths for the alignment lines, then place the view on a sheet or export it.
-- SketchUp. Group each layer, copy the model, move the groups up along the blue axis, and switch the camera to Parallel Projection. Styles control the line weight and colour; many students finish the export in Illustrator or Affinity.
+- Rhino. Put each part of the building on its own layer, move each one up with the Gumball or the Move command, and set the viewport to a parallel projection. Then Make2D turns the view into flat curves. Leave its "Hidden lines" option off, and turn on "Scene silhouette" to get heavier outlines.
+- Revit. Select the elements in a 3D view and click Displace Elements on the Modify tab. Drag the set up, or type exact distances in Properties. The model itself stays as it was. You can then draw paths back to the original position. Constrained elements won't move until you remove the constraint.
+- SketchUp. Group each layer, copy the model and move the groups up along the blue axis. In the Camera menu choose Parallel Projection and the Iso view. If you would rather export each layer and stack the pictures, there is a step-by-step tutorial in The Studio Skills Guide.
 
 Whatever the software, the export is rarely finished as it comes. Expect to spend some time cleaning up lines, adding the accent colour and setting the labels.
 
