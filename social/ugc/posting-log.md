@@ -44,3 +44,10 @@ Instagram only, 21 Dec 11:30 pm IST (1 pm US East), so Instagram posting starts 
 Reel 11 fix (23 Dec): its text sat on Lena's forehead, against the owner's rule (no text over faces). `series.py` now
 puts it above her head and shows it from the first frame; the Desktop file is rebuilt. The old version went out on X and
 Facebook on 22 Dec, 11:30 pm, and is still the one queued on Instagram for 25 Dec, 7:30 am (swap needs the owner's yes).
+
+Museum Reel, "Claude designed this museum in 89 minutes" (28 Dec, 2:45 am IST, owner: "post the museum reel on insta and
+facebook and other platforms like x"), with the 2-second Archi Studio card at the end:
+- X @archistudioai: https://x.com/archistudioai/status/2137296257068789838 ("Made with AI" label on; photo credits in two replies)
+- Instagram @archistudio.ai: https://www.instagram.com/archistudio.ai/reel/Dhd3tCiE66l/
+- Facebook page: https://www.facebook.com/reel/1707072280826574/
+Uploads were made smaller (under 10 MB, the browser tool's limit): 1080p for Meta, 720p for X. Hashtags cut from 8 to 5.
