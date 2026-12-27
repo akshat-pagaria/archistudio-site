@@ -357,7 +357,7 @@ The scale also decides how much to draw: at 1:200 a wall is one heavy line or a 
 
 A ratio such as 1:100 is true at one print size only. The same board is printed at A3 for checks, projected, and put in portfolios, and at each of those sizes the written ratio is wrong. A scale bar grows and shrinks with the drawing, so it stays right. You can copy one, already drawn at true size, from our free board templates.
 
-- Put one under every plan, section, elevation and site plan.
+- Put one under every plan, section, elevation and site plan. Our guide to presenting plans and sections shows a matching pair.
 - Use round numbers in real units: 0, 1, 5, 10 m for a building, 0, 50, 100, 200 m for a site, 0, 4, 8, 16 ft in imperial.
 - If you also write the ratio, add the sheet size: "1:100 at A1".
 
@@ -3119,13 +3119,13 @@ Light corrections such as cropping, straightening and colour balance are normal.
 ---
 
 Source: https://archistudioai.com/guides/how-to-present-architectural-plans-and-sections/
-Updated: 2026-11-05
+Updated: 2026-12-28
 
 # How to present plans and sections: line weight, poché and one accent colour
 
 A plan or section reads clearly when the eye can tell, instantly, what is cut, what is seen beyond, and what is far away. That comes down to three things: a line-weight hierarchy that starts at the cut, poché that is consistent across every drawing, and restraint with colour. None of it needs special software, only a few decisions made once and applied everywhere.
 
-By Archi Studio · How we make our guides · Updated 5 November 2026
+By Archi Studio · How we make our guides · Updated 28 December 2026 · first published 5 November 2026
 
 ## Start from the cut
 
@@ -3135,16 +3135,47 @@ When this hierarchy is clear, a juror can read depth in a flat drawing at a glan
 
 ## A line-weight set you can use
 
-Pen sizes in architectural drawing traditionally follow a standard series: 0.13, 0.18, 0.25, 0.35, 0.5, 0.7 and 1.0 mm. Three or four weights are enough for most drawings. As a starting point for a plan or section printed at 1:100:
+You need four weights, not ten. We opened two published sets in December 2026, one written for students and one for record drawings of historic buildings. They nearly agree:
 
-- Cut lines (walls, slabs, ground in section): 0.5 to 0.7 mm.
-- Edges seen beyond the cut (steps, sills, walls in elevation): 0.25 to 0.35 mm.
-- Distant elements, furniture, surface patterns, hatching: 0.13 to 0.18 mm.
-- Hidden or overhead elements (roof edge, beams above): the thinnest weight, dashed.
+Two published sets of line weights
 
-At 1:200 or 1:500 the same drawing gets smaller, so drop each weight a step or simplify the drawing. At 1:50 you can go heavier and show more layers. Whatever you choose, use the same set on every drawing in the set. Mixed line weights between drawings, from different stages or software, are one of the main reasons a board looks unfinished.
+| What the line shows | University of Memphis, for students | US National Park Service (HABS), plotted at 1:48
 
-Check line weights in print, not on screen. A screen zooms; paper doesn't. Print a section of the drawing at full size, or at least at A3, before committing to the plot.
+| Walls, floors and roof you cut through | 0.5 mm (0.8 mm optional for sections) | 0.5 mm
+
+| Ground line | 0.8 mm optional, where the section cuts it | 0.6 mm, in elevations
+
+| Edges beyond the cut: steps, sills, worktops | 0.35 mm | 0.3 mm, or 0.4 mm for a big change in depth
+
+| Small changes in depth | 0.25 mm | 0.2 mm
+
+| Floorboards, tiles, brick joints | 0.13 mm | 0.1 mm
+
+Sources: Memphis drawing standards (the sizes are its pen sizes) and HABS guidelines, section 4.3. If your school has its own standard, use that.
+
+So a safe starting set is 0.5, 0.35, 0.25 and 0.13 mm, with 0.8 mm for the ground in section. Draw things overhead, such as a rooflight or roof edge, as a thin dashed line.
+
+### Change the set when the scale changes
+
+A line keeps its thickness on paper while the wall shrinks. This is what is left between the two outlines of a wall, if each is 0.5 mm thick and centred on the wall face:
+
+White space left inside a wall drawn with two 0.5 mm lines
+
+| Scale | 300 mm outer wall | 150 mm inner wall
+
+| 1:50 | 5.5 mm | 2.5 mm
+
+| 1:100 | 2.5 mm | 1.0 mm
+
+| 1:200 | 1.0 mm | 0.25 mm
+
+| 1:500 | 0.1 mm | None, the lines overlap
+
+At 1:200 the inner wall has nearly closed up, so fill the walls solid. At 1:500, draw the building as one solid shape or leave out the inner walls. Our scales guide shows how much detail to keep at each scale.
+
+Use the same set for every drawing at the same scale. Mixed line weights, from different stages or software, make a board look unfinished.
+
+Check line weights in print, not on screen. A screen zooms; paper doesn't. Print one A4 or A3 piece of the board at full size. Don't judge from the whole A1 board shrunk to A3: that halves every line, so 0.5 mm becomes 0.25 mm and 0.13 mm almost disappears.
 
 ## Poché: solid, grey or none
 
@@ -3153,6 +3184,8 @@ Poché is the fill inside cut elements. You have three common options:
 - Solid black. Strong and clear, especially at small scales (1:200 and smaller) where thin walls would otherwise disappear. It can make a plan heavy if walls are thick.
 - Grey or a mid-tone. Softer, and it lets the heavy cut line still read around the fill. Often a good choice at 1:100.
 - No fill, heavy outline only. Clean and light, but depends on strong line weights to read.
+
+Which one is right depends on what the drawing is for. Course slides by Terri Meyer Boake say design drawings usually blacken the walls, on purpose, so that materials are not shown. Construction drawings show the layers instead. The HABS rules for recording old buildings fill masonry walls in plan but leave sections unfilled. For a jury board you are making design drawings, so solid black is a safe first choice.
 
 Choose one approach and use it on every plan and section. If one plan is solid black and the next is grey, the jury reads them as different kinds of drawing.
 
@@ -3166,11 +3199,21 @@ The accent then becomes a thread the jury follows across the board. Pick a colou
 
 ## Labels, scale bars and north points
 
-- Scale bar on every plan and section. A ratio like "1:100" is only true at one print size. Boards get printed at A3 for checks, shown on screens, and put in portfolios; a scale bar stays true at any size.
-- North point on every plan, same style and size each time, ideally with plans all oriented the same way.
-- Room labels in one small, plain typeface, the same size throughout. On busy plans, number the rooms and put a key beside the drawing.
-- Cut lines on plans that show where each section is taken, labelled to match the section titles.
-- Levels on sections, marked consistently, so the jury can read heights without asking.
+- Scale bar on every plan and section. A ratio like "1:100" is only true at one print size. Boards get checked at A3, shown on screens and put in portfolios, and a scale bar stays true at any size. Give both if you can.
+- North point on every plan, in the same style and size, ideally with all plans turned the same way. Sections don't need one.
+- Room names in one small, plain typeface. On busy plans, number the rooms and put a key beside the drawing.
+- Section marks on the plan that show where you cut and which way you look, with the same letter as the section title.
+- Levels on sections, so the jury can read heights without asking.
+
+## A worked example: one plan and its section
+
+Here is the bike workshop with everything above applied. The section sits directly under the plan at the same scale, so each wall lines up with itself.
+
+- Choose a cut that explains something. A–A runs through the rooflight, the steps and the café window. A cut a metre further back would miss the steps.
+- Mark it on the plan. The arrows point up the page, so the section shows the benches and windows on the back wall.
+- Line the two up. If your board can't fit the section under the plan, keep the same scale and direction.
+- Add levels only where the floor changes: 0.00 in the workshop and +0.45 in the café.
+- Use the accent once. Coral is the visitor's route on both drawings, and nothing else is coral.
 
 ## People, trees and furniture
 
@@ -3192,11 +3235,15 @@ If your drawings came from different stages or different software, this is the s
 
 ### What line weights should I use for architectural plans?
 
-A common starting point at 1:100 is 0.5 to 0.7 mm for cut walls, 0.25 to 0.35 mm for edges seen beyond the cut, and 0.13 to 0.18 mm for furniture, hatching and distant elements. Use the same set across every drawing and check it in print.
+Start with 0.5 mm for walls you cut through, 0.35 mm for edges beyond the cut, 0.25 mm for small changes in depth and furniture, and 0.13 mm for floor patterns. These are the pen sizes in the University of Memphis student standards. At 1:200 and smaller, fill the walls solid. Check the result in print.
 
 ### What is poché in architecture?
 
 Poché is the fill inside the elements a plan or section cuts through, such as walls, slabs and the ground. It can be solid black, grey or left empty with a heavy outline; what matters is using one approach consistently.
+
+### Should a section be at the same scale as the plan?
+
+Yes, when they sit together on the board. At the same scale, and lined up, the jury can follow a wall from one drawing to the other. A second, larger section can then show detail at 1:50 or 1:20.
 
 ### Should architectural plans be in colour?
 
