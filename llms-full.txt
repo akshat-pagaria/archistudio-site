@@ -2168,13 +2168,13 @@ At least three that are really different, not three versions of one. Draw them a
 ---
 
 Source: https://archistudioai.com/guides/how-to-draw-a-section-perspective/
-Updated: 2026-12-18
+Updated: 2026-12-28
 
 # How to draw a section perspective: the cut, the vanishing point, people and light
 
 A section perspective is a building section with a one-point perspective behind it: the cut is drawn flat and to scale, and the rooms beyond it recede towards a single vanishing point. To draw one, cut through the most important spaces, place the vanishing point at eye height inside the room you most want to show, draw lines from every corner of the cut to that point, then fill the depth with the walls, openings, people and light that explain how the space is used. It shows the structure and the experience of a building in one drawing, which is why it so often becomes the hero image of a board.
 
-By Archi Studio · How we make our guides · Updated 18 December 2026 · first published 8 December 2026
+By Archi Studio · How we make our guides · Updated 28 December 2026 · first published 8 December 2026
 
 ## When it beats a plain section
 
@@ -2185,7 +2185,7 @@ A plain section is exact and quick to read: levels, heights, structure. A sectio
 - the relationship between inside and outside, or between levels;
 - a building where people and activity are the point: a market, a school, a library.
 
-If the idea is about structure or construction alone, a plain section or an exploded axonometric may say it more clearly. A section perspective takes most students at least a day, so choose one, and make it the best drawing on the board.
+If the idea is about structure or construction alone, a plain section or an exploded axonometric may say it more clearly. Allow at least a day for a section perspective, choose one, and make it the best drawing on the board.
 
 ## Choose where to cut
 
@@ -2211,9 +2211,32 @@ In a one-point perspective every line that runs into the depth of the building m
 - Draw the section at your chosen scale, usually 1:50 or 1:100, with the cut walls, floors and roof drawn heavily. Everything on this line is true size.
 - Draw the horizon line at eye height and mark the vanishing point on it.
 - Draw light construction lines from every corner of the cut (floor edges, ceiling edges, wall ends) to the vanishing point.
-- Choose the depth. Decide how far back the back wall is, then draw it as a smaller rectangle where it meets the construction lines. For an exact depth, use a measured perspective method; for a studio drawing, judging it by eye is usually fine as long as the proportions look right.
+- Choose the depth. Decide how far back the back wall is, then draw it as a smaller rectangle where it meets the construction lines. You can judge it by eye for a sketch. For a final drawing, measure it: the method is just below and takes two extra lines.
 - Add what sits in the depth: the back wall's windows and doors, columns, stairs, furniture. Their edges also run to the vanishing point.
 - Ink from front to back: the cut first, with the heaviest line, then the room edges with a medium line, then the furniture and textures with the lightest.
+
+### How to measure the depth
+
+You need one more point, M, on the horizon line. The distance from the vanishing point to M is how far back from the cut you are standing, at the drawing's scale.
+
+- Place M on the horizon, 7 m to the left of the vanishing point.
+- Mark the real depth on the floor line: 3.25 m to the right, starting from the bottom left corner of the room.
+- Join that mark to M. Where it crosses the line from the same corner to the vanishing point, you have the foot of the back wall.
+- Go up and across from there to draw the whole back wall. Use the same steps for a window, a column or a table.
+
+Aalto University's guide to perspective sections uses the same construction. To check your drawing, compare sizes. Something behind the cut shrinks to your distance ÷ (your distance + its depth):
+
+Size of an object behind the cut, compared with its size at the cut
+
+| You stand back | 3 m behind | 6 m behind | 12 m behind
+
+| 5 m | 63% | 45% | 29%
+
+| 10 m | 77% | 63% | 45%
+
+| 20 m | 87% | 77% | 63%
+
+Standing close makes the space look deep and dramatic, but stretches things near the edges. If the sides look pulled out of shape, move back.
 
 Keep the cut dominant. If the perspective behind it is as heavy as the section, the drawing loses its structure; the guide to presenting plans and sections has a line-weight set you can use.
 
@@ -2221,9 +2244,9 @@ Keep the cut dominant. If the perspective behind it is as heavy as the section, 
 
 Most 3D programs can produce the base for you. The method is the same in each: cut the model where you want the section, then set a perspective camera facing the cut, square to it, at eye height.
 
-- Rhino: add a clipping plane along the cut line, then use a perspective viewport looking straight at it.
-- SketchUp: use the Section Plane tool, set the camera to perspective and place it with Position Camera at eye height.
-- Revit: use a section box on a 3D perspective view, or a camera view, with the far side of the box at the cut line.
+- Rhino: run ClippingPlane along the cut line. The triangles on the plane point to the side that stays visible. Then use a perspective viewport looking straight at it.
+- SketchUp: place a section plane, right-click it and choose Align View to turn the camera square to the cut. Set the camera to Perspective, then pan up or down to eye height. Section Fill colours the cut for you.
+- Revit: on a plan, use View > 3D View > Camera, set the offset to eye height and aim straight at the cut. Then turn on the section box and pull the side nearest to you back to the cut line.
 
 Export the view as an image or as lines and finish it by hand or in a drawing program. Software views look mechanical until you add the cut in solid black or a dark fill, people, textures and light; that finishing is most of the work. The layer order and cut fill in rendering a flat section in Photoshop work here too.
 
@@ -2256,7 +2279,7 @@ Usually 1:50 for a single room or a small building, so people and furniture can 
 
 ### How long does a section perspective take to draw?
 
-Most students need at least a day for a finished section perspective, by hand or from a 3D model, because the people, light and line weights take longer than the construction. Choose one cut, and make it the best drawing on the board rather than drawing several quickly.
+Allow at least a day for a finished section perspective, by hand or from a 3D model, because the people, light and line weights take longer than the construction. Choose one cut, and make it the best drawing on the board rather than drawing several quickly.
 
 ### Can I make a section perspective in SketchUp, Rhino or Revit?
 
