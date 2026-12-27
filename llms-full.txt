@@ -1917,13 +1917,13 @@ A soft pencil such as 2B or 4B for loose sketches and tone, and an HB for lighte
 ---
 
 Source: https://archistudioai.com/guides/how-to-choose-an-architecture-thesis-topic/
-Updated: 2026-12-15
+Updated: 2026-12-27
 
 # How to choose an architecture thesis topic: a question, a site and a programme
 
 A good architecture thesis topic is not a building type or a theme on its own; it is a question you care about, pinned to a real site and a programme that lets you answer it through design. Start from something you have noticed or want to change, narrow it until it fits one site and one building or place, then test it: can you visit the site and get drawings and data, is there a design question rather than only research, and does the scale fit the time you have? Write it down as a one-page proposal and discuss it with your tutor before you commit.
 
-By Archi Studio · How we make our guides · Updated 15 December 2026
+By Archi Studio · How we make our guides · Updated 27 December 2026 · first published 15 December 2026
 
 ## What a thesis topic has to do
 
@@ -1982,6 +1982,10 @@ Before your first thesis tutorial, fit the topic on one page:
 - the programme, as a short list of spaces and users;
 - three precedents, one line each on what you will learn from them;
 - what you will produce: the main drawings and models you expect.
+
+Schools ask for much the same. The University of Washington sets a one-page statement in five parts: title, problem, thesis, project and methods. It also tells students to make sure others have already explored their line of inquiry, because you will need work to build on.
+
+For the drawings, look at what your school requires at the end and plan back from it. As one example, the University of British Columbia's 2023–24 handbook asked for at least three plans and two sections, each set at two or more scales, with diagrams and a thesis statement of no more than 50 words.
 
 A page like this makes a tutorial useful, because the tutor can react to something specific. It also becomes the start of your thesis statement later; our guide to writing a project statement shows how to turn it into the text on your boards.
 
@@ -4272,13 +4276,13 @@ Yes. A 2D CAD section or a flat, straight scan of a hand drawing is enough, beca
 ---
 
 Source: https://archistudioai.com/guides/how-to-write-an-architecture-project-statement/
-Updated: 2026-11-24
+Updated: 2026-12-27
 
 # How to write an architecture project statement (with examples)
 
 An architecture project statement is a short text, usually 100 to 200 words, that tells a stranger what your project is and why it takes the form it does. It should say four things in order: the problem or condition the project answers, the site and programme in one line, the idea, and two or three moves in the building that carry that idea out. Write it in plain, present-tense sentences, cut anything the drawings can't back up, then shorten it for where it will be read: a jury board, a portfolio page or a competition entry.
 
-By Archi Studio · How we make our guides · Updated 24 November 2026
+By Archi Studio · How we make our guides · Updated 27 December 2026 · first published 24 November 2026
 
 ## What a project statement is for
 
@@ -4305,6 +4309,22 @@ If you are stuck, fill in five sentences:
 - Sentences 4 and 5, the moves (40 to 80 words together): the plan, section or material decisions that follow from the idea.
 
 That gives roughly 100 to 180 words. Once it reads well you can change the order, for example to open with the idea, but never drop one of the four parts.
+
+### Word limits schools and competitions really set
+
+These are published examples we opened in December 2026. Yours may differ, so check your own brief.
+
+Published word limits for project texts
+
+| Who asks | For what | Limit
+
+| ACSA steel competition 2026 | Design essay, plus a separate summary of the spaces | 300 words each
+
+| ACSA Design for Aging 2026 | Design essay, plus a separate summary of the spaces | 300 words each
+
+| University of British Columbia, M.Arch 2023–24 | Thesis statement shown with the final project | 50 words
+
+Fifty words is about two sentences. So write the long version first, then practise cutting it to the idea and one move.
 
 ## Tone and voice
 
@@ -4355,7 +4375,7 @@ The reader didn't set the brief and won't hear you talk. Each project's opening 
 
 ### For a competition
 
-Follow the word limit exactly and answer the question the competition asks, in its own words where you can. If it is anonymous, as many are, leave out your name, your school and anything else that identifies you. Panels read many entries, so put the idea first. The made-up example above, cut to 50 words for an imaginary competition on shared space in housing:
+Follow the word limit exactly and answer the question the competition asks, in its own words where you can. If it is anonymous, as many are, leave out your name, your school and anything else that identifies you. The two ACSA competitions above also say the drawings must explain the project by themselves, without leaning on the essay. Panels read many entries, so put the idea first. The made-up example above, cut to 50 words for an imaginary competition on shared space in housing:
 
 Most of the time in a launderette is spent waiting, so this one is designed around the wait. On the empty corner of a 1970s estate, the machines line the back wall and the rest is a public room facing the street, under a canopy shared with the bus stop.
 
