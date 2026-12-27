@@ -2697,13 +2697,13 @@ Send a PDF unless the school or firm asks otherwise, kept within its file size l
 ---
 
 Source: https://archistudioai.com/guides/how-to-make-an-architecture-presentation-board-in-indesign/
-Updated: 2026-12-21
+Updated: 2026-12-27
 
 # How to make an architecture presentation board in InDesign: A1 setup to PDF
 
 To make an architecture presentation board in InDesign, create a 594 × 841 mm print document with margins, columns and bleed set in the New Document dialog, put the grid and title strip on a parent page, place every drawing with File > Place so it stays linked at its true scale, and set all text with paragraph styles. Then run the Preflight panel, package the file, and export an Adobe PDF (Print) at full size.
 
-By Archi Studio · How we make our guides · Updated 21 December 2026
+By Archi Studio · How we make our guides · Updated 27 December 2026 · first published 21 December 2026
 
 ## Why build an architecture board in InDesign?
 
@@ -2839,13 +2839,13 @@ Use the preset your print shop recommends. If they have none, High Quality Print
 ---
 
 Source: https://archistudioai.com/guides/how-to-make-an-architecture-presentation-board-in-photoshop/
-Updated: 2026-12-19
+Updated: 2026-12-27
 
 # How to make an architecture presentation board in Photoshop: A1 setup to print
 
 To make an architecture presentation board in Photoshop, create a 594 × 841 mm canvas at 150 to 300 pixels per inch in RGB, draw a column grid with View > New Guide Layout, place every drawing as a smart object at its true scale, group the layers by board area, and save a copy as a Photoshop PDF at full size. Most boards that print badly were set up badly in the first five minutes, not designed badly.
 
-By Archi Studio · How we make our guides · Updated 19 December 2026
+By Archi Studio · How we make our guides · Updated 27 December 2026 · first published 19 December 2026
 
 ## Is Photoshop the right tool for a board?
 
