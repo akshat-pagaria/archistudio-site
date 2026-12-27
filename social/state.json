@@ -136,6 +136,23 @@
     }
    },
    "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/51974721339"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "value",
+   "topic_key": "guide:how-to-present-at-a-desk-crit-or-pin-up",
+   "title": "Desk crit script: ask one sharp question about unfinished work",
+   "hook": "Stop asking your tutor *“What do you think?”*",
+   "slides": 8,
+   "platforms": {
+    "x": {
+     "made": "browser",
+     "images": 4,
+     "ai_images": false,
+     "run_id": "52141307271"
+    }
+   },
+   "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/52141307271"
   }
  ]
 }
