@@ -1,4 +1,22 @@
-# Founder Reels (version 2, 27 Dec 2026)
+# Founder Reels (version 3, 27 Dec 2026)
+
+The owner on version 2: "the videos seem fine, but you've completely blurred my screen... what is the point of me being
+there?" They asked for the screen to stay empty and visible, with the graphics on the keyboard and above the screen.
+
+- **Screen:** sharp, steadied, and always clear of graphics. `founder_shot.py` finds the laptop screen in every frame, takes
+  the hand-shake out and slides the picture so the screen sits in the middle zone.
+- **Above it:** a two-line headline for each point. **On the keyboard:** captions, then one card or row of cards.
+- **Colour:** the clips are HDR. They are now converted properly, so lime, coral and the owner's hand look right.
+- **Hidden:** only the bookmarks bar and the pop-ups in the screen's top right corner (one names an account).
+- **Seen on screen:** the site's own "From our previous customers" section, because the owner scrolls to it as they speak.
+  Our graphics still make no customer claim; they show the Law Garden sample with its label.
+- Files: `~/Desktop/archistudio-reels/founder-v3/`. Voice, lengths, facts and sounds are the same as version 2.
+- For the next filming: turn off notifications, use a clean browser window, light mode (the site is light only now), a brighter
+  room, and hold still for two seconds on each screen.
+
+---
+
+## Version 2 (27 Dec 2026), replaced
 
 The first cuts (a split screen: product picture on top, footage below) were turned down by the owner on 27 Dec 2026:
 "looking like a shabby job". Version 2 keeps the owner's own voice and changes everything you see:

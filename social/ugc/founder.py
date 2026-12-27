@@ -5,8 +5,9 @@ The owner films the laptop and talks. This script cuts the voice (word-accurate,
 times), levels it, and writes what the Remotion project in reel-studio/ needs for each Reel:
 
     reel-studio/public/<reel>/voice.m4a   the cut voice
-    reel-studio/public/<reel>/bg.mp4      the same footage, blurred: the full-screen backdrop
     reel-studio/src/data/<reel>.json      when each word is said, for captions and for timing the cards
+
+The picture comes from step 2, founder_shot.py.
 
     python3 social/ugc/founder.py              # every Reel
     cd social/ugc/reel-studio && npx remotion render FounderBoard out/founder-board.mp4
@@ -24,26 +25,20 @@ RAW = Path.home() / "Downloads"
 DATA = HERE / "founder"
 STUDIO = HERE / "reel-studio"
 FPS = 30
-TAIL = 75  # extra frames of backdrop after the voice ends
 SR = 48000
 
 # segs: (first word, last word) of the transcript, in playing order.  fix: caption spelling.  emph: lime words.
 # drop: (word, from, to): seconds after that word starts to cut out (an "uh" between two words).
-# foot: per seg (footage start, or None for "same moment as the voice"; second value unused now the footage is only a blurred backdrop).
 REELS = {
     "board": dict(clip="IMG_5386.MOV", tr="a5386.json",
                   segs=[(96, 106), (7, 17), (113, 130), (70, 77), (133, 148)],
-                  fix={127: "jury-ready", 128: "", 14: "architecture", 96: "There's", 7: "This", 113: "You", 70: "Then"}, emph={100, 101, 127, 77, 138, 146},
-                  foot=[(None, 670), (11.0, 600), (None, 710), (36.0, 660), (None, 690)]),
+                  fix={127: "jury-ready", 128: "", 14: "architecture", 96: "There's", 7: "This", 113: "You", 70: "Then"}, emph={100, 101, 127, 77, 138, 146}),
     "board-short": dict(clip="IMG_5386.MOV", tr="a5386.json",
                         segs=[(96, 106), (113, 130)],
-                        fix={127: "jury-ready", 128: "", 96: "There's", 113: "You"}, emph={100, 101, 127},
-                        foot=[(None, 670), (None, 710)]),
+                        fix={127: "jury-ready", 128: "", 96: "There's", 113: "You"}, emph={100, 101, 127}),
     "portfolio": dict(clip="IMG_5387.MOV", tr="a5387.json",
                       segs=[(32, 47), (48, 64), (65, 65), (66, 69), (12, 18), (84, 97), (98, 101), (106, 107)],
-                      fix={12: "We've", 98: "and", 48: "And"}, emph={36, 44, 56, 67, 69, 17, 18, 97, 101}, drop=[(64, 0.25, 1.45)],
-                      foot=[(None, 790), (None, 720), (None, 720), (None, 810), (None, 800), (None, 730),
-                            (47.0, 620), (49.3, 700)]),
+                      fix={12: "We've", 98: "and", 48: "And"}, emph={36, 44, 56, 67, 69, 17, 18, 97, 101}, drop=[(64, 0.25, 1.45)]),
 }
 
 
@@ -69,18 +64,12 @@ def prep(key: str) -> None:
         segs.append(dict(a=a, b=b, s=s, n=n, at=t)); t += n / FPS
 
     # the voice, cut and levelled, as one array
-    auds, bgs = [], []
+    auds = []
     for i, x in enumerate(segs):
-        fs, _ = r["foot"][i]
-        fs = x["s"] if fs is None else fs
         d = x["n"] / FPS
-        n = x["n"] + (TAIL if i == len(segs) - 1 else 0)
-        run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", f"{fs:.3f}", "-i", str(clip), "-frames:v", str(n), "-an",
-             "-vf", f"fps={FPS},scale=270:480,gblur=sigma=4,eq=saturation=1.25:gamma=1.15,scale=540:960",
-             "-c:v", "libx264", "-crf", "17", "-preset", "fast", "-pix_fmt", "yuv420p", str(tmp / f"b{i}.mp4")])
         run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", f"{x['s']:.3f}", "-t", f"{d:.4f}", "-i", str(clip), "-vn", "-ac", "1",
              "-ar", str(SR), "-af", f"afade=t=in:d=0.02,afade=t=out:st={d - 0.03:.4f}:d=0.03", str(tmp / f"a{i}.wav")])
-        bgs.append(tmp / f"b{i}.mp4"); auds.append(tmp / f"a{i}.wav")
+        auds.append(tmp / f"a{i}.wav")
     (tmp / "a.txt").write_text("".join(f"file '{p}'\n" for p in auds))
     run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(tmp / "a.txt"),
          "-af", "highpass=f=90,afftdn=nf=-25,loudnorm=I=-15:TP=-1.5:LRA=11", "-ar", str(SR), "-ac", "1", "-c:a", "pcm_s16le", str(tmp / "v1.wav")])
@@ -133,9 +122,6 @@ def prep(key: str) -> None:
     (STUDIO / "src" / "data" / f"{key}.json").write_text(json.dumps(
         dict(fps=FPS, frames=total, segs=[dict(a=x["a"], b=x["b"], at=round(shift(x["at"]), 3), n=x["n"]) for x in segs], words=tl), indent=1))
 
-    (tmp / "bg.txt").write_text("".join(f"file '{p}'\n" for p in bgs))
-    run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(tmp / "bg.txt"), "-frames:v", str(total + TAIL),
-         "-c", "copy", "-movflags", "+faststart", str(out / "bg.mp4")])
     print(f"{key}: {total / FPS:.1f}s of voice ({sum(b - a for a, b in merged):.1f}s of pauses out), {len(tl)} words -> {out}")
 
 

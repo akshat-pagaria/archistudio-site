@@ -88,27 +88,17 @@ export const Spark: React.FC<{size: number; color?: string; style?: React.CSSPro
   </svg>
 );
 
-/** The owner's own footage, blurred and warmed: it moves behind everything, and hides the browser bar. */
-export const Backdrop: React.FC<{src: string}> = ({src}) => {
-  const frame = useCurrentFrame();
-  return (
-    <AbsoluteFill style={{background: C.ink, overflow: 'hidden'}}>
-      <AbsoluteFill style={{scale: String(1.14 + frame * 0.00012), filter: 'blur(9px) brightness(1.32) saturate(1.3)'}}>
-        <Video src={staticFile(src)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
-      </AbsoluteFill>
-      <AbsoluteFill style={{background: 'linear-gradient(155deg, rgba(255,216,77,0.26) 0%, rgba(255,90,54,0.24) 100%)'}} />
-      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(27,26,23,0.5) 0%, rgba(27,26,23,0.08) 24%, rgba(27,26,23,0.08) 60%, rgba(27,26,23,0.62) 100%)'}} />
-    </AbsoluteFill>
-  );
-};
+/** Where things may go: a headline above the laptop screen, everything else on the keyboard. The screen itself stays clear. */
+export const TOP = 150;
+export const SHELF = {x: 60, y: 1264, w: 900, h: 296};
 
-export const BrandChip: React.FC<{out: number}> = ({out}) => (
-  <Pop at={0} out={out} x={70} y={208} dy={-40} float={0} exit="up">
-    <div style={{display: 'inline-flex', alignItems: 'center', gap: 14, background: C.cream, border: `4px solid ${C.ink}`, borderRadius: 22, boxShadow: `6px 6px 0 ${C.ink}`, padding: '10px 22px 10px 10px'}}>
-      <Img src={staticFile('img/logo.png')} style={{width: 52, height: 52, borderRadius: 13, border: `3px solid ${C.ink}`}} />
-      <div style={{fontFamily: DISPLAY, fontWeight: 800, fontSize: 34, letterSpacing: '-0.02em', color: C.ink}}>Archi Studio</div>
-    </div>
-  </Pop>
+/** The owner's own footage, sharp and steadied by founder_shot.py. Only the strips behind the words are darkened. */
+export const Footage: React.FC<{src: string}> = ({src}) => (
+  <AbsoluteFill style={{background: C.ink}}>
+    <Video src={staticFile(src)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+    <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(27,26,23,0.55) 0px, rgba(27,26,23,0.45) 240px, rgba(27,26,23,0) 350px)'}} />
+    <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(27,26,23,0) 1130px, rgba(27,26,23,0.45) 1260px, rgba(27,26,23,0.6) 1920px)'}} />
+  </AbsoluteFill>
 );
 
 type Bit = string | {hi: string};
@@ -138,8 +128,8 @@ export const Headline: React.FC<{lines: Bit[][]; at: number; out?: number; y: nu
               if (typeof bit === 'string') return <span key={bi}>{bit}</span>;
               const wipe = interpolate(frame, [(hiAt ?? at) + 2, (hiAt ?? at) + 11], [0, 1], {...clamp, easing: SHIFT});
               return (
-                <span key={bi} style={{position: 'relative', display: 'inline-block', padding: `0 ${size * 0.14}px`, margin: `0 ${-size * 0.06}px`}}>
-                  <span style={{position: 'absolute', inset: `${size * 0.08}px 0 ${size * 0.02}px 0`, background: C.lime, border: `4px solid ${C.ink}`, borderRadius: size * 0.2, rotate: '-1.5deg', scale: `${wipe} 1`, transformOrigin: '0% 50%', opacity: wipe > 0.02 ? 1 : 0}} />
+                <span key={bi} style={{position: 'relative', display: 'inline-block', padding: `0 ${size * 0.2}px 0 ${size * 0.14}px`, margin: `0 ${-size * 0.06}px`}}>
+                  <span style={{position: 'absolute', inset: `${size * 0.07}px 0 ${-size * 0.07}px 0`, background: C.lime, border: `4px solid ${C.ink}`, borderRadius: size * 0.2, rotate: '-1.5deg', scale: `${wipe} 1`, transformOrigin: '0% 50%', opacity: wipe > 0.02 ? 1 : 0}} />
                   <span style={{position: 'relative', color: wipe > 0.55 ? C.ink : base, textShadow: wipe > 0.55 || ink ? 'none' : `5px 5px 0 ${C.ink}`}}>{bit.hi}</span>
                 </span>
               );
@@ -170,7 +160,7 @@ const chunksOf = (d: ReelData) => {
 };
 
 /** Word-by-word captions: the owner's own words, the word being said in lime. */
-export const Captions: React.FC<{data: ReelData; y?: number}> = ({data, y = 1352}) => {
+export const Captions: React.FC<{data: ReelData; y?: number}> = ({data, y = 1140}) => {
   const frame = useCurrentFrame();
   const t = frame / FPS;
   const {out: chunks} = React.useMemo(() => chunksOf(data), [data]);
@@ -184,7 +174,7 @@ export const Captions: React.FC<{data: ReelData; y?: number}> = ({data, y = 1352
   const c = chunks[k];
   const a = pop(frame, Math.round(c[0].t * FPS) - 1, {damping: 15, stiffness: 220, mass: 0.5});
   return (
-    <div style={{position: 'absolute', left: 40, right: 40, top: y, height: 110, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 36, scale: String(0.9 + 0.1 * a), opacity: Math.min(1, a * 4)}}>
+    <div style={{position: 'absolute', left: 40, right: 40, top: y, height: 96, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 36, scale: String(0.9 + 0.1 * a), opacity: Math.min(1, a * 4)}}>
       {c.map((w, n) => {
         const said = t >= w.t - 0.03;
         const now = said && t < (c[n + 1]?.t ?? w.e + 0.5) - 0.03;
@@ -194,7 +184,7 @@ export const Captions: React.FC<{data: ReelData; y?: number}> = ({data, y = 1352
           <span
             key={w.i}
             style={{
-              fontFamily: DISPLAY, fontWeight: 800, fontSize: 74, letterSpacing: '-0.03em', lineHeight: 1,
+              fontFamily: DISPLAY, fontWeight: 800, fontSize: 68, letterSpacing: '-0.03em', lineHeight: 1,
               color: now || (said && w.emph) ? C.lime : C.cream, opacity: said ? 1 : 0.55,
               WebkitTextStroke: `11px ${C.ink}`, paintOrder: 'stroke fill', textShadow: `0 7px 0 ${C.ink}`,
               scale: String(now ? 1 + 0.06 * p : 1), translate: `0px ${now ? -6 * p : 0}px`,
@@ -287,7 +277,6 @@ export const Flyer: React.FC<{at: number; fly: number; x: number; y: number; w: 
   );
 };
 
-const DROP_W = 860;
 /** The site's own drop box. It bumps when a file lands, then turns into a progress bar. */
 export const DropZone: React.FC<{at: number; out: number; moveAt: number; y0: number; y1: number; lands: number[]; busyAt: number; title: string; sub: string; busy: string}> = ({at, out, moveAt, y0, y1, lands, busyAt, title, sub, busy: busyTitle}) => {
   const frame = useCurrentFrame();
@@ -299,9 +288,9 @@ export const DropZone: React.FC<{at: number; out: number; moveAt: number; y0: nu
   const busy = frame >= busyAt;
   const fill = interpolate(frame, [busyAt, out], [0.06, 1], clamp);
   return (
-    <div style={{position: 'absolute', left: (1080 - DROP_W) / 2, top: y0 + (y1 - y0) * m, width: DROP_W, height: 170, zIndex: 3, opacity: Math.min(1, a * 3) * (1 - b), scale: String((0.85 + 0.15 * a) * (1 + 0.05 * Math.min(1.4, bump)) * (1 - 0.4 * b))}}>
-      <div style={{width: '100%', height: '100%', boxSizing: 'border-box', background: busy ? C.sun : C.white, border: `5px dashed ${C.ink}`, borderRadius: 34, display: 'flex', alignItems: 'center', gap: 30, padding: '0 36px'}}>
-        <div style={{width: 96, height: 96, borderRadius: 26, background: C.lime, border: `5px solid ${C.ink}`, boxShadow: `5px 5px 0 ${C.ink}`, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0}}>
+    <div style={{position: 'absolute', left: SHELF.x, top: y0 + (y1 - y0) * m, width: SHELF.w, height: 146, zIndex: 3, opacity: Math.min(1, a * 3) * (1 - b), scale: String((0.85 + 0.15 * a) * (1 + 0.05 * Math.min(1.4, bump)) * (1 - 0.4 * b))}}>
+      <div style={{width: '100%', height: '100%', boxSizing: 'border-box', background: busy ? C.sun : C.white, border: `5px dashed ${C.ink}`, borderRadius: 34, display: 'flex', alignItems: 'center', gap: 30, padding: '0 30px'}}>
+        <div style={{width: 88, height: 88, borderRadius: 24, background: C.lime, border: `5px solid ${C.ink}`, boxShadow: `5px 5px 0 ${C.ink}`, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0}}>
           {busy ? (
             <Spark size={56} style={{rotate: `${frame * 9}deg`}} />
           ) : (
@@ -311,40 +300,17 @@ export const DropZone: React.FC<{at: number; out: number; moveAt: number; y0: nu
           )}
         </div>
         <div style={{flex: 1}}>
-          <div style={{fontFamily: DISPLAY, fontWeight: 800, fontSize: 52, letterSpacing: '-0.03em', color: C.ink, whiteSpace: 'nowrap'}}>{busy ? busyTitle : title}</div>
+          <div style={{fontFamily: DISPLAY, fontWeight: 800, fontSize: 48, letterSpacing: '-0.03em', lineHeight: 1.1, color: C.ink, whiteSpace: 'nowrap'}}>{busy ? busyTitle : title}</div>
           {busy ? (
             <div style={{marginTop: 14, height: 20, borderRadius: 10, border: `4px solid ${C.ink}`, background: C.white, overflow: 'hidden'}}>
               <div style={{width: `${fill * 100}%`, height: '100%', background: C.coral}} />
             </div>
           ) : (
-            <div style={{fontFamily: BODY, fontWeight: 500, fontSize: 36, color: C.ink, opacity: 0.75, marginTop: 4}}>{sub}</div>
+            <div style={{fontFamily: BODY, fontWeight: 500, fontSize: 34, lineHeight: 1.2, color: C.ink, opacity: 0.75, marginTop: 2}}>{sub}</div>
           )}
         </div>
       </div>
     </div>
-  );
-};
-
-/** The product card: logo, tool name, the site's own headline, one line. The drop box sits in its lower part. */
-export const ProductCard: React.FC<{at: number; out: number; tool: string; lines: (string | {hi: string})[][]; size: number; hiAt: number; lineAt: number; children: React.ReactNode}> = ({at, out, tool, lines, size, hiAt, lineAt, children}) => {
-  const frame = useCurrentFrame();
-  const l = pop(frame, lineAt, {damping: 14});
-  return (
-    <Pop at={at} out={out} x={80} y={372} w={920} h={800} float={0}>
-      <Card pad="44px 48px">
-        <div style={{display: 'flex', alignItems: 'center', gap: 22}}>
-          <Img src={staticFile('img/logo.png')} style={{width: 92, height: 92, borderRadius: 24, border: `5px solid ${C.ink}`, boxShadow: `6px 6px 0 ${C.ink}`}} />
-          <div>
-            <div style={{fontFamily: DISPLAY, fontWeight: 800, fontSize: 50, letterSpacing: '-0.03em', color: C.ink, lineHeight: 1}}>Archi Studio</div>
-            <Label size={24} style={{marginTop: 8, opacity: 0.7}}>{tool}</Label>
-          </div>
-        </div>
-        <div style={{position: 'relative', height: lines.length * size * 1.1 + 26, marginTop: 30}}>
-          <Headline ink at={at + 3} y={0} x={0} size={size} hiAt={hiAt} lines={lines} />
-        </div>
-        <div style={{fontFamily: BODY, fontWeight: 500, fontSize: 42, lineHeight: 1.25, color: C.ink, opacity: Math.min(1, l * 3), translate: `0px ${(1 - l) * 40}px`}}>{children}</div>
-      </Card>
-    </Pop>
   );
 };
 
