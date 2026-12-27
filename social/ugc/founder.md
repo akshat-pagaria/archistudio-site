@@ -1,3 +1,35 @@
+# Founder Reels (version 2, 27 Dec 2026)
+
+The first cuts (a split screen: product picture on top, footage below) were turned down by the owner on 27 Dec 2026:
+"looking like a shabby job". Version 2 keeps the owner's own voice and changes everything you see:
+
+- **Backdrop:** the owner's footage fills the screen, blurred and warmed. It still moves, and the browser bar, bookmarks and
+  pop-ups can no longer be read.
+- **Cards on top:** cream cards, ink outlines, hard shadows, lime, coral and sun (the site's Highlighter look), in Bricolage
+  Grotesque and DM Sans. One point per beat, each card springing in on the word that names it.
+- **Made from the product's own things:** the night-before to-do list, the site's drop box, the sample's real sheets flying
+  into it, the real A1 board springing out, the list ticked off.
+- **Captions:** the owner's words, word by word, the word being said in lime. No text sits on a picture.
+- **Voice:** same fact-checked lines as before, with pauses of a third of a second or more taken out (board 1.4 s, portfolio
+  2.5 s, including one "uh").
+- **Sounds:** three very quiet ones made in `founder.py` (pop, tick, chime). No music: add a trending sound in Instagram.
+
+| Reel | File (`~/Desktop/archistudio-reels/founder-v2/`) | Length | Beats |
+|---|---|---|---|
+| Board | `founder-board.mp4` | 22.7 s | hook + to-do list, product card, sheets in and board out, list ticked off, sample work, end card |
+| Board, short | `founder-board-short.mp4` | 11.6 s | hook + to-do list, sheets in and board out, end card |
+| Portfolio | `founder-portfolio.mp4` | 25.4 s | ten loose PDFs, one book, where it goes, product card, files in and price, the book out, end card |
+
+How it is made: `founder.py` cuts the voice and writes the timing; `reel-studio/` (Remotion) draws the pictures. See
+`reel-studio/README.md`. Left out on purpose: the customer quotes shown on the site (the facts file says no reviews may be
+claimed), the portfolio demo pages (other people's CC BY projects) and every "editable / PowerPoint / InDesign" line in the
+portfolio clip (that tool gives PDFs only).
+
+---
+
+Below: the notes from version 1 (research, what was cut from the clips and why, posting captions, filming tips). The
+split-screen layout they describe is no longer used.
+
 # Founder Reels: the owner's own clips, cut for Reels (27 Dec 2026)
 
 The owner filmed two one-minute clips on a phone: the laptop screen, a hand pointing, and their own voice explaining
