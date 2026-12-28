@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "how": "reach = IG accounts reached + FB people reached; saved = IG saves; shares = IG + FB shares. Averages per post by kind. 'top' feeds the writer.",
  "by_kind": {
   "value": {
+   "reach": 0.0,
+   "saved": 0.0,
+   "shares": 0.0,
+   "posts": 7
+  },
+  "product": {
    "reach": 0.0,
    "saved": 0.0,
    "shares": 0.0,
@@ -27,6 +33,69 @@
    "reach": 0,
    "saved": 0,
    "shares": 0
+  },
+  {
+   "date": "2026-12-21",
+   "title": "InDesign A1 board: linked drawings that survive late changes",
+   "kind": "value",
+   "topic_key": "guide:how-to-make-an-architecture-presentation-board-in-indesign",
+   "reach": 0,
+   "saved": 0,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Before → after: six loose sheets become one A1 jury board",
+   "kind": "product",
+   "topic_key": "product-six-sheets-to-one-board",
+   "reach": 0,
+   "saved": 0,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Rendered floor plan: fix the collage look in Photoshop",
+   "kind": "value",
+   "topic_key": "guide:how-to-render-a-floor-plan-in-photoshop",
+   "reach": 0,
+   "saved": 0,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Rendered section: five greys that show depth in Photoshop",
+   "kind": "value",
+   "topic_key": "guide:how-to-render-a-section-in-photoshop",
+   "reach": 0,
+   "saved": 0,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-25",
+   "title": "What to say when you don't know a juror's answer",
+   "kind": "value",
+   "topic_key": "guide:architecture-jury-questions-and-answers",
+   "reach": 0,
+   "saved": 0,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Before and after: grey floor plan to clean board plan",
+   "kind": "product",
+   "topic_key": "product-plan-before-after",
+   "reach": 0,
+   "saved": 0,
+   "shares": 0
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Desk crit script: ask one sharp question about unfinished work",
+   "kind": "value",
+   "topic_key": "guide:how-to-present-at-a-desk-crit-or-pin-up",
+   "reach": 0,
+   "saved": 0,
+   "shares": 0
   }
  ],
  "posts": [
@@ -44,6 +113,69 @@
    "kind": "value",
    "topic_key": "guide:how-to-print-an-a1-architecture-sheet",
    "title": "Printing an A1 board: 7 checks before the print shop",
+   "saved": 0,
+   "shares": 0,
+   "reach": 0
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "value",
+   "topic_key": "guide:how-to-make-an-architecture-presentation-board-in-indesign",
+   "title": "InDesign A1 board: linked drawings that survive late changes",
+   "saved": 0,
+   "shares": 0,
+   "reach": 0
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "product",
+   "topic_key": "product-six-sheets-to-one-board",
+   "title": "Before → after: six loose sheets become one A1 jury board",
+   "saved": 0,
+   "shares": 0,
+   "reach": 0
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "value",
+   "topic_key": "guide:how-to-render-a-floor-plan-in-photoshop",
+   "title": "Rendered floor plan: fix the collage look in Photoshop",
+   "saved": 0,
+   "shares": 0,
+   "reach": 0
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "value",
+   "topic_key": "guide:how-to-render-a-section-in-photoshop",
+   "title": "Rendered section: five greys that show depth in Photoshop",
+   "saved": 0,
+   "shares": 0,
+   "reach": 0
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "value",
+   "topic_key": "guide:architecture-jury-questions-and-answers",
+   "title": "What to say when you don't know a juror's answer",
+   "saved": 0,
+   "shares": 0,
+   "reach": 0
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "product",
+   "topic_key": "product-plan-before-after",
+   "title": "Before and after: grey floor plan to clean board plan",
+   "saved": 0,
+   "shares": 0,
+   "reach": 0
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "value",
+   "topic_key": "guide:how-to-present-at-a-desk-crit-or-pin-up",
+   "title": "Desk crit script: ask one sharp question about unfinished work",
    "saved": 0,
    "shares": 0,
    "reach": 0
