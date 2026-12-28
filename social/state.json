@@ -153,6 +153,23 @@
     }
    },
    "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/52141307271"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "value",
+   "topic_key": "guide:hand-sketching-for-architecture-students",
+   "title": "Why your sketch looks wrong: proportion, eye line, tone",
+   "hook": "Your sketch looks wrong. It's *not your lines*.",
+   "slides": 9,
+   "platforms": {
+    "x": {
+     "made": "browser",
+     "images": 4,
+     "ai_images": false,
+     "run_id": "52382764420"
+    }
+   },
+   "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/52382764420"
   }
  ]
 }
