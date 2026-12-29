@@ -170,6 +170,23 @@
     }
    },
    "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/52382764420"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "value",
+   "topic_key": "guide:architecture-school-application-portfolio",
+   "title": "Application portfolio: 12 pieces to make at home",
+   "hook": "Applying to architecture? *Leave out* the house plans.",
+   "slides": 9,
+   "platforms": {
+    "x": {
+     "made": "browser",
+     "images": 4,
+     "ai_images": false,
+     "run_id": "52580491306"
+    }
+   },
+   "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/52580491306"
   }
  ]
 }
