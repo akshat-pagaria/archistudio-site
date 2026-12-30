@@ -1522,13 +1522,13 @@ Yes. The same size, margins, grid, title position and type make a set of boards 
 ---
 
 Source: https://archistudioai.com/guides/architecture-presentation-fonts-and-colours/
-Updated: 2026-11-10
+Updated: 2026-12-31
 
 # Fonts and colours for architecture presentation boards: a simple system that reads
 
 The safest system for an architecture board is one plain sans-serif family in two weights, about four text sizes that are clearly different from each other, and a small palette: near-black for text and lines, greys, the colours of your real materials, and one accent colour with one meaning. That is enough to make a board look designed. The rest is testing: print part of the board at full size before the final plot, and check the colours on paper, not on screen.
 
-By Archi Studio · How we make our guides · Updated 10 November 2026
+By Archi Studio · How we make our guides · Updated 31 December 2026 · first published 10 November 2026
 
 ## Why a system beats a favourite font
 
@@ -1542,8 +1542,8 @@ A sans-serif with several weights covers everything a board needs: a heavy weigh
 
 Fonts you probably already have:
 
-- On a Mac: Helvetica, Helvetica Neue, Futura, Avenir and Gill Sans come with macOS.
-- On Windows: Arial, Calibri, Segoe UI and Bahnschrift (a DIN-style family) come with Windows 10 and 11.
+- On a Mac: Helvetica, Helvetica Neue, Futura, Avenir and Gill Sans come with macOS (Apple's list).
+- On Windows: Arial, Calibri, Segoe UI and Bahnschrift (a DIN-style family) come with Windows (Windows 11 list).
 
 Free fonts from Google Fonts, under open licences that allow print and commercial use:
 
@@ -1553,20 +1553,31 @@ Free fonts from Google Fonts, under open licences that allow print and commercia
 
 Check the licence of anything else you download, and remember that the plotting computer may not have your font. Export the board as a PDF with fonts embedded or converted to outlines; our guide to sheet sizes and export covers the steps.
 
+An architecture department says the same: New York City College of Technology tells its students that one font is usually enough and two is the most to use, ideally from a large family so that bold comes from the same design.
+
 ### When a serif works
 
 Serif fonts aren't wrong on a board. A serif for the title, or for a longer written statement, can suit a project about history, craft or a particular place, with a sans-serif for everything else. Keep it to that one pairing. What rarely works is a novelty font: a stencil for the title, or a "handwriting" font next to your real sketches, which looks like a costume beside the genuine thing.
 
 ## Four sizes, two weights
 
-Most boards need only four kinds of text:
+Most boards need only four kinds of text. What decides each size is how far away the reader stands. A table by Science Buddies, published by Washington University for its poster service, gives 8 pt as the smallest comfortable size at 0.35 m, 16 pt at 0.7 m and 32 pt at 1.5 m. So the size grows in step with the distance: about 23 pt for every metre, or 7 pt for every foot.
 
-- Title: the project name, large enough to read from across the room. On A1 that is often 60 pt or more.
-- Statement and headings: the idea in a sentence or two, and the names of parts of the board, around 20 to 30 pt.
-- Body text: short paragraphs of explanation, around 14 to 18 pt on A1.
-- Captions and labels: drawing titles, room names, notes, no smaller than about 10 pt.
+A starting set for an A1 or 24 × 36 in board
 
-These are starting points; typefaces of the same point size look different sizes, so test them (below). Make each level clearly bigger than the one under it. Sizes that are close, like 12 and 14 pt, look like a mistake rather than a hierarchy.
+| Text | Size | Comfortable from
+
+| Title | 72 pt or more | 3.1 m (10 ft)
+
+| Idea in a sentence, headings | 24 to 32 pt | 1.0 to 1.4 m (3.4 to 4.6 ft)
+
+| Body text | 16 to 18 pt | 0.7 to 0.8 m (2.3 to 2.6 ft)
+
+| Captions, room names, notes | 12 pt; never under 10 pt | 0.5 m (1.7 ft); 10 pt only 0.4 m
+
+Research posters go bigger. The University of York passes on the usual advice of more than 30 pt for body text and more than 72 pt for titles, because people read a poster from a metre or more. On an architecture board the drawings carry the message and jurors step up to read, so the smaller set works. If your jury sits in chairs two metres back, no caption size will save you: put the point in a heading of 48 pt or say it out loud.
+
+These numbers come from posters, not from a rule for architecture boards; we didn't find a school that sets one. Typefaces of the same point size also look different sizes, so test them (below). Make each level clearly bigger than the one under it. Sizes that are close, like 12 and 14 pt, look like a mistake rather than a hierarchy.
 
 Use two weights, regular and bold (or semibold). Bold picks out the title, headings and the first words of a caption; everything else is regular. Small labels set in capitals with a little extra letter spacing are a classic architectural touch, and they stay readable small. Keep long text in normal upper and lower case.
 
@@ -1583,6 +1594,28 @@ Start with the colours you need for drawing, not decoration:
 
 Pick colours from your own renders or model photos with the eyedropper, so the drawings and the images belong together. If your renders are warm and hazy, a cold, saturated blue accent will look borrowed from another project.
 
+### A palette to start from
+
+Here is a set for a brick building in a garden. Swap the brick and planting for your own materials. The last column is the contrast against white paper, where 1 means invisible and 21 is black on white.
+
+Six colours for a brick building in a garden
+
+| Colour | Hex code | Use it for | Contrast on white
+
+| Ink | #1B1A17 | Text, cut walls | 17.4
+
+| Dark grey | #5E5A53 | Captions, edges beyond the cut | 6.9
+
+| Pale grey | #B9AE9C | Context buildings, never text | 2.2
+
+| Brick | #B5482F | Walls and roofs in the material colour | 5.3
+
+| Planting | #A9C08F | Trees and gardens, as flat areas | 2.0
+
+| Accent | #1F4E8C | One route or one idea, nothing else | 8.3
+
+For anything people have to read, stay above 4.5. That is the minimum the web accessibility standard sets for normal text on screens; large text may go down to 3. It was written for screens, but it is a useful floor for paper too. The accent here is a dark blue because the brick is already red; a red route would get lost among the walls.
+
 ## Background: white, off-white or dark
 
 White or a very slightly warm off-white is the safe background for a printed board. It lets line drawings read and costs nothing in ink. A dark board can look striking, but it uses a lot of ink, makes thin lines and small text harder to read, and shows every flaw in the plotting.
@@ -1594,19 +1627,21 @@ Whatever you choose, use it on every sheet. Mixing a white sheet with a black on
 Screens show colour in light (RGB); plotters print it in ink (CMYK and more). Bright screen colours, especially vivid blues, greens and oranges, often print duller, and pale tints can vanish. Before the final plot:
 
 - Print a test strip: a slice of the board with your text sizes, greys and colours, at 100% scale, ideally on the same plotter and paper you will use. On A3 at 100% you see a quarter of an A1 at its real size.
-- Stand back: look at it from two or three metres. If a caption or label can't be read, make it bigger, not bolder.
-- Look at it in greyscale: convert the board to greyscale on screen. If the accent and the material colours merge into the same grey, people with colour vision deficiency (about 1 in 12 men and 1 in 200 women) will see them merge too. Change the lightness, not just the hue, and never use red against green as the only difference.
+- Read it from the right distance: title from three metres, headings from one, captions from half a metre. If a size fails at its own distance, make it bigger, not bolder. Don't expect to read a caption from across the room.
+- Look at it in greyscale: convert the board to greyscale on screen. If the accent and a material colour turn into the same grey, they will be hard to tell apart for people with red-green colour blindness, about 8% of men and 0.4% of women of European descent. Change the lightness, not only the hue.
+
+With twelve men in the room, the odds are that at least one of them struggles to see a red route on green grass. A dark line on a pale ground works for everyone, and on a black-and-white photocopy as well.
 
 ## Carry the system into the deck
 
-Your jury deck should use the same fonts, palette and accent as the board, so the two read as one project. Slides are seen on a projector or screen, which changes three things: thin font weights and pale greys can vanish, so use regular or heavier weights; contrast matters more, and the web accessibility standard's 4.5 : 1 contrast ratio for normal text is a useful target; and the text sizes are relative to the slide, not the paper. Our guide to structuring a jury deck covers the rest.
+Your jury deck should use the same fonts, palette and accent as the board, so the two read as one project. Slides are seen on a projector or screen, which changes three things: thin font weights and pale greys can vanish, so use regular or heavier weights; contrast matters more, so keep text above the 4.5 to 1 described above; and the text sizes are relative to the slide, not the paper. Our guide to structuring a jury deck covers the rest.
 
 If you'd rather start from a consistent layout, Archi Studio (ours) sets your own drawings on an A1 board with one type system and builds a matching jury deck, from $6.49. You can change the fonts and colours in the files it gives you.
 
 ## A quick checklist
 
 - One font family (two at most), set up as styles.
-- Four text sizes, each clearly different; captions no smaller than about 10 pt on A1.
+- Four text sizes, each clearly different; captions 12 pt on A1, never under 10.
 - Two weights; spaced capitals only for short labels.
 - Ink, a few greys, material colours, one accent with one meaning.
 - The same background on every sheet.
@@ -1625,7 +1660,7 @@ Keep it small: near-black ink, two or three greys, the colours of your main mate
 
 ### What font size should text be on an A1 board?
 
-As a starting point on A1, body text around 14 to 18 pt, captions and labels no smaller than about 10 pt, and a title large enough to read across the room. Typefaces differ, so print a slice of the board at full size and check it from a couple of metres away.
+Start with a title of 72 pt or more, headings of 24 to 32 pt, body text of 16 to 18 pt and captions of 12 pt, never under 10 pt. As a rule, allow about 23 pt for every metre between the reader and the board (7 pt per foot). Typefaces differ, so print a slice at full size and read each level from its own distance.
 
 
 ---
@@ -2588,17 +2623,17 @@ The one your model is already in. Rhino, Revit and SketchUp can all separate the
 ---
 
 Source: https://archistudioai.com/guides/how-to-lay-out-an-a1-architecture-board/
-Updated: 2026-11-05
+Updated: 2026-12-31
 
 # How to lay out an A1 architecture presentation board
 
 Most of a good A1 layout is decided before you place a single drawing: orientation, margins, a column grid and a reading order. Get those four right and the drawings almost place themselves. Skip them and you spend the night nudging images a few millimetres left and right, and the board still looks restless.
 
-By Archi Studio · How we make our guides · Updated 5 November 2026
+By Archi Studio · How we make our guides · Updated 31 December 2026 · first published 5 November 2026
 
 ## Start with the sheet: size and orientation
 
-An A1 sheet is 594 × 841 mm. Before anything else, read the brief again. Some schools pin up portrait, some landscape, and some ask for two or three boards that read side by side as one strip. Many North American schools use 24 × 36 inch sheets (ARCH D) instead, which are close to A1 but a little wider in proportion, so a layout made for one won't drop straight into the other without adjustment (sheet sizes compared).
+An A1 sheet is 594 × 841 mm. Before anything else, read the brief again. Some schools pin up portrait, some landscape, and some ask for two or three boards that read side by side as one strip. Awards and competitions can be stricter: the AAI Awards in Ireland, for example, take A1 landscape only, with the project name and entry code in the bottom right corner and no practice name anywhere. Many North American schools use 24 × 36 inch sheets (ARCH D) instead, which are close to A1 but a little wider in proportion, so a layout made for one won't drop straight into the other without adjustment (sheet sizes compared).
 
 Choose the orientation from your drawings, not from habit. A long site section, a linear building or a route through a landscape wants landscape. A tower, a tall section or a project that reads from the ground up can sit well in portrait. If you are pinning several boards in a row, portrait sheets side by side make a long horizontal band, which suits a story told from left to right.
 
@@ -2610,10 +2645,11 @@ The margin isn't wasted paper. When your board is pinned next to twenty others, 
 
 ## Pick a column grid you will actually use
 
-Divide the area inside the margins into columns, with a gutter (a small gap) between them. Two grids that work:
+Divide the area inside the margins into columns, with a gutter (a small gap) between them. Three grids that work:
 
-- Landscape A1, six columns. With 25 mm margins the usable width is 791 mm. Six columns with 10 mm gutters gives columns of about 123 mm. Six divides into halves, thirds and sixths, so you have many options without losing order.
-- Portrait A1, four columns. With 25 mm margins the usable width is 544 mm. Four columns with 10 mm gutters gives columns of about 128 mm. Four divides into halves and quarters, which is plenty on a narrower sheet.
+- Landscape A1, six columns. With 25 mm margins the usable width is 791 mm. Six columns with 10 mm gutters gives columns of 123.5 mm. Six divides into halves, thirds and sixths, so you have many options without losing order.
+- Portrait A1, four columns. With 25 mm margins the usable width is 544 mm. Four columns with 10 mm gutters gives columns of 128.5 mm. Four divides into halves and quarters, which is plenty on a narrower sheet.
+- Landscape 24 × 36 in, six columns. New York City College of Technology shows its architecture students six columns and five rows, with ½ in margins, ¼ in gutters and a deeper 2 in margin at the bottom for a title bar. That makes each box about 5.6 × 4.1 in.
 
 Then add rows. Divide the usable height into equal bands with the same gutter, and you have a modular grid: a set of boxes that every drawing, diagram and block of text snaps to. A drawing can span one module or six, but its edges land on grid lines. Not every module needs filling. If you’d rather not draw the grid yourself, our free A1 templates already have it.
 
@@ -2635,11 +2671,41 @@ If everything is the same size, the jury has to decide what matters, and they wi
 
 Where your brief asks for drawings at a stated scale, place those first. A plan at 1:100 or 1:200 has a fixed size on the sheet (check which scale fits), and everything else fits around it. A plan you have shrunk to fit the space is a plan nobody can measure, and a sharp juror will notice.
 
+## A worked example you can copy
+
+This is a portrait A1 board for a small invented building, a bike workshop and café of 12 × 7 m. The grid has four columns and six rows, 25 mm margins and 10 mm gutters, so every box is 128.5 × 123.5 mm.
+
+Position and size of each part, in millimetres
+
+| No. | What | Columns × rows | From the left, from the top | Width × height
+
+| 1 | Title and your name | 2 × 1 | 25, 25 | 267 × 123.5
+
+| 2 | The idea, in about 60 words | 1 × 1 | 302, 25 | 128.5 × 123.5
+
+| 3 | Site plan | 1 × 1 | 440.5, 25 | 128.5 × 123.5
+
+| 4 | Hero: section perspective | 4 × 2 | 25, 158.5 | 544 × 257
+
+| 5 | Plan and section at 1:50 | 2 × 2 | 25, 425.5 | 267 × 257
+
+| 6 | Exploded axonometric | 2 × 2 | 302, 425.5 | 267 × 257
+
+| 7 | Three concept steps | 1 × 1 each | 25, 163.5 and 302 across; 692.5 down | 128.5 × 123.5 each
+
+In InDesign, set the reference point to the top left corner and type these numbers into X, Y, W and H. How each decision was made:
+
+- The fixed sizes came first. At 1:50 the plan is 240 × 140 mm. That is too wide for one column and fits two, so the plan and section set the size of box 5. They share it, one above the other, with their walls in line.
+- The hero got what was left at full width. Two rows of four columns is 32% of the usable area, close to a third.
+- The axonometric matches the plan box. It isn't at a fixed scale, so it can grow or shrink to fit.
+- The small things share one row. The three steps are the same size because they are one sequence.
+- One box stays empty. It is spare room for the drawing you finish on the last night, or it stays white.
+
 ## Give text its own places
 
 Decide where words live and keep them there: a title band along the top or down one column, a short statement of the idea near the hero, and a caption directly under or beside each drawing, aligned to the same edge.
 
-Keep text blocks one or two columns wide, never the full width of the sheet; long lines are tiring to read standing up. For sizes, a reasonable starting point on A1 is a title that reads from across the room, body text around 14 to 18 pt, and captions no smaller than about 10 pt. Test them, though, because typefaces differ (see the A3 test below). Use one typeface family, two at most.
+Keep text blocks one or two columns wide, never the full width of the sheet; long lines are tiring to read standing up. For sizes, a reasonable starting point on A1 is a title that reads from across the room, headings of 24 to 32 pt, body text of 16 to 18 pt, and captions of 12 pt, never under 10. Our fonts and colours guide shows how far away each size can be read. Test them, though, because typefaces differ (see the A3 test below). Use one typeface family, two at most.
 
 ## Align edges, not centres
 
@@ -2653,7 +2719,9 @@ White space should be a decision, not whatever is left over. One or two empty mo
 
 ## Test at A3, then check at full size
 
-An A3 print is exactly half of A1 in each direction, so it shows the whole layout at a quarter of the area. Print it, pin it on a wall and step back about two metres. Ask three questions: what do I see first, does the order make sense without me explaining it, and can I still read the captions? Captions that are hard to read at A3 from close up are probably fine at A1; captions you can't read at all are too small.
+An A3 print is exactly half of A1 in each direction, so it shows the whole layout at a quarter of the area. Print it and pin it on a wall. Because everything is half size, stand at half the distance: one and a half metres from the A3 shows you what a juror sees three metres from the A1. Ask two questions there: what do I see first, and does the order make sense without me explaining it?
+
+Then step up close for the text. A 12 pt caption prints at 6 pt on the A3, so read it from about 25 cm. If you can't read it there, it will be too small on the A1 at half a metre as well.
 
 If you can, also print one strip of the board at full size, or zoom to 100% on screen, to check line weights. Thin lines that look crisp on a monitor can disappear on a plot. For more on that, see how to present plans and sections.
 
