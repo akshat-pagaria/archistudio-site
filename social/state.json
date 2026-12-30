@@ -187,6 +187,23 @@
     }
    },
    "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/52580491306"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "product",
+   "topic_key": "product-entrance-view",
+   "title": "Before and after: line-drawn entrance view to hero image",
+   "hook": "Hide the text on your board. Is the *idea* still there?",
+   "slides": 8,
+   "platforms": {
+    "x": {
+     "made": "browser",
+     "images": 4,
+     "ai_images": true,
+     "run_id": "52804758825"
+    }
+   },
+   "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/52804758825"
   }
  ]
 }
