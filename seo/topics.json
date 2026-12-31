@@ -58,7 +58,7 @@
   {
    "query": "how to recover after a bad architecture crit",
    "cluster": "juries-thesis",
-   "status": "pending",
+   "status": "done",
    "priority": 3,
    "next": 3,
    "source": "research",
@@ -77,7 +77,9 @@
     "https://app.podcastguru.io/podcast/703046563/episode/088-are-mentor-course-correcting-after-failure-3cc6f1791c08333ce992926e9aa9f837",
     "https://www.teamblind.com/post/change-of-architectural-design-gtkerlpq",
     "https://dzone.com/articles/5-signs-youve-built-a-secretly-bad-architecture?edition=952908"
-   ]
+   ],
+   "slug": "how-to-recover-after-a-bad-architecture-crit",
+   "published": "2026-12-31"
   },
   {
    "query": "site analysis sheet architecture",
@@ -1064,7 +1066,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 39,
+   "checked": "2026-12-31",
+   "serp": [
+    "https://www.skillshare.com/en/classes/urban-sketching-for-beginners-two-point-perspective/343460895?via=similar-classes",
+    "https://www.skillshare.com/en/classes/urban-sketching-for-beginners-two-point-perspective/343460895",
+    "https://academics.triton.edu/faculty/jhalpin/ARC109/lectue_week_seven.html",
+    "https://sonia-nicolson-l2dx.squarespace.com/blog/two-point-perspective?format=amp",
+    "https://openlab.citytech.cuny.edu/design-foundation-i-fall15/files/2011/06/Week-10_Yee.-Architectural-Drawing.pdf",
+    "https://human.libretexts.org/Courses/Palo_Verde_College/Beginning_Drawing/13:_Perspective_and_Techniques/13.07:_Two-Point_Perspective",
+    "https://human.libretexts.org/Courses/Palo_Verde_College/Beginning_Drawing/13%3A_Perspective_and_Techniques/13.07%3A_Two-Point_Perspective",
+    "https://www.scribd.com/document/583562035/Perspective-Drawing",
+    "https://www.skillshare.com/en/blog/mastering-2-point-perspective-a-guide-to-drawing-depth/",
+    "https://sonia-nicolson-l2dx.squarespace.com/blog/two-point-perspective"
+   ]
   },
   {
    "query": "how to draw shadows on architectural plans and elevations",
@@ -1072,7 +1088,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 13,
+   "checked": "2026-12-31",
+   "serp": [
+    "https://vdci.edu/learn/autocad/adding-shadows-to-elevations-step-by-step-guide",
+    "https://www.andrew.cmu.edu/user/ramesh/teaching/course/48-175/lectures/9.ShadesAndShadows.pdf",
+    "https://archinect.com/forum/thread/71381/how-to-draw-calculated-shadows-on-a-plan-or-elevation-by-hand",
+    "https://chestofbooks.com/architecture/Drawing/Shadow-Of-Vertical-Line-On-A-Sloping-Surface.html",
+    "https://www.scribd.com/document/445322440/Shades-and-Shadows-pdf",
+    "https://www.huduser.gov/Portal/sites/default/files/pdf/Shades-and-Shadows.pdf",
+    "https://archive.org/download/cu31924015333770/cu31924015333770.pdf",
+    "https://www.andrew.cmu.edu/user/jmohney/drawing_S06_ws2.html",
+    "https://community.graphisoft.com/t5/Modeling/How-to-make-shadows-appear-in-the-plan-window/td-p/137349",
+    "https://community.graphisoft.com/t5/Documentation/Shadows-in-Elevation/m-p/54850"
+   ]
   },
   {
    "query": "how to make a 3d floor plan for a presentation",
@@ -1080,7 +1110,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 51,
+   "checked": "2026-12-31",
+   "serp": [
+    "https://slidemodel.com/3d-floor-plan-presentation",
+    "https://cedreo.com/faq/general/floor-plan/how-do-you-present-a-floor-plan",
+    "https://cedreo.com/faq/how-do-you-present-a-floor-plan/",
+    "https://cedreo.com/blog/floor-plan-presentation/",
+    "https://www.houzz.com/pro-learn/blog/startup-guide-interior-design-how-to-build-3d-floor-plan",
+    "https://pro.houzz.com/pro-learn/blog/startup-guide-interior-design-how-to-build-3d-floor-plan",
+    "https://pro.houzz.co.uk/pro-learn/blog/startup-guide-interior-design-how-to-build-3d-floor-plan",
+    "https://www.houzz.com.au/pro-help/r/how-can-i-create-a-3d-floor-plan",
+    "https://cedreo.com/faq/how-do-you-make-a-3d-floor-plan/",
+    "https://cedreo.com/faq/general/floor-plan/how-do-you-make-a-3d-floor-plan"
+   ]
   },
   {
    "query": "how to export clean drawings from revit for a presentation board",
@@ -1088,7 +1132,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 2,
+   "checked": "2026-12-31",
+   "serp": [
+    "https://help.autodesk.com/cloudhelp/2025/ENU/Revit-DocumentPresent/files/GUID-CDB40C22-EDA3-4FFE-B0A1-AF9A89CF5E50.htm",
+    "https://www.landfx.com/docs/admin/drawing-setup/6184-clean-export.html",
+    "https://www.landfx.com/docs/admin/drawing-setup/6184-clean-export",
+    "https://help.autodesk.com/cloudhelp/2023/ENU/Revit-DocumentPresent/files/GUID-7C4D89EF-01B9-490E-90CC-0CE96F496F12.htm",
+    "https://help.autodesk.com/cloudhelp/2023/ENU/Revit-DocumentPresent/files/GUID-CDB40C22-EDA3-4FFE-B0A1-AF9A89CF5E50.htm",
+    "https://novedge.com/blogs/design-news/revit-tip-reliable-revit-view-export-workflows",
+    "https://marketplace.autodesk.com/apps/3bbb1a8d-dc00-4cfa-914e-ecfb46b21706",
+    "https://help.autodesk.com/cloudhelp/2014/ENU/Revit/files/GUID-CDB40C22-EDA3-4FFE-B0A1-AF9A89CF5E50.htm",
+    "https://help.autodesk.com/cloudhelp/2017/ENU/Revit-DocumentPresent/files/GUID-CDB40C22-EDA3-4FFE-B0A1-AF9A89CF5E50.htm",
+    "https://help.autodesk.com/cloudhelp/2023/ENU/RevitLT-DocumentPresent/files/GUID-7C4D89EF-01B9-490E-90CC-0CE96F496F12.htm"
+   ]
   },
   {
    "query": "autocad to photoshop workflow for architecture drawings",
@@ -1096,7 +1154,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 14,
+   "checked": "2026-12-31",
+   "serp": [
+    "https://www.archdaily.com/881660/how-to-make-beautiful-stylized-floor-plans-using-photoshop/{{img}}",
+    "https://www.scribd.com/doc/276166606/AutoCAD-to-Photoshop",
+    "https://cadtutor.net/tutorials/autocad/autocad-to-photoshop.php",
+    "https://forums.autodesk.com/t5/autocad-forum/autocad-to-photoshop/m-p/6744232",
+    "https://forums.autodesk.com/t5/autocad-forum/autocad-to-photoshop/m-p/7437677",
+    "https://forums.autodesk.com/t5/autocad-forum/autocad-to-photoshop/td-p/6744232",
+    "https://forums.autodesk.com/t5/autocad-forum/autocad-to-photoshop/m-p/7440970",
+    "https://forums.autodesk.com/t5/autocad-forum/exporting-a-cad-drawing-to-photoshop/td-p/5490214",
+    "https://community.adobe.com/t5/photoshop-ecosystem-discussions/layered-pdf-into-layered-psd/m-p/9629133/highlight/true",
+    "https://forums.autodesk.com/t5/autocad-forum/autocad-to-photoshop/m-p/7437677/highlight/true"
+   ]
   },
   {
    "query": "sketchup to photoshop workflow for architecture",
@@ -1104,7 +1176,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 22,
+   "checked": "2026-12-31",
+   "serp": [
+    "https://forums.sketchup.com/t/how-to-create-architectural-visuals-efficiently/164823.md?page=3",
+    "https://www.ucl.ac.uk/bartlett/planning/sites/bartlett_planning/files/3.1_techniques_handouts_sketchup_to_photoshop-perspective.pdf",
+    "https://www.scribd.com/document/513469521/AHaskin",
+    "https://visualizingarchitecture.com/?p=2222",
+    "https://ronenbekerman.com/?p=14988",
+    "https://visualizingarchitecture.com/night-rendering-sketchup-to-photoshop/",
+    "https://www.scribd.com/doc/234999123/SU-to-Photoshop-Overview",
+    "https://www.oreilly.com/library/view/rendering-in-sketchup/9781118330012/c41.html",
+    "https://community.adobe.com/t5/photoshop-ecosystem-discussions/workflow-to-get-this-look/m-p/12039741",
+    "https://www.scribd.com/document/226308072/Tutoriales-Photoshop"
+   ]
   },
   {
    "query": "how to scan hand drawings for an architecture board",
@@ -1112,7 +1198,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 0,
+   "checked": "2026-12-31",
+   "serp": [
+    "https://www.andrew.cmu.edu/course/48-105/resources/Widescan Instructions.pdf",
+    "https://marlin-orb-g3cl.squarespace.com/blog/how-to-digitalise-scanned-sketches",
+    "https://archinect.com/forum/thread/70904/help-with-scanning-or-taking-pic-for-my-porfolio",
+    "https://www.securescan.com/?p=1",
+    "https://sites.google.com/pdx.edu/arch-student-resources/studio-life/documentation",
+    "https://archlabs.uark.edu/studentwork/work-submission-scanning/",
+    "https://openlab.citytech.cuny.edu/zagaroliarch1231w002fall2023/?p=512",
+    "https://cadcam.org/blog/the-best-way-to-handle-scanning-engineering-drawings-in-house",
+    "https://www.scan2cad.com/blog/cad/convert-paper-drawings-cad/",
+    "https://archinect.com/forum/thread/19645/scanning-pencil-drawings"
+   ]
   },
   {
    "query": "how to clean up scanned architecture drawings in photoshop",
@@ -1120,15 +1220,44 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 5,
+   "checked": "2026-12-31",
+   "serp": [
+    "https://community.adobe.com/questions-712/clean-architectural-plans-that-have-creases-and-discoloration-1175118",
+    "https://community.adobe.com/t5/photoshop-ecosystem-discussions/restoring-a-150-yr-old-architectural-drawing/td-p/10852012",
+    "https://community.adobe.com/t5/photoshop/cleaning-up-blue-prints/m-p/10081346",
+    "https://community.adobe.com/questions-712/restoring-a-150-yr-old-architectural-drawing-1086690",
+    "https://www.autodesk.com/blogs/autocad/autocad-raster-design-from-pdf-scan/",
+    "https://www.autodesk.com/blogs/autocad/autocad-raster-design-from-pdf-scan/?redirected=1",
+    "https://community.adobe.com/questions-712/cleaning-up-blue-prints-1070416",
+    "https://community.adobe.com/t5/photoshop-elements-discussions/drop-all-single-pixels/m-p/10032155",
+    "https://purdy.gatech.edu/wp-content/uploads/2012/07/bw_sketch_scan.pdf",
+    "https://sites.google.com/a/umn.edu/digitalresources/tutorials/how-to-clean-up-a-scanned-drawing"
+   ]
   },
   {
    "query": "what to include on an architectural drawing title scale north",
    "cluster": "drawings",
-   "status": "pending",
+   "status": "skipped",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 0,
+   "checked": "2026-12-31",
+   "serp": [
+    "https://azed.gov/sites/default/files/2025/02/ArchitecturalDraftingIF.pdf",
+    "https://www.nyc.gov/assets/buildings/pdf/drawing_standards_08132010.pdf",
+    "https://directives.nrcs.usda.gov/sites/default/files2/1712932931/26684.pdf",
+    "https://www.sfponline.org/Uploads/14/architecturalsymbolsandconventions.pdf",
+    "https://www.scribd.com/doc/248774043/Edd-14111",
+    "https://digitalpromise.org/wp-content/uploads/2022/07/Architecture_Construction_Floor_Plan_Checklist.pdf",
+    "https://tas.transportation.ohio.gov/CADD/VOL3/VOL3_SECT1200_2022_01.pdf",
+    "https://www.lingayasvidyapeeth.edu.in/sanmax/wp-content/uploads/2024/01/Architectural-Symbols-and-Conventions-2.pdf",
+    "https://www.mcgill.ca/engineeringdesign/node/636",
+    "https://www.scribd.com/document/595654179/Drafting-and-Drawings"
+   ],
+   "note": "planner: The plans and sections, board templates and scales guides already cover this, or would with one extra section."
   },
   {
    "query": "circulation diagram architecture",
@@ -1160,10 +1289,25 @@
   {
    "query": "form evolution diagram architecture",
    "cluster": "diagrams",
-   "status": "pending",
+   "status": "skipped",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 0,
+   "checked": "2026-12-31",
+   "serp": [
+    "https://www.taylorfrancis.com/books/9781315731568/chapters/10.4324/9781315731568-7",
+    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8397210",
+    "https://www.educative.io/courses/distributed-systems-real-world/evolutionary-architecture",
+    "https://www.educative.io/collection/page/10370001/5839546094190592/6379899096399872",
+    "https://www.servicenow.com/docs/r/U2CVwXuy001wBq~XyYjcSg/0fuNx6~NChLIumspinZcEw",
+    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9110763",
+    "https://EN.wikipedia.com/wiki/Architectural_form",
+    "https://www.thehistoryofart.org/architecture/representation/diagrams/",
+    "https://arxiv.org/pdf/2610.27841",
+    "https://dzone.com/articles/diffing-software-architecture"
+   ],
+   "note": "planner: The concept diagram guide already covers it under source-to-form and massing moves, and one extra section would complete it."
   },
   {
    "query": "program diagram architecture area chart",
@@ -2239,6 +2383,206 @@
    "priority": 1,
    "source": "autocomplete",
    "added": "2026-12-29"
+  },
+  {
+   "query": "architecture thesis case study sheets",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "precedent study architecture layout",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "precedent study architecture meaning",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "precedent study architecture board",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "precedent study architecture portfolio",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "architecture design statement",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "architecture design statement examples",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "landscape architecture concept statement",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "how to write a concept statement architecture",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "what is concept in architecture",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "conceptual architecture sheet",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "architecture concept paper",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "architecture thesis concept sheet",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "architecture student concept sheet",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "landscape architecture concept sheet",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "architecture sheet ideas",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "architecture concept diagrams",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "architecture concept diagram ai",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "architecture concept diagram example",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "architecture conceptual diagram",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "conceptual architecture diagram example",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "architecture concept map",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "landscape architecture concept diagram",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "architecture presentation board ideas",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
+  },
+  {
+   "query": "architecture sheet layout ideas",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2026-12-31"
   }
  ],
  "refreshed": {}

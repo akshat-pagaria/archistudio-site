@@ -1007,7 +1007,7 @@ The conversation after your talk is where most of the learning happens, and it i
 - Don't defend everything. If a juror spots a real weakness, agreeing with it and suggesting a fix shows more design maturity than arguing. A study of crits at five European schools found students often do the opposite and hide the weak points, which wastes the discussion.
 - Ask a friend to write notes. You won't remember the useful comments afterwards, and you will be too busy listening to write.
 
-Disagreement between jurors is normal. You don't need to settle it; you need to understand both views. For sample answers by topic, see common architecture jury questions and how to answer them.
+Disagreement between jurors is normal. You don't need to settle it; you need to understand both views. For sample answers by topic, see common architecture jury questions and how to answer them. If the comments were harsh, use this plan for the days after a bad crit.
 
 ## Practise out loud, with a timer
 
@@ -3711,7 +3711,7 @@ Invented comments on the workshop, turned into tasks
 
 Start with anything that changes the plan, because it makes later drawings out of date. Then fix drawings that disagree, one of the things jurors look for. New ideas come next, presentation last. Keep the rest on a "not now" list.
 
-If two people disagree, sketch both versions at the same scale and make that your next question.
+If two people disagree, sketch both versions at the same scale and make that your next question. If the session went badly, here is how to recover after a bad crit.
 
 ## Common mistakes at desk crits and pin-ups
 
@@ -4240,6 +4240,178 @@ Sometimes. Many studios accept a change to the programme if you can explain why 
 ### How do I know if my design meets the brief?
 
 Keep a checklist of every requirement and an areas table comparing the brief's areas with your design's, and update both before each review. Read the assessment criteria before the final jury and make sure each one is answered by a drawing or a sentence on your board.
+
+
+---
+
+Source: https://archistudioai.com/guides/how-to-recover-after-a-bad-architecture-crit/
+Updated: 2026-12-31
+
+# How to recover after a bad architecture crit: a plan for the next hour, day and week
+
+To recover after a bad architecture crit, write down every comment the same day, then leave the project alone until you have slept. Next, sort the comments into drawing, design and argument problems and matters of taste, and choose only the changes that fit the time before your next review. Then send your tutor that short list and ask if the order is right.
+
+By Archi Studio · How we make our guides · Updated 31 December 2026
+
+## What should you do in the first hour and the first day?
+
+Record what was said, rest, and decide nothing about the design until the next day. A crit, also called a jury or a review, looks at one version of a project on one day.
+
+- In the first hour, write the comments down. Stay close to the exact words. Note who spoke and which drawing they were looking at. Include anything they said was working.
+
+- Ask a classmate what they heard. They may have caught what you missed.
+
+- Eat, and go home if you can.
+
+- That evening, leave the project alone. Don't redesign, delete files or send your tutor a long email.
+
+- The next day, reread the list. Mark any comment you can't explain in your own words. Those are questions for your tutor, not tasks.
+
+The exact words matter because memory can turn a comment into a verdict. "They hated it" gives you nothing to do. "I can't find the entrance on this plan" does. For next time, our desk crit guide shows how to take notes during a crit.
+
+## Which comments are fixable, and which are taste?
+
+Ask what would settle the comment. If a drawing, a dimension or the brief can settle it, it is fixable. If only a preference can, it is taste, so ask for the reason behind it before you change anything.
+
+How to sort architecture crit feedback
+
+| Type | How to recognise it | What to do
+
+| Drawing problem | They couldn't read it, or two drawings disagree | Correct or redraw it. The design may be fine
+
+| Design problem | A dimension, a route or the brief can test it | Check it first, then change the plan or section
+
+| Argument problem | "Why?" or "What is the idea?" | Write the reason in one sentence, then find or draw the proof
+
+| Taste | "I don't like it", with no reason | Ask why. If a reason appears, move it to another row. If not, park it
+
+| Unclear | You can't restate it | Take it to your tutor as a question
+
+Two rules help with the hard cases. For the rest, compare the comment with what architecture jurors look for.
+
+- Repeated comments move up. If two people stopped at the same drawing, look there first, even if their solutions differ.
+
+- A juror's solution is optional. The problem behind it usually isn't. "Put a courtyard there" may mean "this room is dark". Find the problem, then choose your own answer.
+
+### What if two jurors contradict each other?
+
+Find the question they share, and draw that. "Make it taller" and "it's too tall for the street" are both about height against the neighbours. One street elevation helps you answer both.
+
+## A worked example: six blunt comments turned into a task list
+
+Each harsh comment below becomes one check and one small task. The project and the comments are invented for this guide.
+
+The project is a neighbourhood music school, 24 × 12 m, on two floors, 3.6 m floor to floor. The practice rooms fill a 12 × 4 m strip against the neighbour's wall. Stores and toilets fill an equal strip on the garden side. The next review is a week away.
+
+From crit comments to tasks
+
+| Comment | Type | What the check shows | Task
+
+| "I can't read any of this." | Drawing | At 1:200, each plan is only 120 × 60 mm | Reprint at 1:100. Each plan is 240 × 120 mm, so both fit on one A3 sheet
+
+| "Nobody is getting up that stair." | Design | The straight stair is drawn 3.0 m long. It needs about 6.3 m | Redraw it as two flights, in plan and section
+
+| "Who puts drums next to a bedroom?" | Design | The practice rooms are against the neighbour's wall | Swap the two 12 × 4 m strips
+
+| "It's just a box. What's the idea?" | Argument | Nothing on the wall explains the layout | One sentence and one diagram of loud and quiet rooms
+
+| "Too tall." "Could be taller." | Contradiction | No drawing shows the neighbours | Street elevation at 1:200
+
+| "I'd never use that brick." | Taste | No reason was given | Park it. Ask the tutor if there is a reason behind it
+
+In feet and inches, a similar 80 × 40 ft plan is 5 × 2.5 in at 1/16" = 1'-0" and 10 × 5 in at 1/8" = 1'-0".
+
+### Check the comment with a sum
+
+Test a comment before you obey it. Here is the stair:
+
+- Count the risers. 3.6 m divided into 22 risers is about 164 mm each.
+
+- Work out a straight flight. It has 21 goings (the depth of each step). At 300 mm each, that is 6.3 m. The drawing allows 3.0 m, so the juror was right.
+
+- Fold it. Two flights of 11 risers have 10 goings each, or 3.0 m. Add a 1.2 m landing and the stair is 4.2 m long.
+
+- See if it fits. Two flights, each 1.2 m wide, need at least 2.4 m. The zone between the two strips is 4 m wide, so there is room.
+
+These are studio sizes. They sit inside the US Access Board's stair guide, which gives risers of 4 to 7 in and treads of at least 11 in, but check your own country's code. The blunt sentence is now a stair you can draw.
+
+## How do you choose what to change before the next review?
+
+Count the hours you really have, hold back a quarter for things that go wrong, and fill the rest in order. Start with changes to the plan, because they make every later drawing out of date. Then fix drawings that disagree, then missing proof of the idea, then presentation.
+
+What to change in the time left
+
+| Time left | Change | Leave alone
+
+| 1–2 days | Drawings that disagree, scale, labels, the one-sentence idea | The plan. Name the weakness and say how you would fix it
+
+| About a week | One or two plan changes, and every drawing they touch | A new concept
+
+| Three weeks or more | The idea itself, tested as two or three quick options | Final renders, until the plan settles
+
+With only a day or two, follow the 48-hour jury plan.
+
+### The music school's week
+
+Four free evenings of 3 hours make 12 hours. Hold back 3, and 9 are left. These times are invented too, so use your own.
+
+- Idea sentence and diagram, 1.5 hours. It goes first here because it tests whether the room swap is right: "Loud rooms face the garden, and stores shield the neighbour."
+
+- Swap the strips in plan, 2.5 hours.
+
+- Redraw the stair in plan and section, 3 hours.
+
+- Reprint the plans at 1:100, 1 hour. Last, so they show the changes.
+
+That makes 8 hours. The street elevation needs 2 more, which is over the limit, so height becomes the question for the tutor.
+
+Once the changes are drawn, they need a clear board. Lay it out by hand, or use Archi Studio, our tool, which sets your own drawings on an A1 board with a matching 10–15 slide deck, from $6.49. It won't fix the design. It uses AI, so check your school's rules and every drawing.
+
+## What should you say to your tutor afterwards?
+
+Say what you heard, what you plan to change, and the one thing you are unsure about. Write once the list is sorted, usually a day or two after the crit, and ask for a short meeting. Here is a message to adapt for your tutor, professor or instructor:
+
+"Hi [name], thank you for the comments on Thursday. The main points I took away are an unclear idea, the practice rooms against the neighbour's wall, and a stair that doesn't fit. I plan to fix those three, in that order, before the next review. I'm unsure about the height, because two jurors disagreed. Could I have ten minutes to check that I've understood, and that the order is right?"
+
+This gives your tutor a plan to correct, and doesn't argue the crit again. Bring the list and a marked-up plan, and ask which single change matters most. MIT's architecture department encourages students to ask for clarification and specific examples when feedback isn't clear.
+
+## What if the crit was personal, or you're struggling?
+
+A remark about you, not the work, is not a design task. Write down what was said, when, and who was there. Then speak to someone you trust at the school: your tutor, the head of your year or programme, or a student representative. Ask how concerns are raised.
+
+If you aren't sleeping or eating, or the low feeling isn't lifting, contact your school's counselling or student support service, or a doctor. You don't have to wait until it feels serious. If you may need an extension, ask early.
+
+If you need to talk to someone now, call or text 988 in the US or Canada, call Samaritans on 116 123 in the UK or Ireland, or call Lifeline on 13 11 14 in Australia. In immediate danger, call your local emergency number.
+
+## Common mistakes after a bad crit
+
+- Starting again overnight. You lose the parts that worked. Sort the comments first.
+
+- Doing everything every juror said. The project loses its own reason. Fix problems, not preferences.
+
+- Polishing the board when the plan was the problem. Change the plan first.
+
+- Avoiding your tutor. You may spend the week on the wrong task. Send the short message.
+
+Next, choose the first task on your list. Write down the drawing, its scale and the time you will give it, then start with that one.
+
+## Questions students ask
+
+### Does a bad crit mean I will fail?
+
+Not by itself. Schools differ: some mark the review, and others use it only for feedback. Check your brief or handbook, and ask your tutor where the project stands.
+
+### Should I start my project again after a bad crit?
+
+Rarely, and not the same night. First test whether the idea fails or only the drawings do. Restart only if your tutor agrees and you have weeks left, not days.
+
+### How long should I wait before working on my project again?
+
+Write the notes the same day, and sleep before you design. If the next review is only a day or two away, start the next morning with drawing corrections, which need fewer decisions.
+
+### What if it was my final jury and there is no next review?
+
+Sort the comments anyway. Fix the one or two drawings you would put in a portfolio, and carry one lesson into the next project.
 
 
 ---
@@ -4837,7 +5009,7 @@ Check yourself: stand three metres from a print of your board and ask a friend w
 
 The conversation is often longer than the talk. In a survey of students and tutors in England, most described five to ten minutes of presenting and about twenty of discussion. Jurors probe weak points on purpose, not to embarrass you but to see how you think. A student who says "you're right, the north rooms will be dark; I'd test a light well here" shows more than one who defends everything. Many students do the reverse: research at five European schools found them working to hide the flaws they already knew about.
 
-Check yourself: write down the five questions you'd most hate to be asked and answer each one aloud in two sentences. Ask a classmate to play a tough juror for ten minutes, using these common jury questions and sample answers.
+Check yourself: write down the five questions you'd most hate to be asked and answer each one aloud in two sentences. Ask a classmate to play a tough juror for ten minutes, using these common jury questions and sample answers. If the real jury goes badly, see how to turn blunt comments into a task list.
 
 ## Print the checklist
 
