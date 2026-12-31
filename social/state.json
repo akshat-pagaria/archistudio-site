@@ -204,6 +204,23 @@
     }
    },
    "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/52804758825"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "value",
+   "topic_key": "guide:how-to-recover-after-a-bad-architecture-crit",
+   "title": "After a bad crit: sort the comments, then choose what to fix",
+   "hook": "Bad crit today? *Don't redesign* anything tonight.",
+   "slides": 9,
+   "platforms": {
+    "x": {
+     "made": "browser",
+     "images": 4,
+     "ai_images": false,
+     "run_id": "53012081127"
+    }
+   },
+   "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/53012081127"
   }
  ]
 }
