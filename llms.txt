@@ -34,7 +34,7 @@ One payment, no account, no subscription. All tools: https://archistudioai.com/t
 
 Free answers to questions students ask about boards, juries, drawings and design. All of them: https://archistudioai.com/guides/
 
-- [A1 sheet layout ideas for architecture students: 8 layouts that work](https://archistudioai.com/guides/a1-sheet-layout-ideas/): Eight A1 sheet layouts for architecture boards, from hero-and-strip to section band and exploded axonometric, with when each one works and when it fails.
+- [A1 sheet layout ideas for architecture students: 8 layouts that work](https://archistudioai.com/guides/a1-sheet-layout-ideas/): Eight A1 sheet layouts for architecture boards, drawn to scale with the size of every box: hero and strip, section band, plan-led and more, and when each works.
 - [AI tools for architecture students: an honest roundup](https://archistudioai.com/guides/ai-tools-for-architecture-students/): What AI tools are really useful for in architecture school: chat assistants, image generators, AI rendering, analysis, plan generators and layout tools.
 - [Architectural scales explained: 1:500 to 1:5, and 1/8" = 1'-0"](https://archistudioai.com/guides/architectural-scales-explained/): What 1:500, 1:100 and 1:50 are for, their US equivalents such as 1/4" = 1'-0", and a free checker that shows which scale fits your sheet.
 - [Architecture concept diagram ideas: 10 diagrams juries understand at a glance](https://archistudioai.com/guides/architecture-concept-diagram-ideas/): Ten kinds of architecture concept diagram, from metaphor-to-form and massing moves to exploded axonometrics and circulation, with rules for drawing them clearly.
