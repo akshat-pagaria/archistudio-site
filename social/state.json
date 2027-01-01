@@ -119,6 +119,108 @@
     }
    },
    "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/51820251042"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "product",
+   "topic_key": "product-plan-before-after",
+   "title": "Before and after: grey floor plan to clean board plan",
+   "hook": "One floor plan, two drawings. Which reads from *2 metres*?",
+   "slides": 8,
+   "platforms": {
+    "x": {
+     "made": "browser",
+     "images": 4,
+     "ai_images": true,
+     "run_id": "51974721339"
+    }
+   },
+   "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/51974721339"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "value",
+   "topic_key": "guide:how-to-present-at-a-desk-crit-or-pin-up",
+   "title": "Desk crit script: ask one sharp question about unfinished work",
+   "hook": "Stop asking your tutor *“What do you think?”*",
+   "slides": 8,
+   "platforms": {
+    "x": {
+     "made": "browser",
+     "images": 4,
+     "ai_images": false,
+     "run_id": "52141307271"
+    }
+   },
+   "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/52141307271"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "value",
+   "topic_key": "guide:hand-sketching-for-architecture-students",
+   "title": "Why your sketch looks wrong: proportion, eye line, tone",
+   "hook": "Your sketch looks wrong. It's *not your lines*.",
+   "slides": 9,
+   "platforms": {
+    "x": {
+     "made": "browser",
+     "images": 4,
+     "ai_images": false,
+     "run_id": "52382764420"
+    }
+   },
+   "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/52382764420"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "value",
+   "topic_key": "guide:architecture-school-application-portfolio",
+   "title": "Application portfolio: 12 pieces to make at home",
+   "hook": "Applying to architecture? *Leave out* the house plans.",
+   "slides": 9,
+   "platforms": {
+    "x": {
+     "made": "browser",
+     "images": 4,
+     "ai_images": false,
+     "run_id": "52580491306"
+    }
+   },
+   "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/52580491306"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "product",
+   "topic_key": "product-entrance-view",
+   "title": "Before and after: line-drawn entrance view to hero image",
+   "hook": "Hide the text on your board. Is the *idea* still there?",
+   "slides": 8,
+   "platforms": {
+    "x": {
+     "made": "browser",
+     "images": 4,
+     "ai_images": true,
+     "run_id": "52804758825"
+    }
+   },
+   "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/52804758825"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "value",
+   "topic_key": "guide:how-to-recover-after-a-bad-architecture-crit",
+   "title": "After a bad crit: sort the comments, then choose what to fix",
+   "hook": "Bad crit today? *Don't redesign* anything tonight.",
+   "slides": 9,
+   "platforms": {
+    "x": {
+     "made": "browser",
+     "images": 4,
+     "ai_images": false,
+     "run_id": "53012081127"
+    }
+   },
+   "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/53012081127"
   }
  ]
 }

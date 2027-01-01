@@ -1,0 +1,23 @@
+/* "Will it fit?" on the scales guide */
+.fit { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 20px 26px; margin: 12px 0 6px; padding: 22px; background: var(--card); border: 2px solid var(--line); border-radius: 18px; box-shadow: var(--sh); }
+.fit-in { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-content: start; }
+.fit label { display: grid; gap: 5px; font-weight: 600; font-size: 14.5px; }
+.fit label.all { grid-column: 1 / -1; }
+.fit input, .fit select { width: 100%; min-width: 0; min-height: 48px; padding: 0 12px; font: 600 17px/1.2 var(--body); color: var(--ink); background: var(--paper); border: 2px solid var(--line); border-radius: 12px; }
+.fit-out { display: grid; gap: 10px; align-content: start; min-width: 0; }
+.gpage .fit .fit-say { font: 800 clamp(28px, 4.4vw, 38px)/1.05 var(--display); letter-spacing: -.02em; }
+.gpage .fit .fit-more { font-size: 16px; min-height: 4.4em; }
+.fit svg { display: block; width: 100%; height: auto; background: var(--desk); border-radius: 12px; }
+.fit .f-sheet { fill: #fff; stroke: #1B1A17; stroke-width: 2; }
+.fit .f-space { fill: none; stroke: #6B655B; stroke-width: 1.2; stroke-dasharray: 5 4; }
+.fit .f-draw { fill: #CFF25A; stroke: #1B1A17; stroke-width: 2; }
+.fit .f-no { fill: #FF5A36; fill-opacity: .8; }
+.fit .f-grid { fill: none; stroke: #1B1A17; stroke-width: .8; opacity: .45; }
+.gpage .fit .fit-cap { font-size: 14px; color: var(--muted); }
+.fit-chips { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 8px; }
+.fit-chips button { display: grid; gap: 1px; min-height: 52px; padding: 7px 10px; text-align: left; background: var(--paper); border: 2px solid var(--line); border-radius: 12px; cursor: pointer; }
+.fit-chips b { font-size: 15.5px; white-space: nowrap; }
+.fit-chips span { font-size: 13.5px; color: var(--muted); }
+.fit-chips [aria-pressed="true"] { background: #CFF25A; color: #1B1A17; box-shadow: 3px 3px 0 var(--shadow); }
+.fit-chips [aria-pressed="true"] span { color: #1B1A17; }
+@media (max-width: 700px) { .fit { grid-template-columns: minmax(0, 1fr); padding: 16px; } .gpage .fit .gpage .fit .fit-more { min-height: 0; } .fit-chips { grid-template-columns: 1fr 1fr; } }

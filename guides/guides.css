@@ -109,17 +109,22 @@ body.gbar-pad { padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
    card moves out of the text into the right margin, beside the title: words left, picture right, as on the tool pages. */
 .gcta { border-width: 1.5px; box-shadow: 4px 4px 0 var(--shadow); border-radius: 14px; }
 .gcta-pic-wrap { background: var(--t-lime); }
-@media (min-width: 1100px) {
+/* from 1240 px: a full text column (760) and the card (360) fit side by side with a gap; narrower, the card stays in the text */
+@media (min-width: 1240px) {
   .land .gpage { position: relative; }
   .land .gpage > .gcta-top { position: absolute; top: 52px; right: var(--gut); width: 360px; margin: 0; grid-template-columns: minmax(0, 1fr); }
   .land .gpage > .gcta-top .gcta-pic-wrap { border-right: 0; border-bottom: 1.5px solid var(--line); }
   .land .gpage > .gcta-top .gcta-go { border-top: 0; padding-top: 6px; }
   .land .gpage > .gcta-top .gcta-hd { font-size: 24px; }
   .land .gpage > .gcta-top .gcta-sub { font-size: 15px; }
+  /* the narrow card's button: tighter, so its arrow stays inside */
+  .land .gpage > .gcta-top .btn.shiny { padding: 0 14px; gap: 10px; min-height: 64px; } .land .gpage > .gcta-top .btn.shiny .cta b { font-size: 17.5px; }
+  .land .gpage > .gcta-top .btn.shiny .cta small { font-size: 12.5px; }
   .land .gpage > .ggroup { max-width: none; }
 }
 /* the list of guides: two across on a laptop, three once the page is at its full width */
 .land .gpage > .ggroup { max-width: none; }
 @media (min-width: 760px) { .ggroup .glist { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 1100px) { .ggroup .glist { grid-template-columns: repeat(3, minmax(0, 1fr)); } .ggroup:first-of-type { margin-top: 140px; } }
+@media (min-width: 1100px) { .ggroup .glist { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1240px) { .ggroup:first-of-type { margin-top: 140px; } }
 .ggroup .glist { display: grid; } .ggroup .glist > li { max-width: none; }

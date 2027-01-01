@@ -30,7 +30,8 @@
   var TESTS = [
     // Test 1. Board page, first screen. A: price, time and what you get on a ruled line under the upload box.
     // B: no line; the price sits in the small text inside the upload box, as it did before 26 Dec 2026.
-    { id: 'hero-facts', page: 'board', start: '2026-12-28', end: '2027-02-08' }
+    // Twelve weeks: the whole site had about 15 page visits a day in late Dec 2026, and the rule needs 300 visitors per version.
+    { id: 'hero-facts', page: 'board', start: '2027-01-02', end: '2027-03-27' }
   ];
 
   var doc = document, root = doc.documentElement, q = location.search;

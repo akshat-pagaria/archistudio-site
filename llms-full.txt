@@ -6,23 +6,49 @@
 ---
 
 Source: https://archistudioai.com/guides/a1-sheet-layout-ideas/
-Updated: 2026-12-18
+Updated: 2027-01-01
 
 # A1 sheet layout ideas for architecture students: 8 layouts that work
 
-Eight A1 layouts work again and again: hero and strip, the left spine, the section band, the grid of equals, the sequence, the exploded centre, the plan-led board and the multi-board strip. Pick the one whose main drawing carries your idea, set it on a column grid, and sketch it as boxes before you place a single drawing. Each layout below says when it works and when it fails.
+Eight A1 layouts work again and again: hero and strip, the left spine, the section band, the grid of equals, the sequence, the exploded centre, the plan-led board and the multi-board strip. Pick the one whose main drawing carries your idea, set it on a column grid, and sketch it as boxes before you place a single drawing. Below, one small library is laid out all eight ways, to scale, with the size of every box.
 
-By Archi Studio · How we make our guides · Updated 18 December 2026 · first published 5 November 2026
+By Archi Studio · How we make our guides · Updated 1 January 2027 · first published 5 November 2026
 
 ## How to choose a layout
 
 Before you look at the options, answer two questions. What is your strongest drawing? And what kind of story is your project: one big idea seen at a glance, a journey through a sequence of spaces, or an argument built from analysis? The strongest drawing usually becomes the hero, and the kind of story tells you how to arrange the rest.
 
-All of these layouts assume a margin, a column grid and a reading order from top left to bottom right. If those are new to you, start with how to lay out an A1 board and come back.
+Which A1 layout for which project
+
+| Your strongest drawing | Layout | Sheet | Size of the main drawing
+
+| One view of the building | 1. Hero and strip | Portrait | 544 × 390.5 mm
+
+| A view that needs explaining first | 2. Left spine | Landscape | 524 × 267 mm
+
+| A long section | 3. Section band | Landscape | 791 × 267 mm
+
+| Studies to compare | 4. Grid of equals | Landscape | 18 boxes of 123.5 × 128.5 mm
+
+| A walk through the building | 5. Sequence | Landscape | 6 frames of 123.5 × 128.5 mm
+
+| A drawing of how it is built | 6. Exploded centre | Portrait | 544 × 524 mm
+
+| The plan | 7. Plan-led | Portrait | 405.5 × 257 mm
+
+| More than one of these | 8. Three boards | 3 × portrait | 1,782 mm across, edge to edge
+
+### The building and the grid behind the examples
+
+The library is invented: 36 × 22 m on two floors, 4.5 m from floor to floor. Its plan is 180 × 110 mm at 1:200 and 360 × 220 mm at 1:100. Its section is 720 mm long at 1:50. Those sizes can't be stretched, so they decide which box each drawing goes in. To work out your own, use the "Will it fit?" checker.
+
+Every board uses 25 mm margins and 10 mm gutters. Portrait boards have four columns and six rows, and landscape boards have six columns and four rows, so one box is 128.5 × 123.5 mm in portrait and 123.5 × 128.5 mm in landscape. If grids are new to you, start with how to lay out an A1 board and come back.
+
+Check your brief before you pick a direction. The AAI Awards in Ireland, for example, take A1 landscape only, one or two boards, which rules out layouts 1, 6, 7 and 8 as drawn here.
 
 ## 1. Hero and strip
 
-One large image fills the top half to two-thirds of the sheet. Below it, a row of plans and sections in equal boxes runs across the full width, with captions underneath.
+One large image fills the top half to two-thirds of the sheet. Below it, rows of plans, sections and diagrams in equal boxes run across the full width, with captions underneath.
 
 Works when you have one image that carries the whole idea, such as a perspective of the main space or a strong exterior view. It is the most forgiving layout and reads in seconds.
 
@@ -70,7 +96,7 @@ Fails when the leader lines become a tangle. Keep them straight, thin and at con
 
 ## 7. The plan-led board
 
-A large plan at a stated scale dominates the sheet. Sections and elevations are arranged around it, ideally aligned with the plan so that cut lines line up with the drawings they produce.
+A large plan at a stated scale dominates the sheet. Sections and elevations are arranged around it, ideally aligned with the plan so that walls line up from one drawing to the next.
 
 Works when the plan is the strongest drawing, such as housing layouts, a courtyard building or a masterplan, or when the brief asks for drawings at a set scale that the jury will measure.
 
@@ -94,6 +120,16 @@ Whichever arrangement you choose, the same few habits make the difference:
 - One accent colour, used for one meaning only, if you use colour at all.
 - Empty space on purpose, next to the hero rather than scattered in thin gaps.
 
+## What should people see from two metres?
+
+New York City College of Technology tells its architecture students that a board should offer something from a distance, something from 6 feet (about 1.8 m) and something from up close. It also suggests putting your drawings in order of importance and sketching several arrangements before you choose. That gives you a quick test for any of the eight:
+
+- From across the room: one drawing stands out, and it is the one you chose.
+- From about 2 m: you can follow the order of the drawings and read the title and headings.
+- From half a metre: captions, scale bars and room names can be read.
+
+If nothing stands out from across the room, the boxes are too equal. Give the main drawing another row before you change any colours. For text sizes at each distance, see fonts and colours.
+
 ## Try two layouts, not one
 
 When you are unsure, sketch the same content in two layouts on paper, side by side, small. Within a minute one will look obviously clearer. That is faster than building both on screen, and far faster than discovering the problem when the plot comes out.
@@ -105,6 +141,10 @@ If you want a starting point to react to, Archi Studio lays out your uploaded dr
 ### What is the best layout for an A1 architecture sheet?
 
 The one that matches your story and your strongest drawing. Hero and strip suits a project with one strong image; a section band suits projects about levels or light; a grid of equals suits analysis and precedent studies.
+
+### Should an A1 architecture board be portrait or landscape?
+
+Use what the brief asks for. If you can choose, let the main drawing decide: a long section or a row of views suits landscape (841 mm wide), and a tall axonometric or a stack of plan, front and section suits portrait (594 mm wide).
 
 ### Should all my boards use the same layout?
 
@@ -257,13 +297,19 @@ Yes, a few tools now do parts of it: general slide makers lay out text and image
 ---
 
 Source: https://archistudioai.com/guides/architectural-scales-explained/
-Updated: 2026-11-24
+Updated: 2026-12-27
 
 # Architectural scales explained: 1:500 to 1:5, and 1/8" = 1'-0"
 
-An architectural scale tells you how much smaller the drawing is than the real thing: at 1:100, one centimetre on paper is one metre in the building. Small scales such as 1:500 suit sites, 1:100 and 1:50 suit whole buildings, and 1:20 to 1:5 suit rooms and details. In the United States the same jobs are done by inch scales, such as 1/8" = 1'-0" (1:96) and 1/4" = 1'-0" (1:48). The number is only true at one print size, so every drawing also needs a scale bar.
+An architectural scale tells you how much smaller the drawing is than the real thing: at 1:100, one centimetre on paper is one metre in the building. Small scales such as 1:500 suit sites, 1:100 and 1:50 suit whole buildings, and 1:20 to 1:5 suit rooms and details. In the United States the same jobs are done by inch scales, such as 1/8" = 1'-0" (1:96) and 1/4" = 1'-0" (1:48). The number is only true at one print size, so every drawing also needs a scale bar. To pick a scale now, use the fit checker.
 
-By Archi Studio · How we make our guides · Updated 24 November 2026
+By Archi Studio · How we make our guides · Updated 27 December 2026 · first published 24 November 2026
+
+## Will your drawing fit the sheet?
+
+Type the real size of the plan, section or site: how wide and how high it sits on the page. The checker shows the largest common scale that fits, and how much of the sheet the drawing takes.
+
+It keeps 20 mm clear around the sheet and 10 mm between drawings. Titles, labels and the scale bar need room too, so if the fit is tight, go one scale smaller. To do the sum by hand, divide the real length by the space on the sheet and round up to the next common scale.
 
 ## What a scale ratio means
 
@@ -275,7 +321,7 @@ US scales give a length on paper for one foot of building. At 1/4" = 1'-0", a qu
 
 ## The common scales and what each is for
 
-These are typical uses, not rules. If your brief or school asks for something else, follow it.
+The metric steps come from an international standard, ISO 5455: 1:2, 1:5, 1:10, then 1:20, 1:50, 1:100, and so on by tens. Scales in between, such as 1:25 or 1:75, are for when none of those works. The uses below are typical, not rules. If your brief or school asks for something else, follow it.
 
 - 1:2500 to 1:1000: the wider area, location plans, urban studies.
 - 1:500: the site and its neighbours, masterplans, large site plans.
@@ -288,17 +334,29 @@ These are typical uses, not rules. If your brief or school asks for something el
 
 Anything drawn without a true scale, such as a concept diagram, is marked NTS, "not to scale".
 
+Planning departments ask for similar numbers. One English council, Folkestone & Hythe, asks for location plans at 1:1250 or 1:2500, elevations at 1:50 or 1:100, and details such as joinery at 1:5, 1:10 or 1:20, with a scale bar on every drawing.
+
+### How much to draw at each scale
+
 ## Metric and US imperial side by side
 
-The exact ratios, with the nearest metric scale:
+US architectural scales, their exact ratios and the nearest metric scale
 
-- 1/16" = 1'-0" is 1:192 (near 1:200).
-- 1/8" = 1'-0" is 1:96 (near 1:100).
-- 1/4" = 1'-0" is 1:48 (near 1:50).
-- 1/2" = 1'-0" is 1:24 (near 1:20 or 1:25).
-- 3/4" = 1'-0" is 1:16.
-- 1" = 1'-0" is 1:12 (near 1:10).
-- 3" = 1'-0" is 1:4 (near 1:5).
+| US scale | Exact ratio | Nearest metric | A 20 ft wall on paper
+
+| 1/16" = 1'-0" | 1:192 | 1:200 | 1 1/4 in
+
+| 1/8" = 1'-0" | 1:96 | 1:100 | 2 1/2 in
+
+| 1/4" = 1'-0" | 1:48 | 1:50 | 5 in
+
+| 1/2" = 1'-0" | 1:24 | 1:20 or 1:25 | 10 in
+
+| 3/4" = 1'-0" | 1:16 | none close | 15 in
+
+| 1" = 1'-0" | 1:12 | 1:10 | 20 in
+
+| 3" = 1'-0" | 1:4 | 1:5 | 60 in
 
 US site plans often use engineering scales instead: 1" = 20' is 1:240 and 1" = 40' is 1:480 (near 1:500).
 
@@ -314,7 +372,7 @@ Each edge also works at ten times or a tenth of its scale: the 1:100 edge reads 
 
 ### US architect's scale
 
-The triangular architect's scale usually carries eleven scales: full size in sixteenths of an inch, plus five pairs (3/32 and 3/16, 1/8 and 1/4, 1/2 and 1, 3/8 and 3/4, 1 1/2 and 3). Each pair shares an edge, read from opposite ends, so check the label at the end you are reading from.
+The US Fire Administration has a short practice sheet with lines to measure, for both US rulers. The triangular architect's scale usually carries eleven scales: full size in sixteenths of an inch, plus five pairs (3/32 and 3/16, 1/8 and 1/4, 1/2 and 1, 3/8 and 3/4, 1 1/2 and 3). Each pair shares an edge, read from opposite ends, so check the label at the end you are reading from.
 
 Beyond each zero, one foot is divided into inches (or groups of inches on the smallest scales). Put a whole-foot mark on one end of the line so the other end falls in that divided foot, and add the inches to the feet.
 
@@ -326,7 +384,7 @@ This one is divided into 10, 20, 30, 40, 50 and 60 parts per inch, for site plan
 
 Choose a scale by measuring the space, not by habit: divide the real length by the space on the sheet, then round up to the next common scale. For example, a 120 m site in 250 mm of board: 120,000 mm divided by 250 mm is 480, so use 1:500, and the site is 240 mm long.
 
-Another example: a building 60 m by 25 m is 600 × 250 mm at 1:100, wider than a portrait A1 sheet (594 mm). Draw it at 1:200 (300 × 125 mm) or turn the board. Sheet dimensions are in our sheet sizes guide.
+Another example: a building 60 m by 25 m is 600 × 250 mm at 1:100, wider than a portrait A1 sheet (594 mm). Draw it at 1:200 (300 × 125 mm) or turn the board. That is the example the checker opens with. Sheet dimensions are in our sheet sizes guide.
 
 - Plans, sections and elevations at one scale, so the jury can compare them and a section lines up with its plan.
 - The site plan two to five times smaller, such as 1:500 with 1:100 plans.
@@ -339,7 +397,7 @@ The scale also decides how much to draw: at 1:200 a wall is one heavy line or a 
 
 A ratio such as 1:100 is true at one print size only. The same board is printed at A3 for checks, projected, and put in portfolios, and at each of those sizes the written ratio is wrong. A scale bar grows and shrinks with the drawing, so it stays right. You can copy one, already drawn at true size, from our free board templates.
 
-- Put one under every plan, section, elevation and site plan.
+- Put one under every plan, section, elevation and site plan. Our guide to presenting plans and sections shows a matching pair.
 - Use round numbers in real units: 0, 1, 5, 10 m for a building, 0, 50, 100, 200 m for a site, 0, 4, 8, 16 ft in imperial.
 - If you also write the ratio, add the sheet size: "1:100 at A1".
 
@@ -989,7 +1047,7 @@ The conversation after your talk is where most of the learning happens, and it i
 - Don't defend everything. If a juror spots a real weakness, agreeing with it and suggesting a fix shows more design maturity than arguing. A study of crits at five European schools found students often do the opposite and hide the weak points, which wastes the discussion.
 - Ask a friend to write notes. You won't remember the useful comments afterwards, and you will be too busy listening to write.
 
-Disagreement between jurors is normal. You don't need to settle it; you need to understand both views. For sample answers by topic, see common architecture jury questions and how to answer them.
+Disagreement between jurors is normal. You don't need to settle it; you need to understand both views. For sample answers by topic, see common architecture jury questions and how to answer them. If the comments were harsh, use this plan for the days after a bad crit.
 
 ## Practise out loud, with a timer
 
@@ -1504,13 +1562,13 @@ Yes. The same size, margins, grid, title position and type make a set of boards 
 ---
 
 Source: https://archistudioai.com/guides/architecture-presentation-fonts-and-colours/
-Updated: 2026-11-10
+Updated: 2026-12-31
 
 # Fonts and colours for architecture presentation boards: a simple system that reads
 
 The safest system for an architecture board is one plain sans-serif family in two weights, about four text sizes that are clearly different from each other, and a small palette: near-black for text and lines, greys, the colours of your real materials, and one accent colour with one meaning. That is enough to make a board look designed. The rest is testing: print part of the board at full size before the final plot, and check the colours on paper, not on screen.
 
-By Archi Studio · How we make our guides · Updated 10 November 2026
+By Archi Studio · How we make our guides · Updated 31 December 2026 · first published 10 November 2026
 
 ## Why a system beats a favourite font
 
@@ -1524,8 +1582,8 @@ A sans-serif with several weights covers everything a board needs: a heavy weigh
 
 Fonts you probably already have:
 
-- On a Mac: Helvetica, Helvetica Neue, Futura, Avenir and Gill Sans come with macOS.
-- On Windows: Arial, Calibri, Segoe UI and Bahnschrift (a DIN-style family) come with Windows 10 and 11.
+- On a Mac: Helvetica, Helvetica Neue, Futura, Avenir and Gill Sans come with macOS (Apple's list).
+- On Windows: Arial, Calibri, Segoe UI and Bahnschrift (a DIN-style family) come with Windows (Windows 11 list).
 
 Free fonts from Google Fonts, under open licences that allow print and commercial use:
 
@@ -1535,20 +1593,31 @@ Free fonts from Google Fonts, under open licences that allow print and commercia
 
 Check the licence of anything else you download, and remember that the plotting computer may not have your font. Export the board as a PDF with fonts embedded or converted to outlines; our guide to sheet sizes and export covers the steps.
 
+An architecture department says the same: New York City College of Technology tells its students that one font is usually enough and two is the most to use, ideally from a large family so that bold comes from the same design.
+
 ### When a serif works
 
 Serif fonts aren't wrong on a board. A serif for the title, or for a longer written statement, can suit a project about history, craft or a particular place, with a sans-serif for everything else. Keep it to that one pairing. What rarely works is a novelty font: a stencil for the title, or a "handwriting" font next to your real sketches, which looks like a costume beside the genuine thing.
 
 ## Four sizes, two weights
 
-Most boards need only four kinds of text:
+Most boards need only four kinds of text. What decides each size is how far away the reader stands. A table by Science Buddies, published by Washington University for its poster service, gives 8 pt as the smallest comfortable size at 0.35 m, 16 pt at 0.7 m and 32 pt at 1.5 m. So the size grows in step with the distance: about 23 pt for every metre, or 7 pt for every foot.
 
-- Title: the project name, large enough to read from across the room. On A1 that is often 60 pt or more.
-- Statement and headings: the idea in a sentence or two, and the names of parts of the board, around 20 to 30 pt.
-- Body text: short paragraphs of explanation, around 14 to 18 pt on A1.
-- Captions and labels: drawing titles, room names, notes, no smaller than about 10 pt.
+A starting set for an A1 or 24 × 36 in board
 
-These are starting points; typefaces of the same point size look different sizes, so test them (below). Make each level clearly bigger than the one under it. Sizes that are close, like 12 and 14 pt, look like a mistake rather than a hierarchy.
+| Text | Size | Comfortable from
+
+| Title | 72 pt or more | 3.1 m (10 ft)
+
+| Idea in a sentence, headings | 24 to 32 pt | 1.0 to 1.4 m (3.4 to 4.6 ft)
+
+| Body text | 16 to 18 pt | 0.7 to 0.8 m (2.3 to 2.6 ft)
+
+| Captions, room names, notes | 12 pt; never under 10 pt | 0.5 m (1.7 ft); 10 pt only 0.4 m
+
+Research posters go bigger. The University of York passes on the usual advice of more than 30 pt for body text and more than 72 pt for titles, because people read a poster from a metre or more. On an architecture board the drawings carry the message and jurors step up to read, so the smaller set works. If your jury sits in chairs two metres back, no caption size will save you: put the point in a heading of 48 pt or say it out loud.
+
+These numbers come from posters, not from a rule for architecture boards; we didn't find a school that sets one. Typefaces of the same point size also look different sizes, so test them (below). Make each level clearly bigger than the one under it. Sizes that are close, like 12 and 14 pt, look like a mistake rather than a hierarchy.
 
 Use two weights, regular and bold (or semibold). Bold picks out the title, headings and the first words of a caption; everything else is regular. Small labels set in capitals with a little extra letter spacing are a classic architectural touch, and they stay readable small. Keep long text in normal upper and lower case.
 
@@ -1565,6 +1634,28 @@ Start with the colours you need for drawing, not decoration:
 
 Pick colours from your own renders or model photos with the eyedropper, so the drawings and the images belong together. If your renders are warm and hazy, a cold, saturated blue accent will look borrowed from another project.
 
+### A palette to start from
+
+Here is a set for a brick building in a garden. Swap the brick and planting for your own materials. The last column is the contrast against white paper, where 1 means invisible and 21 is black on white.
+
+Six colours for a brick building in a garden
+
+| Colour | Hex code | Use it for | Contrast on white
+
+| Ink | #1B1A17 | Text, cut walls | 17.4
+
+| Dark grey | #5E5A53 | Captions, edges beyond the cut | 6.9
+
+| Pale grey | #B9AE9C | Context buildings, never text | 2.2
+
+| Brick | #B5482F | Walls and roofs in the material colour | 5.3
+
+| Planting | #A9C08F | Trees and gardens, as flat areas | 2.0
+
+| Accent | #1F4E8C | One route or one idea, nothing else | 8.3
+
+For anything people have to read, stay above 4.5. That is the minimum the web accessibility standard sets for normal text on screens; large text may go down to 3. It was written for screens, but it is a useful floor for paper too. The accent here is a dark blue because the brick is already red; a red route would get lost among the walls.
+
 ## Background: white, off-white or dark
 
 White or a very slightly warm off-white is the safe background for a printed board. It lets line drawings read and costs nothing in ink. A dark board can look striking, but it uses a lot of ink, makes thin lines and small text harder to read, and shows every flaw in the plotting.
@@ -1576,19 +1667,21 @@ Whatever you choose, use it on every sheet. Mixing a white sheet with a black on
 Screens show colour in light (RGB); plotters print it in ink (CMYK and more). Bright screen colours, especially vivid blues, greens and oranges, often print duller, and pale tints can vanish. Before the final plot:
 
 - Print a test strip: a slice of the board with your text sizes, greys and colours, at 100% scale, ideally on the same plotter and paper you will use. On A3 at 100% you see a quarter of an A1 at its real size.
-- Stand back: look at it from two or three metres. If a caption or label can't be read, make it bigger, not bolder.
-- Look at it in greyscale: convert the board to greyscale on screen. If the accent and the material colours merge into the same grey, people with colour vision deficiency (about 1 in 12 men and 1 in 200 women) will see them merge too. Change the lightness, not just the hue, and never use red against green as the only difference.
+- Read it from the right distance: title from three metres, headings from one, captions from half a metre. If a size fails at its own distance, make it bigger, not bolder. Don't expect to read a caption from across the room.
+- Look at it in greyscale: convert the board to greyscale on screen. If the accent and a material colour turn into the same grey, they will be hard to tell apart for people with red-green colour blindness, about 8% of men and 0.4% of women of European descent. Change the lightness, not only the hue.
+
+With twelve men in the room, the odds are that at least one of them struggles to see a red route on green grass. A dark line on a pale ground works for everyone, and on a black-and-white photocopy as well.
 
 ## Carry the system into the deck
 
-Your jury deck should use the same fonts, palette and accent as the board, so the two read as one project. Slides are seen on a projector or screen, which changes three things: thin font weights and pale greys can vanish, so use regular or heavier weights; contrast matters more, and the web accessibility standard's 4.5 : 1 contrast ratio for normal text is a useful target; and the text sizes are relative to the slide, not the paper. Our guide to structuring a jury deck covers the rest.
+Your jury deck should use the same fonts, palette and accent as the board, so the two read as one project. Slides are seen on a projector or screen, which changes three things: thin font weights and pale greys can vanish, so use regular or heavier weights; contrast matters more, so keep text above the 4.5 to 1 described above; and the text sizes are relative to the slide, not the paper. Our guide to structuring a jury deck covers the rest.
 
 If you'd rather start from a consistent layout, Archi Studio (ours) sets your own drawings on an A1 board with one type system and builds a matching jury deck, from $6.49. You can change the fonts and colours in the files it gives you.
 
 ## A quick checklist
 
 - One font family (two at most), set up as styles.
-- Four text sizes, each clearly different; captions no smaller than about 10 pt on A1.
+- Four text sizes, each clearly different; captions 12 pt on A1, never under 10.
 - Two weights; spaced capitals only for short labels.
 - Ink, a few greys, material colours, one accent with one meaning.
 - The same background on every sheet.
@@ -1607,7 +1700,187 @@ Keep it small: near-black ink, two or three greys, the colours of your main mate
 
 ### What font size should text be on an A1 board?
 
-As a starting point on A1, body text around 14 to 18 pt, captions and labels no smaller than about 10 pt, and a title large enough to read across the room. Typefaces differ, so print a slice of the board at full size and check it from a couple of metres away.
+Start with a title of 72 pt or more, headings of 24 to 32 pt, body text of 16 to 18 pt and captions of 12 pt, never under 10 pt. As a rule, allow about 23 pt for every metre between the reader and the board (7 pt per foot). Typefaces differ, so print a slice at full size and read each level from its own distance.
+
+
+---
+
+Source: https://archistudioai.com/guides/architecture-school-application-portfolio/
+Updated: 2026-12-29
+
+# Architecture school application portfolio: what to make and how to plan it
+
+An architecture school application portfolio for a first degree is a small, edited set of your own creative work: mostly drawing from life, plus models, photography or craft, and the process behind them. You don't need building designs. Limits run from 4 pieces to 25 pages at the schools we checked, so read each school's page before you choose the work.
+
+By Archi Studio · How we make our guides · Updated 29 December 2026
+
+This guide is for first-degree applicants. For later applications, see how to make a portfolio for a master's or a job.
+
+## What do tutors want to see?
+
+Tutors want evidence that you look carefully, think in three dimensions and can develop an idea. These are the main things to include in an architecture portfolio for university:
+
+- Observational drawing, meaning drawing from the real thing and not from a photo. It shows how well you look. Syracuse recommends at least 8 such drawings.
+
+- Three-dimensional work: models, ceramics, furniture, sculpture. Waterloo strongly encourages it.
+
+- Process: sketches, tests and failed versions. They show how you make decisions. Toronto Metropolitan requires them.
+
+- A range of media, with something you make because you enjoy it.
+
+Don't lean on technical drawings. Carleton says you need no architectural experience or projects. Toronto Metropolitan wants architectural drawings to be a small part at most, and Liverpool discourages portfolios made only of photography, AutoCAD drawings or digital renders.
+
+## Portfolio requirements at 11 architecture schools
+
+The rules differ on amount, file type and even whether your name may appear. We read these on the schools' own pages on 29 December 2026. They are for first-degree entry and can change, so open the page again before you send anything.
+
+Undergraduate architecture portfolio rules, by country
+
+| School | How much | Format | Watch for
+
+| Sheffield, UK | No number given | PDF, Word or PowerPoint, 6 MB in total | Extra piece about your own street, with around 200 words
+
+| Liverpool, UK | Up to 5 sheets plus a cover | One PDF, 32 MB | One sheet must show a favourite room or space; a building's exterior doesn't count
+
+| Plymouth, UK | 12 to 20 pages | PDF, under 20 MB | Cover with name, UCAS number and an image you made
+
+| Cornell, US | 15 to 20 slides, at most two per project | Images, uploaded to SlideRoom | No added text on images; video interview of up to 3 minutes
+
+| Syracuse, US | 12 to 15 works | One landscape PDF | Label every work; add a brief statement of interest
+
+| UMass Amherst, US | 9 to 12 works | Separate JPG or PDF images, 5 MB each | No multipage PDF
+
+| SCI-Arc, US | 5 to 25 pages | Not stated | Optional for first-year applicants
+
+| Carleton, Canada | 4 to 8 pieces | JPEG images on SlideRoom | Work linked by a theme you choose; three written responses
+
+| Toronto Metropolitan, Canada | 12 to 14 works | One PDF | Set home exercise; student number but not your name
+
+| Waterloo, Canada | No limit; about 10 pieces suggested, 20 at most | Digital upload | Only applicants who reach stage 2 are asked, in early March
+
+| Sydney, Australia | Up to 6 examples in 10 pages | One PDF, or a link or written work | Extra route that may raise your selection rank; the 2026 rounds have closed
+
+SlideRoom is a website where you upload images one by one. UCAS is the UK's shared application service. Because the formats clash, keep one master folder of full-size images and build each school's version from it. We checked no schools in continental Europe, so look up yours.
+
+## What to make if you have no architecture work
+
+You can build an architecture portfolio with no experience from things at home. Work in this order:
+
+- Eight drawings from life, on A4 or A3 (US Letter or 11 × 17 in): objects, your hand, a stair, a room, your street. Vary the medium. Our sketching guide covers what to practise first.
+
+- One object drawn as if cut in half, such as a kettle or a pepper. Architects call this a section: it shows the inside and the thickness of things.
+
+- One abstract model in folded card, about 200 × 200 mm (8 × 8 in). Make three quick versions and keep them all.
+
+- A model of your own room at 1:20, where every length is divided by 20. A room 4.0 × 3.0 m and 2.4 m high becomes 200 × 150 × 120 mm. In the US, use ½ in = 1 ft. Leave one wall off so you can see in. See how to make an architecture model for card and cutting.
+
+- Something you already do: textiles, pottery, woodwork, photographs.
+
+Photograph every stage as you go, because you can't go back for it later. A window and a sheet of white card are enough to photograph the models with a phone.
+
+## A 15-page example, page by page
+
+This plan holds 12 works on a cover plus 14 pages. The applicant and the work are made up.
+
+A 15-page first-degree portfolio
+
+| Page | What is on it
+
+| 1 | Cover: name, applicant number, one image of your own
+
+| 2 | Still life of kitchen objects, pencil, A3
+
+| 3 | Your own hand, charcoal, A3
+
+| 4 | The stairs at home, pencil, A3
+
+| 5 | A favourite room, ink and wash, A3
+
+| 6 | Your street from the front door, pen, A3
+
+| 7 | Close study of a bicycle, fineliner, A4
+
+| 8 | People in a café, quick figures, A4
+
+| 9 | One corner in morning and afternoon light, charcoal, A3
+
+| 10–11 | Folded card model: two views, then the versions that failed
+
+| 12 | Your room as a 1:20 card model
+
+| 13 | Three photographs on one theme, shadow
+
+| 14–15 | A stool you built: finished, then sketches and joints
+
+Put your strongest drawing on page 2, whichever it is, and end on something finished. Caption each work the same way: The stairs at home. Pencil, A3, October 2026, made independently. I wanted to show how the light drops from the landing.
+
+### Re-cut it for each school
+
+- Syracuse: the 12 works fit, and 8 are observational. Add the statement.
+
+- Toronto Metropolitan: swap your name for your student number and add process images. The object cut in half can be the home exercise: the section, a photo of the object, a third image giving context, your process and up to 150 words. Label it HOME EXERCISE. It doesn't count towards the 12 to 14.
+
+- Cornell: drop the cover and you have 14 slides, one short. Add a second view of the room model, or a new work. Move captions to the description field.
+
+- Carleton: pick a theme, such as light at home: the stairs, the room, the corner, the room model and the shadow photographs make five pieces. Several images can share one JPEG.
+
+- Liverpool: give the favourite room its own sheet, group the other drawings on two, and use the last two for the models and the stool. Explain separately why you like the room.
+
+Then check the file size. Sheffield's 6 MB over 15 pages is 0.4 MB a page, so compress the photographs. Plymouth's 20 MB allows about 1.3 MB.
+
+## Deadlines, AI rules and sending it
+
+The portfolio is often due on a different day from the application, so write down both. These dates were on the official pages on 29 December 2026:
+
+- Cornell, regular decision: 2 January. The page prints no year, so confirm it with the school.
+
+- Syracuse, regular decision: apply by 5 January 2027. After the deadline, you have 24 hours from getting portal access to upload the portfolio.
+
+- UK, most undergraduate courses: apply by 13 January 2027, 18:00 UK time, for equal consideration (UCAS dates). Each school tells you when its portfolio is due.
+
+- Toronto Metropolitan: 1 February 2027, or 10 business days after you apply, whichever is later.
+
+- Carleton: 5 March 2027.
+
+On AI, Cornell, Carleton and UMass Amherst all bar AI-generated images, and Cornell also bars handing your portfolio to a third party. We found no AI rule on the other eight pages. That isn't permission, so ask.
+
+Laying out the pages yourself in any slides program is enough. If a school takes a PDF and allows AI help, the AI Portfolio Generator, our tool, lays out your own images as an A4 landscape PDF for $14.49. Don't use it for the three schools above, and check the page limit first.
+
+Before you upload, open the file on another device. Check the page count, the name or number, and that group work says what you did.
+
+## Common mistakes
+
+- One file for every school. A 15-page PDF breaks Liverpool's limit and UMass Amherst's format.
+
+- Copies of photos or famous works. Syracuse says these aren't strong material. Draw the real thing.
+
+- Only finished pieces. Add one page of tests beside your best model.
+
+- Weak house plans added to look architectural. Replace them with a drawing of a real room.
+
+- Forgetting the set piece. Make it first: nothing else can stand in for it.
+
+## What to do next
+
+Open the page for each school on your list and copy its limit, format, set piece and date into one table. Then start the first drawing from life today, and photograph it when it is done.
+
+## Questions students ask
+
+### Do I need architecture drawings in my application portfolio?
+
+Usually not for a first degree. Carleton says no architectural experience or projects are needed, and Syracuse says architectural drawings are not necessary. Drawings from life, models and other creative work are a better use of the space.
+
+### How many pieces should an architecture school portfolio have?
+
+As many as the school asks for. Of the schools checked in December 2026, Carleton takes 4 to 8 pieces, UMass Amherst 9 to 12, Syracuse 12 to 15 and Toronto Metropolitan 12 to 14. If you apply to several, about 12 good works give you enough to choose from.
+
+### Can I apply for architecture if I didn't take art?
+
+At some schools, yes. Sheffield doesn't require art at GCSE or A level, and asks every applicant for a portfolio instead. Check the subject requirements for each course, because they differ.
+
+### Can I use AI in my application portfolio?
+
+Not to make the work, unless the school clearly allows it. Cornell, Carleton and UMass Amherst all bar AI-generated images. Many school pages say nothing about AI, so ask admissions before using it for images, captions or layout.
 
 
 ---
@@ -1715,7 +1988,7 @@ Four ways to put an A1 board on 24 × 36 in
 
 If the plot is tomorrow, print at 100%. It is the only quick option that keeps every scale correct. If there is time, re-lay the board: the same number of columns, new widths, and a taller hero image to use the extra length. Our free board templates include both sizes with the grid already set.
 
-Going from 24 × 36 to A1, the board only fits at 92%. A plan at 1:100 becomes about 1:109, which no scale ruler can measure. Re-place the drawings at their true scale instead.
+Going from 24 × 36 to A1, the board only fits at 92%. A plan at 1:100 becomes about 1:109, which no scale ruler can measure. Re-place the drawings at their true scale instead. Our fit checker shows the largest scale each drawing can take on the new sheet.
 
 ## Scaling drawings between sizes
 
@@ -1809,7 +2082,7 @@ Most final drawings are made on a computer, but sketching does jobs software can
 - A sketchbook small enough to carry everywhere, around A5. Cheap paper is fine; you will use more of it.
 - Optional: a grey marker or a little watercolour for tone, and charcoal for big, loose studies.
 
-Start with what you have. Equipment matters far less than how often you draw.
+Start with what you have. Equipment matters far less than how often you draw. If you are drawing to get a place on a course, see what to put in an architecture school application portfolio.
 
 ## 1. Lines
 
@@ -1899,13 +2172,13 @@ A soft pencil such as 2B or 4B for loose sketches and tone, and an HB for lighte
 ---
 
 Source: https://archistudioai.com/guides/how-to-choose-an-architecture-thesis-topic/
-Updated: 2026-12-15
+Updated: 2026-12-27
 
 # How to choose an architecture thesis topic: a question, a site and a programme
 
 A good architecture thesis topic is not a building type or a theme on its own; it is a question you care about, pinned to a real site and a programme that lets you answer it through design. Start from something you have noticed or want to change, narrow it until it fits one site and one building or place, then test it: can you visit the site and get drawings and data, is there a design question rather than only research, and does the scale fit the time you have? Write it down as a one-page proposal and discuss it with your tutor before you commit.
 
-By Archi Studio · How we make our guides · Updated 15 December 2026
+By Archi Studio · How we make our guides · Updated 27 December 2026 · first published 15 December 2026
 
 ## What a thesis topic has to do
 
@@ -1964,6 +2237,10 @@ Before your first thesis tutorial, fit the topic on one page:
 - the programme, as a short list of spaces and users;
 - three precedents, one line each on what you will learn from them;
 - what you will produce: the main drawings and models you expect.
+
+Schools ask for much the same. The University of Washington sets a one-page statement in five parts: title, problem, thesis, project and methods. It also tells students to make sure others have already explored their line of inquiry, because you will need work to build on.
+
+For the drawings, look at what your school requires at the end and plan back from it. As one example, the University of British Columbia's 2023–24 handbook asked for at least three plans and two sections, each set at two or more scales, with diagrams and a thesis statement of no more than 50 words.
 
 A page like this makes a tutorial useful, because the tutor can react to something specific. It also becomes the start of your thesis statement later; our guide to writing a project statement shows how to turn it into the text on your boards.
 
@@ -2146,13 +2423,13 @@ At least three that are really different, not three versions of one. Draw them a
 ---
 
 Source: https://archistudioai.com/guides/how-to-draw-a-section-perspective/
-Updated: 2026-12-18
+Updated: 2026-12-28
 
 # How to draw a section perspective: the cut, the vanishing point, people and light
 
 A section perspective is a building section with a one-point perspective behind it: the cut is drawn flat and to scale, and the rooms beyond it recede towards a single vanishing point. To draw one, cut through the most important spaces, place the vanishing point at eye height inside the room you most want to show, draw lines from every corner of the cut to that point, then fill the depth with the walls, openings, people and light that explain how the space is used. It shows the structure and the experience of a building in one drawing, which is why it so often becomes the hero image of a board.
 
-By Archi Studio · How we make our guides · Updated 18 December 2026 · first published 8 December 2026
+By Archi Studio · How we make our guides · Updated 28 December 2026 · first published 8 December 2026
 
 ## When it beats a plain section
 
@@ -2163,7 +2440,7 @@ A plain section is exact and quick to read: levels, heights, structure. A sectio
 - the relationship between inside and outside, or between levels;
 - a building where people and activity are the point: a market, a school, a library.
 
-If the idea is about structure or construction alone, a plain section or an exploded axonometric may say it more clearly. A section perspective takes most students at least a day, so choose one, and make it the best drawing on the board.
+If the idea is about structure or construction alone, a plain section or an exploded axonometric may say it more clearly. Allow at least a day for a section perspective, choose one, and make it the best drawing on the board.
 
 ## Choose where to cut
 
@@ -2189,9 +2466,32 @@ In a one-point perspective every line that runs into the depth of the building m
 - Draw the section at your chosen scale, usually 1:50 or 1:100, with the cut walls, floors and roof drawn heavily. Everything on this line is true size.
 - Draw the horizon line at eye height and mark the vanishing point on it.
 - Draw light construction lines from every corner of the cut (floor edges, ceiling edges, wall ends) to the vanishing point.
-- Choose the depth. Decide how far back the back wall is, then draw it as a smaller rectangle where it meets the construction lines. For an exact depth, use a measured perspective method; for a studio drawing, judging it by eye is usually fine as long as the proportions look right.
+- Choose the depth. Decide how far back the back wall is, then draw it as a smaller rectangle where it meets the construction lines. You can judge it by eye for a sketch. For a final drawing, measure it: the method is just below and takes two extra lines.
 - Add what sits in the depth: the back wall's windows and doors, columns, stairs, furniture. Their edges also run to the vanishing point.
 - Ink from front to back: the cut first, with the heaviest line, then the room edges with a medium line, then the furniture and textures with the lightest.
+
+### How to measure the depth
+
+You need one more point, M, on the horizon line. The distance from the vanishing point to M is how far back from the cut you are standing, at the drawing's scale.
+
+- Place M on the horizon, 7 m to the left of the vanishing point.
+- Mark the real depth on the floor line: 3.25 m to the right, starting from the bottom left corner of the room.
+- Join that mark to M. Where it crosses the line from the same corner to the vanishing point, you have the foot of the back wall.
+- Go up and across from there to draw the whole back wall. Use the same steps for a window, a column or a table.
+
+Aalto University's guide to perspective sections uses the same construction. To check your drawing, compare sizes. Something behind the cut shrinks to your distance ÷ (your distance + its depth):
+
+Size of an object behind the cut, compared with its size at the cut
+
+| You stand back | 3 m behind | 6 m behind | 12 m behind
+
+| 5 m | 63% | 45% | 29%
+
+| 10 m | 77% | 63% | 45%
+
+| 20 m | 87% | 77% | 63%
+
+Standing close makes the space look deep and dramatic, but stretches things near the edges. If the sides look pulled out of shape, move back.
 
 Keep the cut dominant. If the perspective behind it is as heavy as the section, the drawing loses its structure; the guide to presenting plans and sections has a line-weight set you can use.
 
@@ -2199,9 +2499,9 @@ Keep the cut dominant. If the perspective behind it is as heavy as the section, 
 
 Most 3D programs can produce the base for you. The method is the same in each: cut the model where you want the section, then set a perspective camera facing the cut, square to it, at eye height.
 
-- Rhino: add a clipping plane along the cut line, then use a perspective viewport looking straight at it.
-- SketchUp: use the Section Plane tool, set the camera to perspective and place it with Position Camera at eye height.
-- Revit: use a section box on a 3D perspective view, or a camera view, with the far side of the box at the cut line.
+- Rhino: run ClippingPlane along the cut line. The triangles on the plane point to the side that stays visible. Then use a perspective viewport looking straight at it.
+- SketchUp: place a section plane, right-click it and choose Align View to turn the camera square to the cut. Set the camera to Perspective, then pan up or down to eye height. Section Fill colours the cut for you.
+- Revit: on a plan, use View > 3D View > Camera, set the offset to eye height and aim straight at the cut. Then turn on the section box and pull the side nearest to you back to the cut line.
 
 Export the view as an image or as lines and finish it by hand or in a drawing program. Software views look mechanical until you add the cut in solid black or a dark fill, people, textures and light; that finishing is most of the work. The layer order and cut fill in rendering a flat section in Photoshop work here too.
 
@@ -2234,7 +2534,7 @@ Usually 1:50 for a single room or a small building, so people and furniture can 
 
 ### How long does a section perspective take to draw?
 
-Most students need at least a day for a finished section perspective, by hand or from a 3D model, because the people, light and line weights take longer than the construction. Choose one cut, and make it the best drawing on the board rather than drawing several quickly.
+Allow at least a day for a finished section perspective, by hand or from a 3D model, because the people, light and line weights take longer than the construction. Choose one cut, and make it the best drawing on the board rather than drawing several quickly.
 
 ### Can I make a section perspective in SketchUp, Rhino or Revit?
 
@@ -2244,13 +2544,13 @@ Yes. Cut the model with a section plane (SketchUp), a clipping plane (Rhino) or 
 ---
 
 Source: https://archistudioai.com/guides/how-to-draw-an-exploded-axonometric/
-Updated: 2026-12-01
+Updated: 2026-12-28
 
 # How to draw an exploded axonometric, by hand or in Rhino, Revit and SketchUp
 
 An exploded axonometric pulls a building apart vertically, layer by layer, so a reader can see how it is put together: ground, floors, structure, envelope, roof. To draw a good one, decide first what it explains, keep it to four to six layers, draw it from one parallel-projection angle with equal or deliberately chosen gaps, and join the layers with thin dashed lines at the corners and columns. Use heavier lines for outlines and lighter ones inside, one accent colour for the layer you are talking about, and labels set neatly to one side.
 
-By Archi Studio · How we make our guides · Updated 1 December 2026
+By Archi Studio · How we make our guides · Updated 28 December 2026 · first published 1 December 2026
 
 ## What an exploded axonometric is for
 
@@ -2262,6 +2562,17 @@ A plan shows one floor and a section shows one cut. An exploded axonometric show
 - A kit of parts: a prefabricated or repeated building, where the parts are the idea.
 
 If you can't say in one sentence what the drawing explains, it will turn into a parts catalogue. Write that sentence before you start; it decides everything else.
+
+## A worked example: five layers, one point
+
+This is an invented bike workshop with a café, 12 × 7 m. The sentence it explains is: six timber beams rest on the walls and carry the roof, so the rooms need no columns.
+
+- The front wall is cut low, so you can see into the rooms.
+- Dashed lines sit at the four corners only. More would tangle with the beams.
+- Labels share one left edge, each level with its own layer.
+- Outlines are heavier than the lines inside each layer.
+
+The same building is drawn as a matching plan and section in our guide to presenting plans and sections.
 
 ## Choose the layers
 
@@ -2278,6 +2589,8 @@ Exploded drawings are parallel projections: lines that are parallel in the build
 - Plan oblique, often called an axonometric in architecture schools. The plan is drawn at its true shape, rotated, usually at 45/45 or 30/60 degrees, and the verticals are drawn straight up. It is quick to draw from a plan you already have, and right angles in plan stay right angles.
 - Isometric. All three axes are at 120 degrees to one another, so the plan is distorted but the view is more even, with less of the roof dominating.
 
+In all three, draw every length along the three directions at its true scale length, as Aalto University's drawing guide does. Strictly, a true isometric view would shrink them all to about 0.82, but drawing at full length is simpler and keeps the lengths easy to measure.
+
 Pick the angle that shows the most important faces, and keep the same angle for every axonometric in the project so they read as a set. Turn the building so the entrance or the main facade faces the viewer.
 
 ## Gaps and alignment lines
@@ -2286,9 +2599,25 @@ Pick the angle that shows the most important faces, and keep the same angle for 
 - Alignment lines. Thin dashed or dotted lines join the layers at their corners, at columns and at the core, so the reader can see what sits on what. Use a few, not every corner.
 - Vertical order. Explode upwards in the order the building is built, with the ground at the bottom. Readers expect gravity.
 
+### Will it fit? Work out the height first
+
+Exploded drawings run out of paper upwards. Add three things: the slanted plan, the height of the building at its back corner, and all the gaps. For an isometric, the slanted plan is half of length plus width. At 45/45 it is 0.71 of length plus width.
+
+Height on paper at 1:100: a 12 × 7 m building, 3.5 m high at the back corner, five layers
+
+| Each gap | Isometric | Plan oblique, 45/45
+
+| 1.5 m | 190 mm | 229 mm
+
+| 3 m | 250 mm | 289 mm
+
+| 5 m | 330 mm | 369 mm
+
+For example, the middle isometric is 95 mm of plan, 35 mm of building and four gaps of 30 mm. Halve the numbers for 1:200 and double them for 1:50. Then add the ground you show around the building.
+
 ## Line weights, colour and labels
 
-- Line weights: the thickest line for the outline of each layer, a medium one for walls and edges, and the thinnest for patterns, hatching and alignment lines. Leave out hidden lines.
+- Line weights: the thickest line for the outline of each layer, a medium one for walls and edges, and the thinnest for patterns, hatching and alignment lines. Use the same pen sizes as your plans; our guide to plans and sections has a set you can copy. Leave out hidden lines.
 - Colour: keep the drawing mostly in one or two greys and use a single accent colour for the layer or system being explained, matching the accent you use elsewhere on the board. The guide to presentation fonts and colours covers choosing it.
 - Labels: set them in a column to one side, each with a thin leader line to its layer, all in the same size of text. Short labels work best: "CLT floor slab", "Steel frame", "Green roof".
 
@@ -2304,9 +2633,9 @@ Pick the angle that shows the most important faces, and keep the same angle for 
 
 All three programs below can produce one, and the method is similar: separate the model into layers, move each layer up by the gap, set a parallel view, and export line work you can finish in a drawing program.
 
-- Rhino. Put each part of the building on its own layer, move each one up with the Gumball or the Move command, set the viewport to a parallel projection, then use Make2D to turn the view into line drawings you can adjust and give line weights.
-- Revit. In a 3D view, the Displace Elements tool moves chosen elements apart without changing the model; add displacement paths for the alignment lines, then place the view on a sheet or export it.
-- SketchUp. Group each layer, copy the model, move the groups up along the blue axis, and switch the camera to Parallel Projection. Styles control the line weight and colour; many students finish the export in Illustrator or Affinity.
+- Rhino. Put each part of the building on its own layer, move each one up with the Gumball or the Move command, and set the viewport to a parallel projection. Then Make2D turns the view into flat curves. Leave its "Hidden lines" option off, and turn on "Scene silhouette" to get heavier outlines.
+- Revit. Select the elements in a 3D view and click Displace Elements on the Modify tab. Drag the set up, or type exact distances in Properties. The model itself stays as it was. You can then draw paths back to the original position. Constrained elements won't move until you remove the constraint.
+- SketchUp. Group each layer, copy the model and move the groups up along the blue axis. In the Camera menu choose Parallel Projection and the Iso view. If you would rather export each layer and stack the pictures, there is a step-by-step tutorial in The Studio Skills Guide.
 
 Whatever the software, the export is rarely finished as it comes. Expect to spend some time cleaning up lines, adding the accent colour and setting the labels.
 
@@ -2334,17 +2663,17 @@ The one your model is already in. Rhino, Revit and SketchUp can all separate the
 ---
 
 Source: https://archistudioai.com/guides/how-to-lay-out-an-a1-architecture-board/
-Updated: 2026-11-05
+Updated: 2026-12-31
 
 # How to lay out an A1 architecture presentation board
 
 Most of a good A1 layout is decided before you place a single drawing: orientation, margins, a column grid and a reading order. Get those four right and the drawings almost place themselves. Skip them and you spend the night nudging images a few millimetres left and right, and the board still looks restless.
 
-By Archi Studio · How we make our guides · Updated 5 November 2026
+By Archi Studio · How we make our guides · Updated 31 December 2026 · first published 5 November 2026
 
 ## Start with the sheet: size and orientation
 
-An A1 sheet is 594 × 841 mm. Before anything else, read the brief again. Some schools pin up portrait, some landscape, and some ask for two or three boards that read side by side as one strip. Many North American schools use 24 × 36 inch sheets (ARCH D) instead, which are close to A1 but a little wider in proportion, so a layout made for one won't drop straight into the other without adjustment (sheet sizes compared).
+An A1 sheet is 594 × 841 mm. Before anything else, read the brief again. Some schools pin up portrait, some landscape, and some ask for two or three boards that read side by side as one strip. Awards and competitions can be stricter: the AAI Awards in Ireland, for example, take A1 landscape only, with the project name and entry code in the bottom right corner and no practice name anywhere. Many North American schools use 24 × 36 inch sheets (ARCH D) instead, which are close to A1 but a little wider in proportion, so a layout made for one won't drop straight into the other without adjustment (sheet sizes compared).
 
 Choose the orientation from your drawings, not from habit. A long site section, a linear building or a route through a landscape wants landscape. A tower, a tall section or a project that reads from the ground up can sit well in portrait. If you are pinning several boards in a row, portrait sheets side by side make a long horizontal band, which suits a story told from left to right.
 
@@ -2356,10 +2685,11 @@ The margin isn't wasted paper. When your board is pinned next to twenty others, 
 
 ## Pick a column grid you will actually use
 
-Divide the area inside the margins into columns, with a gutter (a small gap) between them. Two grids that work:
+Divide the area inside the margins into columns, with a gutter (a small gap) between them. Three grids that work:
 
-- Landscape A1, six columns. With 25 mm margins the usable width is 791 mm. Six columns with 10 mm gutters gives columns of about 123 mm. Six divides into halves, thirds and sixths, so you have many options without losing order.
-- Portrait A1, four columns. With 25 mm margins the usable width is 544 mm. Four columns with 10 mm gutters gives columns of about 128 mm. Four divides into halves and quarters, which is plenty on a narrower sheet.
+- Landscape A1, six columns. With 25 mm margins the usable width is 791 mm. Six columns with 10 mm gutters gives columns of 123.5 mm. Six divides into halves, thirds and sixths, so you have many options without losing order.
+- Portrait A1, four columns. With 25 mm margins the usable width is 544 mm. Four columns with 10 mm gutters gives columns of 128.5 mm. Four divides into halves and quarters, which is plenty on a narrower sheet.
+- Landscape 24 × 36 in, six columns. New York City College of Technology shows its architecture students six columns and five rows, with ½ in margins, ¼ in gutters and a deeper 2 in margin at the bottom for a title bar. That makes each box about 5.6 × 4.1 in.
 
 Then add rows. Divide the usable height into equal bands with the same gutter, and you have a modular grid: a set of boxes that every drawing, diagram and block of text snaps to. A drawing can span one module or six, but its edges land on grid lines. Not every module needs filling. If you’d rather not draw the grid yourself, our free A1 templates already have it.
 
@@ -2379,13 +2709,43 @@ Give one drawing the most space. This is the hero: the image that shows your ide
 
 If everything is the same size, the jury has to decide what matters, and they will decide differently from you. One clear hero beats three medium images competing.
 
-Where your brief asks for drawings at a stated scale, place those first. A plan at 1:100 or 1:200 has a fixed size on the sheet, and everything else fits around it. A plan you have shrunk to fit the space is a plan nobody can measure, and a sharp juror will notice.
+Where your brief asks for drawings at a stated scale, place those first. A plan at 1:100 or 1:200 has a fixed size on the sheet (check which scale fits), and everything else fits around it. A plan you have shrunk to fit the space is a plan nobody can measure, and a sharp juror will notice.
+
+## A worked example you can copy
+
+This is a portrait A1 board for a small invented building, a bike workshop and café of 12 × 7 m. The grid has four columns and six rows, 25 mm margins and 10 mm gutters, so every box is 128.5 × 123.5 mm.
+
+Position and size of each part, in millimetres
+
+| No. | What | Columns × rows | From the left, from the top | Width × height
+
+| 1 | Title and your name | 2 × 1 | 25, 25 | 267 × 123.5
+
+| 2 | The idea, in about 60 words | 1 × 1 | 302, 25 | 128.5 × 123.5
+
+| 3 | Site plan | 1 × 1 | 440.5, 25 | 128.5 × 123.5
+
+| 4 | Hero: section perspective | 4 × 2 | 25, 158.5 | 544 × 257
+
+| 5 | Plan and section at 1:50 | 2 × 2 | 25, 425.5 | 267 × 257
+
+| 6 | Exploded axonometric | 2 × 2 | 302, 425.5 | 267 × 257
+
+| 7 | Three concept steps | 1 × 1 each | 25, 163.5 and 302 across; 692.5 down | 128.5 × 123.5 each
+
+In InDesign, set the reference point to the top left corner and type these numbers into X, Y, W and H. How each decision was made:
+
+- The fixed sizes came first. At 1:50 the plan is 240 × 140 mm. That is too wide for one column and fits two, so the plan and section set the size of box 5. They share it, one above the other, with their walls in line.
+- The hero got what was left at full width. Two rows of four columns is 32% of the usable area, close to a third.
+- The axonometric matches the plan box. It isn't at a fixed scale, so it can grow or shrink to fit.
+- The small things share one row. The three steps are the same size because they are one sequence.
+- One box stays empty. It is spare room for the drawing you finish on the last night, or it stays white.
 
 ## Give text its own places
 
 Decide where words live and keep them there: a title band along the top or down one column, a short statement of the idea near the hero, and a caption directly under or beside each drawing, aligned to the same edge.
 
-Keep text blocks one or two columns wide, never the full width of the sheet; long lines are tiring to read standing up. For sizes, a reasonable starting point on A1 is a title that reads from across the room, body text around 14 to 18 pt, and captions no smaller than about 10 pt. Test them, though, because typefaces differ (see the A3 test below). Use one typeface family, two at most.
+Keep text blocks one or two columns wide, never the full width of the sheet; long lines are tiring to read standing up. For sizes, a reasonable starting point on A1 is a title that reads from across the room, headings of 24 to 32 pt, body text of 16 to 18 pt, and captions of 12 pt, never under 10. Our fonts and colours guide shows how far away each size can be read. Test them, though, because typefaces differ (see the A3 test below). Use one typeface family, two at most.
 
 ## Align edges, not centres
 
@@ -2399,7 +2759,9 @@ White space should be a decision, not whatever is left over. One or two empty mo
 
 ## Test at A3, then check at full size
 
-An A3 print is exactly half of A1 in each direction, so it shows the whole layout at a quarter of the area. Print it, pin it on a wall and step back about two metres. Ask three questions: what do I see first, does the order make sense without me explaining it, and can I still read the captions? Captions that are hard to read at A3 from close up are probably fine at A1; captions you can't read at all are too small.
+An A3 print is exactly half of A1 in each direction, so it shows the whole layout at a quarter of the area. Print it and pin it on a wall. Because everything is half size, stand at half the distance: one and a half metres from the A3 shows you what a juror sees three metres from the A1. Ask two questions there: what do I see first, and does the order make sense without me explaining it?
+
+Then step up close for the text. A 12 pt caption prints at 6 pt on the A3, so read it from about 25 cm. If you can't read it there, it will be too small on the A1 at half a metre as well.
 
 If you can, also print one strip of the board at full size, or zoom to 100% on screen, to check line weights. Thin lines that look crisp on a monitor can disappear on a plot. For more on that, see how to present plans and sections.
 
@@ -2438,7 +2800,7 @@ Every model answers a question. Name yours before you buy anything.
 - Presentation models show the finished design at the jury. They take the longest and need the cleanest joints.
 - Detail or section models show one part at a large scale: a corner of the facade, a stair, a roof edge. They are often the most convincing model on the table because they prove you know how the building is made.
 
-For most studio projects, two or three study models and one presentation model are enough. Bring the study models to the jury too: they show how you got there.
+For most studio projects, two or three study models and one presentation model are enough. Bring the study models to the jury too: they show how you got there. Photographs of them are also useful in a portfolio for architecture school applications.
 
 ## Choose the scale
 
@@ -2537,7 +2899,7 @@ By Archi Studio · How we make our guides · Updated 25 December 2026 · first p
 
 ## Three versions of one portfolio
 
-Most students need the same work cut three ways: make the full one first and cut the others from it.
+Most students need the same work cut three ways: make the full one first and cut the others from it. If you are applying for a first degree, start with our guide to the architecture school application portfolio instead.
 
 - The academic portfolio, for a master’s, grad school, a transfer or a scholarship. The readers are tutors on an admissions panel. They look for ideas, process, research and range: how you got from the brief to the building, not only the final render.
 - The professional portfolio, for a job or internship. The readers are architects who need to know whether you can be useful on a project. They look for clear drawings, technical understanding, software skills and, if you have it, work from an office or a built project.
@@ -2679,13 +3041,13 @@ Send a PDF unless the school or firm asks otherwise, kept within its file size l
 ---
 
 Source: https://archistudioai.com/guides/how-to-make-an-architecture-presentation-board-in-indesign/
-Updated: 2026-12-21
+Updated: 2026-12-27
 
 # How to make an architecture presentation board in InDesign: A1 setup to PDF
 
 To make an architecture presentation board in InDesign, create a 594 × 841 mm print document with margins, columns and bleed set in the New Document dialog, put the grid and title strip on a parent page, place every drawing with File > Place so it stays linked at its true scale, and set all text with paragraph styles. Then run the Preflight panel, package the file, and export an Adobe PDF (Print) at full size.
 
-By Archi Studio · How we make our guides · Updated 21 December 2026
+By Archi Studio · How we make our guides · Updated 27 December 2026 · first published 21 December 2026
 
 ## Why build an architecture board in InDesign?
 
@@ -2821,13 +3183,13 @@ Use the preset your print shop recommends. If they have none, High Quality Print
 ---
 
 Source: https://archistudioai.com/guides/how-to-make-an-architecture-presentation-board-in-photoshop/
-Updated: 2026-12-19
+Updated: 2026-12-27
 
 # How to make an architecture presentation board in Photoshop: A1 setup to print
 
 To make an architecture presentation board in Photoshop, create a 594 × 841 mm canvas at 150 to 300 pixels per inch in RGB, draw a column grid with View > New Guide Layout, place every drawing as a smart object at its true scale, group the layers by board area, and save a copy as a Photoshop PDF at full size. Most boards that print badly were set up badly in the first five minutes, not designed badly.
 
-By Archi Studio · How we make our guides · Updated 19 December 2026
+By Archi Studio · How we make our guides · Updated 27 December 2026 · first published 19 December 2026
 
 ## Is Photoshop the right tool for a board?
 
@@ -3097,13 +3459,13 @@ Light corrections such as cropping, straightening and colour balance are normal.
 ---
 
 Source: https://archistudioai.com/guides/how-to-present-architectural-plans-and-sections/
-Updated: 2026-11-05
+Updated: 2026-12-28
 
 # How to present plans and sections: line weight, poché and one accent colour
 
 A plan or section reads clearly when the eye can tell, instantly, what is cut, what is seen beyond, and what is far away. That comes down to three things: a line-weight hierarchy that starts at the cut, poché that is consistent across every drawing, and restraint with colour. None of it needs special software, only a few decisions made once and applied everywhere.
 
-By Archi Studio · How we make our guides · Updated 5 November 2026
+By Archi Studio · How we make our guides · Updated 28 December 2026 · first published 5 November 2026
 
 ## Start from the cut
 
@@ -3113,16 +3475,47 @@ When this hierarchy is clear, a juror can read depth in a flat drawing at a glan
 
 ## A line-weight set you can use
 
-Pen sizes in architectural drawing traditionally follow a standard series: 0.13, 0.18, 0.25, 0.35, 0.5, 0.7 and 1.0 mm. Three or four weights are enough for most drawings. As a starting point for a plan or section printed at 1:100:
+You need four weights, not ten. We opened two published sets in December 2026, one written for students and one for record drawings of historic buildings. They nearly agree:
 
-- Cut lines (walls, slabs, ground in section): 0.5 to 0.7 mm.
-- Edges seen beyond the cut (steps, sills, walls in elevation): 0.25 to 0.35 mm.
-- Distant elements, furniture, surface patterns, hatching: 0.13 to 0.18 mm.
-- Hidden or overhead elements (roof edge, beams above): the thinnest weight, dashed.
+Two published sets of line weights
 
-At 1:200 or 1:500 the same drawing gets smaller, so drop each weight a step or simplify the drawing. At 1:50 you can go heavier and show more layers. Whatever you choose, use the same set on every drawing in the set. Mixed line weights between drawings, from different stages or software, are one of the main reasons a board looks unfinished.
+| What the line shows | University of Memphis, for students | US National Park Service (HABS), plotted at 1:48
 
-Check line weights in print, not on screen. A screen zooms; paper doesn't. Print a section of the drawing at full size, or at least at A3, before committing to the plot.
+| Walls, floors and roof you cut through | 0.5 mm (0.8 mm optional for sections) | 0.5 mm
+
+| Ground line | 0.8 mm optional, where the section cuts it | 0.6 mm, in elevations
+
+| Edges beyond the cut: steps, sills, worktops | 0.35 mm | 0.3 mm, or 0.4 mm for a big change in depth
+
+| Small changes in depth | 0.25 mm | 0.2 mm
+
+| Floorboards, tiles, brick joints | 0.13 mm | 0.1 mm
+
+Sources: Memphis drawing standards (the sizes are its pen sizes) and HABS guidelines, section 4.3. If your school has its own standard, use that.
+
+So a safe starting set is 0.5, 0.35, 0.25 and 0.13 mm, with 0.8 mm for the ground in section. Draw things overhead, such as a rooflight or roof edge, as a thin dashed line.
+
+### Change the set when the scale changes
+
+A line keeps its thickness on paper while the wall shrinks. This is what is left between the two outlines of a wall, if each is 0.5 mm thick and centred on the wall face:
+
+White space left inside a wall drawn with two 0.5 mm lines
+
+| Scale | 300 mm outer wall | 150 mm inner wall
+
+| 1:50 | 5.5 mm | 2.5 mm
+
+| 1:100 | 2.5 mm | 1.0 mm
+
+| 1:200 | 1.0 mm | 0.25 mm
+
+| 1:500 | 0.1 mm | None, the lines overlap
+
+At 1:200 the inner wall has nearly closed up, so fill the walls solid. At 1:500, draw the building as one solid shape or leave out the inner walls. Our scales guide shows how much detail to keep at each scale.
+
+Use the same set for every drawing at the same scale. Mixed line weights, from different stages or software, make a board look unfinished.
+
+Check line weights in print, not on screen. A screen zooms; paper doesn't. Print one A4 or A3 piece of the board at full size. Don't judge from the whole A1 board shrunk to A3: that halves every line, so 0.5 mm becomes 0.25 mm and 0.13 mm almost disappears.
 
 ## Poché: solid, grey or none
 
@@ -3131,6 +3524,8 @@ Poché is the fill inside cut elements. You have three common options:
 - Solid black. Strong and clear, especially at small scales (1:200 and smaller) where thin walls would otherwise disappear. It can make a plan heavy if walls are thick.
 - Grey or a mid-tone. Softer, and it lets the heavy cut line still read around the fill. Often a good choice at 1:100.
 - No fill, heavy outline only. Clean and light, but depends on strong line weights to read.
+
+Which one is right depends on what the drawing is for. Course slides by Terri Meyer Boake say design drawings usually blacken the walls, on purpose, so that materials are not shown. Construction drawings show the layers instead. The HABS rules for recording old buildings fill masonry walls in plan but leave sections unfilled. For a jury board you are making design drawings, so solid black is a safe first choice.
 
 Choose one approach and use it on every plan and section. If one plan is solid black and the next is grey, the jury reads them as different kinds of drawing.
 
@@ -3144,11 +3539,21 @@ The accent then becomes a thread the jury follows across the board. Pick a colou
 
 ## Labels, scale bars and north points
 
-- Scale bar on every plan and section. A ratio like "1:100" is only true at one print size. Boards get printed at A3 for checks, shown on screens, and put in portfolios; a scale bar stays true at any size.
-- North point on every plan, same style and size each time, ideally with plans all oriented the same way.
-- Room labels in one small, plain typeface, the same size throughout. On busy plans, number the rooms and put a key beside the drawing.
-- Cut lines on plans that show where each section is taken, labelled to match the section titles.
-- Levels on sections, marked consistently, so the jury can read heights without asking.
+- Scale bar on every plan and section. A ratio like "1:100" is only true at one print size. Boards get checked at A3, shown on screens and put in portfolios, and a scale bar stays true at any size. Give both if you can.
+- North point on every plan, in the same style and size, ideally with all plans turned the same way. Sections don't need one.
+- Room names in one small, plain typeface. On busy plans, number the rooms and put a key beside the drawing.
+- Section marks on the plan that show where you cut and which way you look, with the same letter as the section title.
+- Levels on sections, so the jury can read heights without asking.
+
+## A worked example: one plan and its section
+
+Here is the bike workshop with everything above applied. The section sits directly under the plan at the same scale, so each wall lines up with itself.
+
+- Choose a cut that explains something. A–A runs through the rooflight, the steps and the café window. A cut a metre further back would miss the steps.
+- Mark it on the plan. The arrows point up the page, so the section shows the benches and windows on the back wall.
+- Line the two up. If your board can't fit the section under the plan, keep the same scale and direction.
+- Add levels only where the floor changes: 0.00 in the workshop and +0.45 in the café.
+- Use the accent once. Coral is the visitor's route on both drawings, and nothing else is coral.
 
 ## People, trees and furniture
 
@@ -3170,11 +3575,15 @@ If your drawings came from different stages or different software, this is the s
 
 ### What line weights should I use for architectural plans?
 
-A common starting point at 1:100 is 0.5 to 0.7 mm for cut walls, 0.25 to 0.35 mm for edges seen beyond the cut, and 0.13 to 0.18 mm for furniture, hatching and distant elements. Use the same set across every drawing and check it in print.
+Start with 0.5 mm for walls you cut through, 0.35 mm for edges beyond the cut, 0.25 mm for small changes in depth and furniture, and 0.13 mm for floor patterns. These are the pen sizes in the University of Memphis student standards. At 1:200 and smaller, fill the walls solid. Check the result in print.
 
 ### What is poché in architecture?
 
 Poché is the fill inside the elements a plan or section cuts through, such as walls, slabs and the ground. It can be solid black, grey or left empty with a heavy outline; what matters is using one approach consistently.
+
+### Should a section be at the same scale as the plan?
+
+Yes, when they sit together on the board. At the same scale, and lined up, the jury can follow a wall from one drawing to the other. A second, larger section can then show detail at 1:50 or 1:20.
 
 ### Should architectural plans be in colour?
 
@@ -3184,13 +3593,13 @@ Usually black, white and grey read best. If you use colour, use one accent with 
 ---
 
 Source: https://archistudioai.com/guides/how-to-present-at-a-desk-crit-or-pin-up/
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 # How to present at a desk crit or pin-up: two short scripts for unfinished work
 
 To present at a desk crit or pin-up, put out the few drawings that show one open decision, say what has changed, and ask one specific question about it. At a desk crit, reach the question within about a minute, then draw with your tutor. At a pin-up, explain the project in a sentence first, because some of the group may never have seen it.
 
-By Archi Studio · How we make our guides · Updated 26 December 2026
+By Archi Studio · How we make our guides · Updated 28 December 2026 · first published 26 December 2026
 
 ## What is the difference between a desk crit and a pin-up?
 
@@ -3342,7 +3751,7 @@ Invented comments on the workshop, turned into tasks
 
 Start with anything that changes the plan, because it makes later drawings out of date. Then fix drawings that disagree, one of the things jurors look for. New ideas come next, presentation last. Keep the rest on a "not now" list.
 
-If two people disagree, sketch both versions at the same scale and make that your next question.
+If two people disagree, sketch both versions at the same scale and make that your next question. If the session went badly, here is how to recover after a bad crit.
 
 ## Common mistakes at desk crits and pin-ups
 
@@ -3875,18 +4284,190 @@ Keep a checklist of every requirement and an areas table comparing the brief's a
 
 ---
 
+Source: https://archistudioai.com/guides/how-to-recover-after-a-bad-architecture-crit/
+Updated: 2027-01-01
+
+# How to recover after a bad architecture crit: a plan for the next hour, day and week
+
+To recover after a bad architecture crit, write down every comment the same day, then leave the project alone until you have slept. Next, sort the comments into drawing, design and argument problems and matters of taste, and choose only the changes that fit the time before your next review. Then send your tutor that short list and ask if the order is right.
+
+By Archi Studio · How we make our guides · Updated 1 January 2027 · first published 31 December 2026
+
+## What should you do in the first hour and the first day?
+
+Record what was said, rest, and decide nothing about the design until the next day. A crit, also called a jury or a review, looks at one version of a project on one day.
+
+- In the first hour, write the comments down. Stay close to the exact words. Note who spoke and which drawing they were looking at. Include anything they said was working.
+
+- Ask a classmate what they heard. They may have caught what you missed.
+
+- Eat, and go home if you can.
+
+- That evening, leave the project alone. Don't redesign, delete files or send your tutor a long email.
+
+- The next day, reread the list. Mark any comment you can't explain in your own words. Those are questions for your tutor, not tasks.
+
+The exact words matter because memory can turn a comment into a verdict. "They hated it" gives you nothing to do. "I can't find the entrance on this plan" does. For next time, our desk crit guide shows how to take notes during a crit.
+
+## Which comments are fixable, and which are taste?
+
+Ask what would settle the comment. If a drawing, a dimension or the brief can settle it, it is fixable. If only a preference can, it is taste, so ask for the reason behind it before you change anything.
+
+How to sort architecture crit feedback
+
+| Type | How to recognise it | What to do
+
+| Drawing problem | They couldn't read it, or two drawings disagree | Correct or redraw it. The design may be fine
+
+| Design problem | A dimension, a route or the brief can test it | Check it first, then change the plan or section
+
+| Argument problem | "Why?" or "What is the idea?" | Write the reason in one sentence, then find or draw the proof
+
+| Taste | "I don't like it", with no reason | Ask why. If a reason appears, move it to another row. If not, park it
+
+| Unclear | You can't restate it | Take it to your tutor as a question
+
+Two rules help with the hard cases. For the rest, compare the comment with what architecture jurors look for.
+
+- Repeated comments move up. If two people stopped at the same drawing, look there first, even if their solutions differ.
+
+- A juror's solution is optional. The problem behind it usually isn't. "Put a courtyard there" may mean "this room is dark". Find the problem, then choose your own answer.
+
+### What if two jurors contradict each other?
+
+Find the question they share, and draw that. "Make it taller" and "it's too tall for the street" are both about height against the neighbours. One street elevation helps you answer both.
+
+## A worked example: six blunt comments turned into a task list
+
+Each harsh comment below becomes one check and one small task. The project and the comments are invented for this guide.
+
+The project is a neighbourhood music school, 24 × 12 m, on two floors, 3.6 m floor to floor. The practice rooms fill a 12 × 4 m strip against the neighbour's wall. Stores and toilets fill an equal strip on the garden side. The next review is a week away.
+
+From crit comments to tasks
+
+| Comment | Type | What the check shows | Task
+
+| "I can't read any of this." | Drawing | At 1:200, each plan is only 120 × 60 mm | Reprint at 1:100. Each plan is 240 × 120 mm, so both fit on one A3 sheet
+
+| "Nobody is getting up that stair." | Design | The straight stair is drawn 3.0 m long. It needs about 6.3 m | Redraw it as two flights, in plan and section
+
+| "Who puts drums next to a bedroom?" | Design | The practice rooms are against the neighbour's wall | Swap the two 12 × 4 m strips
+
+| "It's just a box. What's the idea?" | Argument | Nothing on the wall explains the layout | One sentence and one diagram of loud and quiet rooms
+
+| "Too tall." "Could be taller." | Contradiction | No drawing shows the neighbours | Street elevation at 1:200
+
+| "I'd never use that brick." | Taste | No reason was given | Park it. Ask the tutor if there is a reason behind it
+
+In feet and inches, a similar 80 × 40 ft plan is 5 × 2.5 in at 1/16" = 1'-0" and 10 × 5 in at 1/8" = 1'-0".
+
+### Check the comment with a sum
+
+Test a comment before you obey it. Here is the stair:
+
+- Count the risers. 3.6 m divided into 22 risers is about 164 mm each.
+
+- Work out a straight flight. It has 21 goings (the depth of each step). At 300 mm each, that is 6.3 m. The drawing allows 3.0 m, so the juror was right.
+
+- Fold it. Two flights of 11 risers have 10 goings each, or 3.0 m. Add a 1.2 m landing and the stair is 4.2 m long.
+
+- See if it fits. Two flights, each 1.2 m wide, need at least 2.4 m. The zone between the two strips is 4 m wide. Set the stair against the store wall and 1.6 m is left to walk past. In the middle it would leave only 0.8 m on each side.
+
+These are studio sizes. They sit inside the US Access Board's stair guide, which gives risers of 4 to 7 in and treads of at least 11 in, but check your own country's code. The blunt sentence is now a stair you can draw.
+
+## How do you choose what to change before the next review?
+
+Count the hours you really have, hold back a quarter for things that go wrong, and fill the rest in order. Start with changes to the plan, because they make every later drawing out of date. Then fix drawings that disagree, then missing proof of the idea, then presentation.
+
+What to change in the time left
+
+| Time left | Change | Leave alone
+
+| 1–2 days | Drawings that disagree, scale, labels, the one-sentence idea | The plan. Name the weakness and say how you would fix it
+
+| About a week | One or two plan changes, and every drawing they touch | A new concept
+
+| Three weeks or more | The idea itself, tested as two or three quick options | Final renders, until the plan settles
+
+With only a day or two, follow the 48-hour jury plan.
+
+### The music school's week
+
+Four free evenings of 3 hours make 12 hours. Hold back 3, and 9 are left. These times are invented too, so use your own.
+
+- Idea sentence and diagram, 1.5 hours. It goes first here because it tests whether the room swap is right: "Loud rooms face the garden, and stores shield the neighbour."
+
+- Swap the strips in plan, 2.5 hours.
+
+- Redraw the stair in plan and section, 3 hours.
+
+- Reprint the plans at 1:100, 1 hour. Last, so they show the changes.
+
+That makes 8 hours. The street elevation needs 2 more, which is over the limit, so height becomes the question for the tutor.
+
+Once the changes are drawn, they need a clear board. Lay it out by hand, or use Archi Studio, our tool, which sets your own drawings on an A1 board with a matching 10–15 slide deck, from $6.49. It won't fix the design. It uses AI, so check your school's rules and every drawing.
+
+## What should you say to your tutor afterwards?
+
+Say what you heard, what you plan to change, and the one thing you are unsure about. Write once the list is sorted, usually a day or two after the crit, and ask for a short meeting. Here is a message to adapt for your tutor, professor or instructor:
+
+"Hi [name], thank you for the comments on Thursday. The main points I took away are an unclear idea, the practice rooms against the neighbour's wall, and a stair that doesn't fit. I plan to fix those three, in that order, before the next review. I'm unsure about the height, because two jurors disagreed. Could I have ten minutes to check that I've understood, and that the order is right?"
+
+This gives your tutor a plan to correct, and doesn't argue the crit again. Bring the list and a marked-up plan, and ask which single change matters most. MIT's architecture department encourages students to ask for clarification and specific examples when feedback isn't clear.
+
+## What if the crit was personal, or you're struggling?
+
+A remark about you, not the work, is not a design task. Write down what was said, when, and who was there. Then speak to someone you trust at the school: your tutor, the head of your year or programme, or a student representative. Ask how concerns are raised.
+
+If you aren't sleeping or eating, or the low feeling isn't lifting, contact your school's counselling or student support service, or a doctor. You don't have to wait until it feels serious. If you may need an extension, ask early.
+
+If you need to talk to someone now, call or text 988 in the US or Canada, call Samaritans on 116 123 in the UK or Ireland, or call Lifeline on 13 11 14 in Australia. In immediate danger, call your local emergency number.
+
+## Common mistakes after a bad crit
+
+- Starting again overnight. You lose the parts that worked. Sort the comments first.
+
+- Doing everything every juror said. The project loses its own reason. Fix problems, not preferences.
+
+- Polishing the board when the plan was the problem. Change the plan first.
+
+- Avoiding your tutor. You may spend the week on the wrong task. Send the short message.
+
+Next, choose the first task on your list. Write down the drawing, its scale and the time you will give it, then start with that one.
+
+## Questions students ask
+
+### Does a bad crit mean I will fail?
+
+Not by itself. Schools differ: some mark the review, and others use it only for feedback. Check your brief or handbook, and ask your tutor where the project stands.
+
+### Should I start my project again after a bad crit?
+
+Rarely, and not the same night. First test whether the idea fails or only the drawings do. Restart only if your tutor agrees and you have weeks left, not days.
+
+### How long should I wait before working on my project again?
+
+Write the notes the same day, and sleep before you design. If the next review is only a day or two away, start the next morning with drawing corrections, which need fewer decisions.
+
+### What if it was my final jury and there is no next review?
+
+Sort the comments anyway. Fix the one or two drawings you would put in a portfolio, and carry one lesson into the next project.
+
+
+---
+
 Source: https://archistudioai.com/guides/how-to-render-a-floor-plan-in-photoshop/
-Updated: 2026-12-23
+Updated: 2026-12-27
 
 # How to render a floor plan in Photoshop: scale, poché, textures and shadows
 
 To render a floor plan in Photoshop, export the linework from CAD as a PDF at its final scale, place it at 100% on a 300 ppi canvas, and build up colour beneath it: solid poché for the cut walls first, then floor textures, shadows and furniture. Size every texture from the plan's scale (at 1:100 and 300 ppi, one metre is 118 pixels) and keep it paler than the walls.
 
-By Archi Studio · How we make our guides · Updated 23 December 2026
+By Archi Studio · How we make our guides · Updated 27 December 2026 · first published 23 December 2026
 
 ## What size and DPI should the Photoshop file be?
 
-Make the canvas the size the plan will occupy on the board, at 300 ppi, rather than a full A1 sheet. An A3 canvas (420 × 297 mm, 4961 × 3508 pixels) holds a building up to about 38 m long at 1:100, and you can test it on an ordinary A3 printer. Choose the scale first; architectural scales explained shows how to fit one to the space you have.
+Make the canvas the size the plan will occupy on the board, at 300 ppi, rather than a full A1 sheet. An A3 canvas (420 × 297 mm, 4961 × 3508 pixels) holds a building up to about 38 m long at 1:100, and you can test it on an ordinary A3 printer. Choose the scale first (our fit checker does the sum); architectural scales explained shows how to fit one to the space you have.
 
 The scale then decides the detail:
 
@@ -3900,7 +4481,7 @@ How much texture to show at each scale
 
 | 1:200 | 59 px | 0.75 mm | Flat tones, poché, trees
 
-My rule of thumb: if the joints in a material fall less than 1 mm apart on paper, use a flat tone.
+A rule of thumb: if the joints in a material fall less than 1 mm apart on paper, use a flat tone.
 
 ## Step 1: Export and place the linework at scale
 
@@ -4254,13 +4835,13 @@ Yes. A 2D CAD section or a flat, straight scan of a hand drawing is enough, beca
 ---
 
 Source: https://archistudioai.com/guides/how-to-write-an-architecture-project-statement/
-Updated: 2026-11-24
+Updated: 2026-12-27
 
 # How to write an architecture project statement (with examples)
 
 An architecture project statement is a short text, usually 100 to 200 words, that tells a stranger what your project is and why it takes the form it does. It should say four things in order: the problem or condition the project answers, the site and programme in one line, the idea, and two or three moves in the building that carry that idea out. Write it in plain, present-tense sentences, cut anything the drawings can't back up, then shorten it for where it will be read: a jury board, a portfolio page or a competition entry.
 
-By Archi Studio · How we make our guides · Updated 24 November 2026
+By Archi Studio · How we make our guides · Updated 27 December 2026 · first published 24 November 2026
 
 ## What a project statement is for
 
@@ -4287,6 +4868,22 @@ If you are stuck, fill in five sentences:
 - Sentences 4 and 5, the moves (40 to 80 words together): the plan, section or material decisions that follow from the idea.
 
 That gives roughly 100 to 180 words. Once it reads well you can change the order, for example to open with the idea, but never drop one of the four parts.
+
+### Word limits schools and competitions really set
+
+These are published examples we opened in December 2026. Yours may differ, so check your own brief.
+
+Published word limits for project texts
+
+| Who asks | For what | Limit
+
+| ACSA steel competition 2026 | Design essay, plus a separate summary of the spaces | 300 words each
+
+| ACSA Design for Aging 2026 | Design essay, plus a separate summary of the spaces | 300 words each
+
+| University of British Columbia, M.Arch 2023–24 | Thesis statement shown with the final project | 50 words
+
+Fifty words is about two sentences. So write the long version first, then practise cutting it to the idea and one move.
 
 ## Tone and voice
 
@@ -4337,7 +4934,7 @@ The reader didn't set the brief and won't hear you talk. Each project's opening 
 
 ### For a competition
 
-Follow the word limit exactly and answer the question the competition asks, in its own words where you can. If it is anonymous, as many are, leave out your name, your school and anything else that identifies you. Panels read many entries, so put the idea first. The made-up example above, cut to 50 words for an imaginary competition on shared space in housing:
+Follow the word limit exactly and answer the question the competition asks, in its own words where you can. If it is anonymous, as many are, leave out your name, your school and anything else that identifies you. The two ACSA competitions above also say the drawings must explain the project by themselves, without leaning on the essay. Panels read many entries, so put the idea first. The made-up example above, cut to 50 words for an imaginary competition on shared space in housing:
 
 Most of the time in a launderette is spent waiting, so this one is designed around the wait. On the empty corner of a 1970s estate, the machines line the back wall and the rest is a public room facing the street, under a canopy shared with the bus stop.
 
@@ -4452,7 +5049,7 @@ Check yourself: stand three metres from a print of your board and ask a friend w
 
 The conversation is often longer than the talk. In a survey of students and tutors in England, most described five to ten minutes of presenting and about twenty of discussion. Jurors probe weak points on purpose, not to embarrass you but to see how you think. A student who says "you're right, the north rooms will be dark; I'd test a light well here" shows more than one who defends everything. Many students do the reverse: research at five European schools found them working to hide the flaws they already knew about.
 
-Check yourself: write down the five questions you'd most hate to be asked and answer each one aloud in two sentences. Ask a classmate to play a tough juror for ten minutes, using these common jury questions and sample answers.
+Check yourself: write down the five questions you'd most hate to be asked and answer each one aloud in two sentences. Ask a classmate to play a tough juror for ten minutes, using these common jury questions and sample answers. If the real jury goes badly, see how to turn blunt comments into a task list.
 
 ## Print the checklist
 
