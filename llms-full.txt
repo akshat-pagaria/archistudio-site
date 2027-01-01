@@ -575,13 +575,47 @@ A sketch explores; it can be loose and show many things at once. A concept diagr
 ---
 
 Source: https://archistudioai.com/guides/architecture-jury-preparation-48-hours/
-Updated: 2026-12-18
+Updated: 2027-01-02
 
 # How to prepare for an architecture jury in 48 hours, without an all-nighter
 
 To prepare for an architecture jury in 48 hours, freeze the design at hour zero, then spend the time on drawings, layout, printing and rehearsal, in that order, with a hard stop each night. Day one finishes the drawings, lays out the board and ends with an A3 check print; day two fixes it, plots early, rehearses and packs, so you arrive having slept. The all-nighter mostly produces tired talks about half-finished boards; here is the plan, hour by hour.
 
-By Archi Studio · How we make our guides · Updated 18 December 2026 · first published 5 November 2026
+By Archi Studio · How we make our guides · Updated 2 January 2027 · first published 5 November 2026
+
+## The 48 hours on a clock
+
+Here is the whole plan for a jury on Thursday at 9:00. Shift every time by the same amount if yours is at another hour.
+
+48 hours before a jury at 9:00 on Thursday
+
+| When | Hours | What you do | What you have at the end
+
+| Tue 9:00–11:00 | 2 | Freeze the design. Required, done and gap lists. One sentence. Board as boxes | A list of what to make, in order
+
+| Tue 11:00–15:00 | 4 | Drawings to final standard, lunch included | Hero image, plans and sections ready
+
+| Tue 15:00–20:00 | 5 | Lay out every board, roughly | A complete first draft
+
+| Tue 20:00–21:00 | 1 | Print at A3, pin up, mark the fixes | A fix list on paper
+
+| Tue 23:00–Wed 7:00 | 8 | Sleep | -
+
+| Wed 8:00–12:00 | 4 | Fixes, captions, numbers, the deck | Final boards and slides
+
+| Wed 12:00–14:00 | 2 | Export, check the PDF, send to print | Files at the print shop
+
+| Wed 14:00–16:00 | 2 | Collect and check the plots. Reprint if needed | Boards in your hands
+
+| Wed 16:00–18:00 | 2 | Rehearse twice with a timer. Five hard questions | A talk that fits the time
+
+| Wed 18:00–19:00 | 1 | Pack | A bag by the door
+
+| Wed 22:30–Thu 6:30 | 8 | Sleep | -
+
+| Thu 8:00 | - | Arrive and pin up | Boards on the wall an hour early
+
+That is 23 hours of work, 16 hours of sleep and 9 hours to eat, rest and get there. If 23 hours is not enough to finish, the answer is to cut drawings (see the last section), not sleep.
 
 ## Hour zero: freeze the design
 
@@ -653,7 +687,7 @@ Pack everything the night before:
 - A small card with your opening sentence and the order of your talk.
 - Water, and something to eat.
 
-Then sleep. You'll think and answer questions far better rested, and you have nothing left to do.
+Then sleep. You have nothing left to do, and the numbers are on your side. Adults need 7 or more hours a night, according to the US Centers for Disease Control and Prevention. Its training for nurses on long hours puts the cost of skipping it plainly: being awake for 17 hours is similar to a blood alcohol level of 0.05%, and being awake for 24 hours is similar to 0.10% (NIOSH, a part of the CDC). A jury at 9:00 after an all-nighter means presenting at hour 24 or later.
 
 ## The morning of the jury
 
@@ -672,6 +706,10 @@ Yes, if you present it clearly and say what is unresolved and how you would deve
 ### How early should I print my boards before a jury?
 
 Aim to send them to print by early afternoon the day before, so there is time to check the plots and reprint anything that comes out wrong.
+
+### Is an all-nighter before a jury worth it?
+
+Rarely. The US health agency NIOSH says being awake for 24 hours is similar to a blood alcohol level of 0.10%, and the jury judges how you explain the project as well as the boards. Cut a drawing instead: a clear board with fewer drawings is the better trade.
 
 ### How do I avoid an all-nighter before a jury?
 
