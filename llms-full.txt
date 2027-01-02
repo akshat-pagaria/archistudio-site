@@ -74,7 +74,7 @@ Fails when the section is short or simple. Stretching a modest section across 80
 
 The sheet is divided into equal boxes, and each holds one diagram, photograph or study at the same size.
 
-Works when the work is analytical: site analysis, a precedent study, material tests, or a series of design options you want the jury to compare side by side. Equal sizes say "compare these".
+Works when the work is analytical: site analysis, a precedent study, material tests, or a series of design options you want the jury to compare side by side. Equal sizes say "compare these". For a single building studied in depth, use a case study sheet layout instead.
 
 Fails when you use it for a finished design. Without a hero, the jury can't tell what matters most. If you need one board of analysis in a set, pair it with a board that has a clear hero.
 
@@ -434,6 +434,186 @@ It means one unit on the drawing equals 100 of the same units in reality, so 1 c
 ### How do I print a drawing to scale?
 
 Set the scale in your software's plot or sheet layout, export a PDF at the real sheet size, and print at 100% or "actual size", never "fit to page". Then measure the printed scale bar with a ruler.
+
+
+---
+
+Source: https://archistudioai.com/guides/architecture-case-study-sheet-layout/
+Updated: 2027-01-02
+
+# Architecture case study sheet composition: a worked A1 layout
+
+A clear architecture case study sheet composition puts the building's facts and your question at the top left, the plan and section large and at one scale, and two or three diagrams beside them. The last column says what you will take into your own project. Below is an A1 example with the position, scale and size of every box.
+
+By Archi Studio · How we make our guides · Updated 2 January 2027
+
+## What goes on a case study sheet, and what to leave out
+
+A drawing earns its place if it helps answer your question about the building. The same test works for a precedent study sheet, which in many studios is the same thing.
+
+What to include on a case study sheet
+
+| Part | Include it when | Scale or size | Leave it out when
+
+| Facts: name, architect, place, year, use | Always | One small box | Never, but cut the architect's biography
+
+| Your question | Always | One sentence | Never
+
+| Site plan | The site shaped the building | Much smaller scale than the plan | The question is only about the inside
+
+| Plan, redrawn | Always | The largest drawing | Your brief excludes it
+
+| Section, redrawn | Nearly always | Same scale as the plan | The brief asks for plans only
+
+| Two or three diagrams | Each answers part of the question | Equal boxes | One repeats what the plan shows
+
+| One photo or view | The reader needs to recognise the building | Small or medium | You can't credit it or may not use it
+
+| What you will take | Always | A full column | Never
+
+Redraw the plan and section instead of pasting them in. That gives you one line style, one scale and only the lines your question needs. If you are unsure which diagrams to draw, these concept diagram ideas show the main types.
+
+## What order should the sheet read in?
+
+Go from the whole building to the idea behind it, because each step needs the one before. A structure diagram means little to someone who hasn't seen the plan.
+
+- Recognise: the name, the facts and one view.
+
+- Ask: your question, in one sentence.
+
+- See the whole: site plan, plan, section.
+
+- See why it works: the diagrams.
+
+- Take something away: the last column.
+
+A first-year building analysis brief from Carnegie Mellon (spring 2012) asks for a similar path on its first sheet: top left to bottom right, overview to detail, found images to abstract diagrams. It also tells students to avoid all words except a small ID, which would rule out the written column used here. Your own brief always comes first.
+
+## A worked example: the Farnsworth House on one A1 sheet
+
+This layout was worked out on paper for this guide; it is not a student's sheet. The building is real: Mies van der Rohe's Farnsworth House in Plano, Illinois, completed in 1951. The question is: how does a small house keep its whole edge open?
+
+### The building's size picks the scale
+
+Start with the overall size. Architectural Forum, October 1951 gives the house as 77'-3" × 28'-8" (23.55 × 8.74 m) and its lower terrace as 55'-3" × 22'-8" (16.84 × 6.91 m). The terrace sits in front of the house and slides about one 22 ft bay to the side. Together they measure about 30.3 × 15.9 m, without the lower steps. That total is our calculation from the published plan, not a published figure.
+
+House and terrace at three scales, on an A1 grid of 24 boxes
+
+| Scale | Size on paper | Grid boxes needed
+
+| 1:50 | about 605 × 317 mm | 5 × 3 = 15 of 24
+
+| 1:100 | about 303 × 159 mm | 3 × 2 = 6 of 24
+
+| 1:200 | about 151 × 79 mm | 2 × 1 = 2 of 24
+
+At 1:50 the plan alone takes more than half the sheet and leaves too little room for analysis. So the plan and section are at 1:100 and the diagrams at 1:200. For your own building, check which scale fits your sheet before you draw.
+
+### Where everything goes
+
+The sheet is landscape A1 (841 × 594 mm) with 25 mm margins, six columns, four rows and 10 mm gutters, so one box is 123.5 × 128.5 mm. Our guide on how to lay out an A1 board explains how to set up a grid like this.
+
+The case study sheet, box by box (positions are each box's top-left corner)
+
+| Box | Columns × rows | From left, from top (mm) | Width × height (mm)
+
+| 1. Name, facts, sources | 2 × 1 | 25, 25 | 257 × 128.5
+
+| 2. The question | 1 × 1 | 292, 25 | 123.5 × 128.5
+
+| 3. Site plan, 1:2000 | 1 × 1 | 425.5, 25 | 123.5 × 128.5
+
+| 4. One view, drawn or credited | 2 × 1 | 559, 25 | 257 × 128.5
+
+| 5. Plan, 1:100 | 3 × 2 | 25, 163.5 | 390.5 × 267
+
+| 6. Long section, 1:100 | 3 × 1 | 25, 440.5 | 390.5 × 128.5
+
+| 7. Three diagrams, 1:200 | 2 × 1 each | 425.5 across; 163.5, 302 and 440.5 down | 257 × 128.5 each
+
+| 8. What you will take, three boxes | 1 × 1 each | 692.5 across; 163.5, 302 and 440.5 down | 123.5 × 128.5 each
+
+### Why it is arranged like this
+
+- The section sits directly under the plan. Draw it looking north, so west stays on the left in both. At one scale, each column then lines up from plan to section.
+
+- Each diagram has its lesson beside it. Structure, service core and raised floor run down the sheet, and box 8 answers each one on the same row.
+
+- Size shows importance. The plan gets six boxes of 24. The last column gets three, more than the title.
+
+To compare several buildings instead, use a grid of equals and give each one the same boxes and the same scale.
+
+### The same sheet at A3 or 24 × 36 in
+
+Printed at A3, the sheet is half size: 1:100 becomes 1:200 and 1:200 becomes 1:400, so change the written scales. On 24 × 36 in, draw the plan at 1/8" = 1'-0", which makes the house and terrace about 12.4 × 6.5 in. Work out new box sizes; don't stretch the A1 layout.
+
+## End on what you will take into your own project
+
+Write each lesson as one sentence that joins the evidence to a decision: Because [what the drawing shows], my project will [move], but change [what differs]. Here is the last column for an invented project, a small reading pavilion beside a river. The building facts come from the house's National Historic Landmark nomination.
+
+From drawing to decision, for an invented reading pavilion
+
+| The drawing shows | Take | Change
+
+| Structure: eight columns stand outside the glass, so the room has none | Columns on the outside edge of the reading room | The spacing, to suit the pavilion's roof and material
+
+| Core: kitchen, bathrooms and services sit in one island, away from the glass | Toilets and storage in one block, clear of the windows | Its position, so staff can see the door
+
+| Raised floor: 5 ft 3 in above the floodplain, yet a 1996 flood damaged the interior | A floor lifted above the water | The height, set from flood data for the site, and step-free access
+
+Take a relationship you can draw, not a look. "Use glass and steel" is a style. "Put the structure outside so the room stays clear" can be tested in a plan. In each box, add a small sketch of your own plan or section, in the same line style as the diagram beside it.
+
+## How to make the sheet, step by step
+
+- Read the brief for sheet size, required drawings and word limits.
+
+- Write the question, and a first guess at the three things you will take.
+
+- Find the building's overall size and note the source beside each figure.
+
+- Work out the plan's size on paper at two or three scales, and choose one.
+
+- Draw the empty boxes, last column included, before you redraw anything.
+
+- Redraw the plan, then the section from it, then the diagrams over the plan.
+
+- Rewrite the last column from what the drawings actually showed.
+
+- Add scale bars, a north arrow and credits.
+
+Sources can disagree, which is why step 3 matters. The 1951 article says the house is held about 4 ft above the ground; the nomination says 5 ft 3 in. Use one source for each figure and name it, or mark the figure "approx."
+
+If your drawings are ready and only the layout is left, Archi Studio, our tool, sets them on an editable A1 board, from $6.49. Upload your own redrawn plan and section, check every label and scale bar, and check your school's rules on AI.
+
+## Common mistakes to check before you print
+
+- The biggest thing is someone else's photo. Shrink it and give the space to your redrawn plan.
+
+- A diagram has no conclusion beside it. Write one, or remove the diagram.
+
+- The sheet describes but never answers the question. Rewrite the last column first.
+
+- A drawing or photo has no credit. Put the source under it, including the drawings you redrew from.
+
+Next, write your question in one sentence and find your building's overall length and width. Those two things settle the scale and the largest box.
+
+## Questions students ask
+
+### What should an architecture case study sheet include?
+
+Include the building's basic facts, one question, a redrawn plan and section at the same scale, and two or three diagrams that answer the question. Finish with what you will take into your own project, and credit every source.
+
+### What scale should case study drawings be?
+
+Use the largest common scale that still leaves room for the diagrams. A house about 30 m long with its terrace fits well at 1:100 on A1, while a larger building may need 1:200 or smaller. If your brief sets a scale, use that one.
+
+### How many case studies should go on one sheet?
+
+Put one building on a sheet if people need to read its plan in detail. If the aim is to compare several, give each one the same boxes, the same drawings and the same scale, so the differences come from the buildings and not from the layout.
+
+### Is a case study the same as a precedent study?
+
+In many studio briefs, yes: both mean studying an existing building to learn something for your own design. In a technology or construction course, a case study can mean a fuller set of technical drawings. Read the brief to see which one is being asked for.
 
 
 ---
@@ -811,7 +991,7 @@ Suits research-led and thesis projects, retrofits, and any project born from a s
 
 ## 10. A precedent at the same scale
 
-Put one precedent beside your project, drawn at the same scale and in the same style: two plans side by side, or two sections. Say in one sentence what you took and what you did differently. This shows that you read architecture, and it answers the question "have you looked at…?" before it is asked.
+Put one precedent beside your project, drawn at the same scale and in the same style: two plans side by side, or two sections. Say in one sentence what you took and what you did differently. This shows that you read architecture, and it answers the question "have you looked at…?" before it is asked. If the precedent needs a sheet of its own, here is how to lay out a case study sheet.
 
 Choose one precedent, not a collage. If you are looking for one, the Salk Institute, the Kimbell Art Museum and Therme Vals are studied often for good reason, and the library of great buildings has many more with free photos and drawings to follow.
 

@@ -174,7 +174,7 @@
   {
    "query": "architecture case study sheet composition",
    "cluster": "juries-thesis",
-   "status": "pending",
+   "status": "done",
    "priority": 3,
    "source": "autocomplete",
    "added": "2026-12-24",
@@ -191,7 +191,9 @@
     "https://guides.library.cmu.edu/architecture/design_composition",
     "https://apps.dtic.mil/sti/tr/pdf/ADA288356.pdf",
     "https://ocw.mit.edu/courses/16-355j-software-engineering-concepts-fall-2005/4b3577da7baf3801621e092a5fa32b92_intro_softarch.pdf"
-   ]
+   ],
+   "slug": "architecture-case-study-sheet-layout",
+   "published": "2027-01-02"
   },
   {
    "query": "architecture internship portfolio",
@@ -1315,7 +1317,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 0,
+   "checked": "2027-01-02",
+   "serp": [
+    "https://illustrarch.com/?p=27037",
+    "https://aws.amazon.com/what-is/architecture-diagramming/?tag=sekin0c-20",
+    "https://aws.amazon.com/what-is/architecture-diagramming/",
+    "https://learn.microsoft.com/en-ca/azure/well-architected/architect-role/design-diagrams",
+    "https://aws.amazon.com/what-is/architecture-diagramming/?tag=rottenwifi00-20",
+    "https://learn.microsoft.com/hr-hr/azure/well-architected/architect-role/design-diagrams",
+    "https://learn.microsoft.com/nb-no/azure/well-architected/architect-role/design-diagrams",
+    "https://lucidchart.com/blog/how-to-draw-architectural-diagrams",
+    "https://www.atlassian.com/work-management/project-management/architecture-diagram",
+    "https://www.ssw.com.au/rules/architecture-diagram"
+   ]
   },
   {
    "query": "urban mapping diagrams for architecture students",
@@ -1323,7 +1339,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 4,
+   "checked": "2027-01-02",
+   "serp": [
+    "https://cris.unibo.it/retrieve/e1dcb339-6de3-7715-e053-1705fe0a6cc9/intero_volume.pdf",
+    "https://www.taylorfrancis.com/chapters/mono/10.4324/9780203819845-7/introduction-eric-jenkins",
+    "https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003190660-29/mapping-urban-spaces-use-physical-digital-augmented-reality-models-tomasz-bradecki",
+    "https://www.acsa-arch.org/proceedings/International Proceedings/ACSA.Intl.2012/ACSA.Intl.2012.21.pdf",
+    "https://ssa.ccny.cuny.edu/wp-content/uploads/2025/08/SSA-CCNY_Salcedo_Alphonse_UD_Graduate-Arch-Studio_F25.pdf",
+    "https://www.ucl.ac.uk/bartlett/planning/sites/bartlett_planning/files/1_analysing_intro_handout.pdf",
+    "https://publications.rwth-aachen.de/record/828734/files/828734.pdf",
+    "https://cris.unibo.it/bitstream/11585/859213/2/intro_capitolo.pdf",
+    "https://ud.hcu-hamburg.de/practice/teaching/courses/notation-maps-and-diagrams-2024-25",
+    "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/f4238f4b-027f-5825-a3b5-7534f1fd2632/content"
+   ]
   },
   {
    "query": "structure diagram architecture",
@@ -1347,7 +1377,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 21,
+   "checked": "2027-01-02",
+   "serp": [
+    "https://www.nobledesktop.com/blog/illustrator-in-architecture",
+    "https://community.adobe.com/t5/illustrator-discussions/illustrator-and-architecture-plans/m-p/2555273",
+    "https://community.adobe.com/t5/illustrator-discussions/illustrator-and-architecture-plans/m-p/2555273/highlight/true",
+    "https://workforce.libretexts.org/Workbench/Tutorials_of_Visual_Graphic_Communication_Programs_for_Interior_Design_2_(Cho)/01%3A_Image_Search__Diagramming__Data_Visualization/1.03%3A_Illustrator_-_Diagram",
+    "https://illustrarch.com/articles/15372-a-guide-to-creating-architecture-diagrams.html",
+    "https://blog.nobledesktop.com/illustrator-in-architecture",
+    "https://www.umass.edu/landscape-planning/media/1800/download",
+    "https://www.coohom.com/article/how-to-make-a-floor-plan-in-adobe-illustrator",
+    "https://design.tutsplus.com/tutorials/video-tip-how-to-create-a-blueprint-illustration--vector-5252",
+    "https://design.tutsplus.com/tutorials/quick-tip-how-to-create-a-blueprint-illustration--vector-5252"
+   ]
   },
   {
    "query": "conceptual model ideas architecture",
@@ -1355,7 +1399,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 19,
+   "checked": "2027-01-02",
+   "serp": [
+    "https://en.wikipedia.org/wiki/Conceptual_architecture",
+    "https://ebsco.com/research-starters/social-sciences-and-humanities/conceptual-model",
+    "https://www.wikipedia.org/wiki/Semantic_model",
+    "https://en.wikiquote.org/wiki/Conceptual_structure",
+    "https://en.wikiquote.org/wiki/Conceptual_model",
+    "https://en.wikiquote.org/wiki/Conceptual_construction",
+    "https://cacm.acm.org/?p=3810",
+    "https://docwiki.embarcadero.com/ERStudioBA/200/en/Using_Conceptual_Modeling_Notations",
+    "https://www.nist.gov/node/1277971",
+    "https://arxiv.org/pdf/1909.06809"
+   ]
   },
   {
    "query": "how to make model trees and people for architecture models",
@@ -1363,7 +1421,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 19,
+   "checked": "2027-01-02",
+   "serp": [
+    "https://www.making.unsw.edu.au/learn/trees-for-model-making/",
+    "https://nobledesktop.com/learn/sketchup/enhancing-your-sketchup-model-with-entourage-adding-plants-trees-and-people",
+    "https://forums.cgarchitect.com/topic/19249-architectural-model-supplies-help",
+    "https://issuu.com/tdgarden/docs/google_sketch_up_for_site_design/s/14661305",
+    "https://www.meshy.ai/tutorials/how-to-create-architectural-models",
+    "https://architizer.com/blog/practice/tools/free-3d-trees/amp/",
+    "https://architizer.com/blog/?p=16647",
+    "https://architizer.com/blog/practice/tools/free-3d-trees",
+    "https://help.autodesk.com/cloudhelp/2016/ENU/InfraWorks-UserHelp/files/GUID-5F48562C-9BB6-4042-8DD3-FE6680E3B012.htm",
+    "https://www.masterclass.com/articles/how-to-make-an-architectural-model"
+   ]
   },
   {
    "query": "laser cutting files for architecture models",
@@ -1371,7 +1443,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 16,
+   "checked": "2027-01-02",
+   "serp": [
+    "https://contra.com/s/vRq2RFEA-laser-cut-ready-files-for-architecture-models-fast-delivery",
+    "https://www.fiverr.com/azsecond/prepare-your-architectural-3d-model-for-laser-cutting",
+    "https://www.kennesaw.edu/cacm/docs/laser-cutter-policy-file_setup-guide.pdf",
+    "https://www.troteclaser.com/en-gb/laser-applications/architectural-model-making",
+    "https://websites.umass.edu/fablab/files/2022/01/Common-Laser-Cutter-Workflows.pdf",
+    "https://www.troteclaser.com/en-gb/applications/model-making",
+    "https://www.troteclaser.com/en/applications/model-making/",
+    "https://archfab.princeton.edu/machine-information/laser-cutters",
+    "https://troteclaser.com/en-us/applications/model-making",
+    "https://architecture.barnard.edu/sites/default/files/inline-files/Instructions%20for%20Preparing%20Your%20Files_Rev.pdf"
+   ]
   },
   {
    "query": "common architecture jury questions and how to answer them",
@@ -1389,7 +1475,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 12,
+   "checked": "2027-01-02",
+   "serp": [
+    "https://www.studiomatrx.org/students/architecture-thesis/deliverables-and-the-jury",
+    "https://archeyes.com/tips-on-how-to-successfully-defend-an-architecture-thesis/",
+    "https://archeyes.com/?p=50328",
+    "https://www.re-thinkingthefuture.com/?p=313527",
+    "https://novatr.com/blog/architecture-thesis-review",
+    "https://archinect.com/news/article/150307535/archinect-s-tips-for-students-preparing-for-thesis-reviews-and-studio-critiques",
+    "https://citytech.event.cuny.edu/events/wyll48Vli8t7oa1Duvd0/E4TdDduMRlugrGqCy1tJ",
+    "https://facultycommons.citytech.cuny.edu/event/architecture-final-thesis-jury",
+    "https://blog.novatr.com/blog/architecture-thesis-review",
+    "https://arch.umd.edu/news-events/class-2017-master-architecture-theses-slideshow"
+   ]
   },
   {
    "query": "architecture thesis report format",
@@ -1406,15 +1506,44 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 33,
+   "checked": "2027-01-02",
+   "serp": [
+    "https://www.scribd.com/presentation/368432127/How-to-Write-Synopsis-1",
+    "https://arch.be.uw.edu/wp-content/uploads/sites/5/2016/04/Preparing-a-Thesis-Statement.pdf",
+    "https://www.archdaily.com/1044203/how-to-write-an-architecture-thesis",
+    "https://es.scribd.com/document/102021746/Architecture-Thesis",
+    "https://architecture-student.com/tag/architecture-final-year",
+    "https://depts.washington.edu/uwarch/IndependentThesisPolicy.pdf",
+    "https://www.taylorfrancis.com/books/9781315670157/chapters/10.4324/9781315670157-9",
+    "https://www.andrew.cmu.edu/course/48-509/unlocked/studios/139Project.pdf",
+    "https://www.slideshare.net/slideshow/how-to-write-architectural-thesis/35149498",
+    "https://www.scribd.com/document/551739938/How-to-Write-a-Synopsis"
+   ]
   },
   {
    "query": "architecture midterm review what to show",
    "cluster": "juries-thesis",
-   "status": "pending",
+   "status": "skipped",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 4,
+   "checked": "2027-01-02",
+   "serp": [
+    "https://people.cs.umass.edu/~brun/class/2013Fall/CS521.621/lectures/20131113ReviewAndArchitecture.pdf",
+    "https://people.cs.umass.edu/~brun/class/2014Fall/CS521.621/lectures/20141105ReviewAndArchitecture.pdf",
+    "https://greg4cr.github.io/courses/fall18csce742/Lectures/Fall18-Lecture12MidtermReview.pdf",
+    "https://openlab.citytech.cuny.edu/design-foundation-i-fall15/files/2011/06/Mid-review-presentation-requirements.pdf",
+    "https://cs.uwaterloo.ca/~a78khan/cs446/additional-material/scribe/21-midterm/prep.pdf",
+    "https://cmu-swdesign.github.io/slides/Recitation-6-Exam-Prep.pdf",
+    "https://people.computing.clemson.edu/~johnmc/courses/cpsc875/exam12019Key.pdf",
+    "https://neilernst.quarto.pub/uvic-software-engineering-350/lectures/summary.html",
+    "https://sites.pitt.edu/~weigao/ece1175/fall2021/midterm_review.pdf",
+    "https://people.computing.clemson.edu/~johnmc/courses/cpsc875/resources/exam08Key.htm"
+   ],
+   "note": "planner: The desk crit and pin-up guide already covers what to put out and say for unfinished work, so one extra section on midterms would answer it."
   },
   {
    "query": "how to present at a desk crit or pin-up",
@@ -1446,7 +1575,21 @@
    "status": "pending",
    "priority": 2,
    "source": "seed",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "competition": 13,
+   "checked": "2027-01-02",
+   "serp": [
+    "https://www.novatr.com/blog/getting-with-the-times-5-tips-on-acing-your-virtual-design-jury-in-2021",
+    "https://archinect.com/news/article/150191551/3-virtual-presentation-tips-for-architecture-students",
+    "https://learnarchitecture.net/articles/32828-architecture-jury-presentation-tip.html",
+    "https://www.scribd.com/document/448206881/Design-Jury-Guide",
+    "https://www.spreaker.com/user/successfularchistudent/presenting-your-architecture-project-a-g",
+    "https://learnarchitecture.net/?p=32828",
+    "https://archinect.com/news/article/150307535/archinect-s-tips-for-students-preparing-for-thesis-reviews-and-studio-critiques",
+    "https://www.skillshare.com/en/classes/architectural-and-design-presentations-for-beginners/1666918969",
+    "https://archeyes.com/how-to-present-an-architecture-project/",
+    "https://archinect.com:443/feed/1/news/tag/1450952/archinect-s-guide-to-presentations"
+   ]
   },
   {
    "query": "architecture thesis research methodology",
@@ -2583,6 +2726,206 @@
    "priority": 1,
    "source": "autocomplete",
    "added": "2026-12-31"
+  },
+  {
+   "query": "architecture internship portfolio examples",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "architecture internship portfolio cover page",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "architecture internship portfolio ideas",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "architecture internship portfolio behance",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "architecture intern portfolio examples",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "part 1 architecture portfolio examples",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "how long should an architecture portfolio be",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "what is an architecture portfolio",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "masters architecture portfolio examples",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "graduate architecture portfolio",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "graduate architecture portfolio examples",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "school architecture portfolio",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "masters application architecture portfolio",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "kth master architecture portfolio",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "polimi masters architecture portfolio",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "what should an architecture portfolio include",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "size for architecture portfolio",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "architecture resume format",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "architecture resume for fresher",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "architecture resume skills",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "architecture resume design",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "architecture cover letter examples",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "architecture cover letter format",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "architecture cover letter tips",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
+  },
+  {
+   "query": "architecture cover letter layout",
+   "cluster": "signals",
+   "status": "pending",
+   "priority": 1,
+   "source": "autocomplete",
+   "added": "2027-01-02"
   }
  ],
  "refreshed": {}
