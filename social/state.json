@@ -221,6 +221,23 @@
     }
    },
    "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/53012081127"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "value",
+   "topic_key": "guide:how-to-choose-an-architecture-thesis-topic",
+   "title": "Thesis topic: from loose theme to a project you can draw",
+   "hook": "“A museum” is *not a thesis topic* yet.",
+   "slides": 9,
+   "platforms": {
+    "x": {
+     "made": "browser",
+     "images": 4,
+     "ai_images": false,
+     "run_id": "53178585519"
+    }
+   },
+   "run": "https://github.com/akshat-pagaria/archistudio-site/actions/runs/53178585519"
   }
  ]
 }

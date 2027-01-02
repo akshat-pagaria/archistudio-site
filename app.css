@@ -1166,6 +1166,23 @@ body[data-screen="upload"] .btn.primary::after, body[data-screen="q"] .btn.prima
   .tabs:has(> :nth-child(4)) .tab:nth-child(n+3) { border-top: var(--hair); }
   .lnav:has(.tabs > :nth-child(4)) { position: static; }
 }
+/* phones: logo, the page's button and Share stay on one row, also with the longest button ("Make a portfolio") at 360 px.
+   (Share used to drop to a row of its own on guide pages once the fonts arrived, pushing the page down.) */
+@media (max-width: 480px) {
+  .lnav .logo { margin-right: 8px; }
+  .lnav .btn.small { padding: 0 12px; }
+  .lnav .fga-share { margin-left: 6px; width: 40px; min-width: 40px; min-height: 40px; }
+}
+@media (max-width: 400px) {
+  .lnav .logo { font-size: 16.5px; gap: 7px; }
+  .lnav .btn.small { padding: 0 10px; font-size: 14px; }
+}
+@media (max-width: 370px) {
+  .lnav .logo { font-size: 16px; gap: 6px; margin-right: 4px; }
+  .lnav .btn.small { padding: 0 8px; }
+  .lnav .fga-share { margin-left: 4px; }
+}
+@media (max-width: 359px) { .lnav .fga-share { display: none; } }   /* phones narrower than 360 px: no room for three things */
 /* working: only the form, the logo and one way out */
 .at-work .tabs, .at-work .llinks, .at-work [data-nav="start"], .at-work .fga-share, .at-work .lfoot, .at-work main > section:not(#make) { display: none !important; }
 .at-work .nav-exit { display: inline-flex; }

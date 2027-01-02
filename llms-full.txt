@@ -74,7 +74,7 @@ Fails when the section is short or simple. Stretching a modest section across 80
 
 The sheet is divided into equal boxes, and each holds one diagram, photograph or study at the same size.
 
-Works when the work is analytical: site analysis, a precedent study, material tests, or a series of design options you want the jury to compare side by side. Equal sizes say "compare these".
+Works when the work is analytical: site analysis, a precedent study, material tests, or a series of design options you want the jury to compare side by side. Equal sizes say "compare these". For a single building studied in depth, use a case study sheet layout instead.
 
 Fails when you use it for a finished design. Without a hero, the jury can't tell what matters most. If you need one board of analysis in a set, pair it with a board that has a clear hero.
 
@@ -438,6 +438,186 @@ Set the scale in your software's plot or sheet layout, export a PDF at the real 
 
 ---
 
+Source: https://archistudioai.com/guides/architecture-case-study-sheet-layout/
+Updated: 2027-01-02
+
+# Architecture case study sheet composition: a worked A1 layout
+
+A clear architecture case study sheet composition puts the building's facts and your question at the top left, the plan and section large and at one scale, and two or three diagrams beside them. The last column says what you will take into your own project. Below is an A1 example with the position, scale and size of every box.
+
+By Archi Studio · How we make our guides · Updated 2 January 2027
+
+## What goes on a case study sheet, and what to leave out
+
+A drawing earns its place if it helps answer your question about the building. The same test works for a precedent study sheet, which in many studios is the same thing.
+
+What to include on a case study sheet
+
+| Part | Include it when | Scale or size | Leave it out when
+
+| Facts: name, architect, place, year, use | Always | One small box | Never, but cut the architect's biography
+
+| Your question | Always | One sentence | Never
+
+| Site plan | The site shaped the building | Much smaller scale than the plan | The question is only about the inside
+
+| Plan, redrawn | Always | The largest drawing | Your brief excludes it
+
+| Section, redrawn | Nearly always | Same scale as the plan | The brief asks for plans only
+
+| Two or three diagrams | Each answers part of the question | Equal boxes | One repeats what the plan shows
+
+| One photo or view | The reader needs to recognise the building | Small or medium | You can't credit it or may not use it
+
+| What you will take | Always | A full column | Never
+
+Redraw the plan and section instead of pasting them in. That gives you one line style, one scale and only the lines your question needs. If you are unsure which diagrams to draw, these concept diagram ideas show the main types.
+
+## What order should the sheet read in?
+
+Go from the whole building to the idea behind it, because each step needs the one before. A structure diagram means little to someone who hasn't seen the plan.
+
+- Recognise: the name, the facts and one view.
+
+- Ask: your question, in one sentence.
+
+- See the whole: site plan, plan, section.
+
+- See why it works: the diagrams.
+
+- Take something away: the last column.
+
+A first-year building analysis brief from Carnegie Mellon (spring 2012) asks for a similar path on its first sheet: top left to bottom right, overview to detail, found images to abstract diagrams. It also tells students to avoid all words except a small ID, which would rule out the written column used here. Your own brief always comes first.
+
+## A worked example: the Farnsworth House on one A1 sheet
+
+This layout was worked out on paper for this guide; it is not a student's sheet. The building is real: Mies van der Rohe's Farnsworth House in Plano, Illinois, completed in 1951. The question is: how does a small house keep its whole edge open?
+
+### The building's size picks the scale
+
+Start with the overall size. Architectural Forum, October 1951 gives the house as 77'-3" × 28'-8" (23.55 × 8.74 m) and its lower terrace as 55'-3" × 22'-8" (16.84 × 6.91 m). The terrace sits in front of the house and slides about one 22 ft bay to the side. Together they measure about 30.3 × 15.9 m, without the lower steps. That total is our calculation from the published plan, not a published figure.
+
+House and terrace at three scales, on an A1 grid of 24 boxes
+
+| Scale | Size on paper | Grid boxes needed
+
+| 1:50 | about 605 × 317 mm | 5 × 3 = 15 of 24
+
+| 1:100 | about 303 × 159 mm | 3 × 2 = 6 of 24
+
+| 1:200 | about 151 × 79 mm | 2 × 1 = 2 of 24
+
+At 1:50 the plan alone takes more than half the sheet and leaves too little room for analysis. So the plan and section are at 1:100 and the diagrams at 1:200. For your own building, check which scale fits your sheet before you draw.
+
+### Where everything goes
+
+The sheet is landscape A1 (841 × 594 mm) with 25 mm margins, six columns, four rows and 10 mm gutters, so one box is 123.5 × 128.5 mm. Our guide on how to lay out an A1 board explains how to set up a grid like this.
+
+The case study sheet, box by box (positions are each box's top-left corner)
+
+| Box | Columns × rows | From left, from top (mm) | Width × height (mm)
+
+| 1. Name, facts, sources | 2 × 1 | 25, 25 | 257 × 128.5
+
+| 2. The question | 1 × 1 | 292, 25 | 123.5 × 128.5
+
+| 3. Site plan, 1:2000 | 1 × 1 | 425.5, 25 | 123.5 × 128.5
+
+| 4. One view, drawn or credited | 2 × 1 | 559, 25 | 257 × 128.5
+
+| 5. Plan, 1:100 | 3 × 2 | 25, 163.5 | 390.5 × 267
+
+| 6. Long section, 1:100 | 3 × 1 | 25, 440.5 | 390.5 × 128.5
+
+| 7. Three diagrams, 1:200 | 2 × 1 each | 425.5 across; 163.5, 302 and 440.5 down | 257 × 128.5 each
+
+| 8. What you will take, three boxes | 1 × 1 each | 692.5 across; 163.5, 302 and 440.5 down | 123.5 × 128.5 each
+
+### Why it is arranged like this
+
+- The section sits directly under the plan. Draw it looking north, so west stays on the left in both. At one scale, each column then lines up from plan to section.
+
+- Each diagram has its lesson beside it. Structure, service core and raised floor run down the sheet, and box 8 answers each one on the same row.
+
+- Size shows importance. The plan gets six boxes of 24. The last column gets three, more than the title.
+
+To compare several buildings instead, use a grid of equals and give each one the same boxes and the same scale.
+
+### The same sheet at A3 or 24 × 36 in
+
+Printed at A3, the sheet is half size: 1:100 becomes 1:200 and 1:200 becomes 1:400, so change the written scales. On 24 × 36 in, draw the plan at 1/8" = 1'-0", which makes the house and terrace about 12.4 × 6.5 in. Work out new box sizes; don't stretch the A1 layout.
+
+## End on what you will take into your own project
+
+Write each lesson as one sentence that joins the evidence to a decision: Because [what the drawing shows], my project will [move], but change [what differs]. Here is the last column for an invented project, a small reading pavilion beside a river. The building facts come from the house's National Historic Landmark nomination.
+
+From drawing to decision, for an invented reading pavilion
+
+| The drawing shows | Take | Change
+
+| Structure: eight columns stand outside the glass, so the room has none | Columns on the outside edge of the reading room | The spacing, to suit the pavilion's roof and material
+
+| Core: kitchen, bathrooms and services sit in one island, away from the glass | Toilets and storage in one block, clear of the windows | Its position, so staff can see the door
+
+| Raised floor: 5 ft 3 in above the floodplain, yet a 1996 flood damaged the interior | A floor lifted above the water | The height, set from flood data for the site, and step-free access
+
+Take a relationship you can draw, not a look. "Use glass and steel" is a style. "Put the structure outside so the room stays clear" can be tested in a plan. In each box, add a small sketch of your own plan or section, in the same line style as the diagram beside it.
+
+## How to make the sheet, step by step
+
+- Read the brief for sheet size, required drawings and word limits.
+
+- Write the question, and a first guess at the three things you will take.
+
+- Find the building's overall size and note the source beside each figure.
+
+- Work out the plan's size on paper at two or three scales, and choose one.
+
+- Draw the empty boxes, last column included, before you redraw anything.
+
+- Redraw the plan, then the section from it, then the diagrams over the plan.
+
+- Rewrite the last column from what the drawings actually showed.
+
+- Add scale bars, a north arrow and credits.
+
+Sources can disagree, which is why step 3 matters. The 1951 article says the house is held about 4 ft above the ground; the nomination says 5 ft 3 in. Use one source for each figure and name it, or mark the figure "approx."
+
+If your drawings are ready and only the layout is left, Archi Studio, our tool, sets them on an editable A1 board, from $6.49. Upload your own redrawn plan and section, check every label and scale bar, and check your school's rules on AI.
+
+## Common mistakes to check before you print
+
+- The biggest thing is someone else's photo. Shrink it and give the space to your redrawn plan.
+
+- A diagram has no conclusion beside it. Write one, or remove the diagram.
+
+- The sheet describes but never answers the question. Rewrite the last column first.
+
+- A drawing or photo has no credit. Put the source under it, including the drawings you redrew from.
+
+Next, write your question in one sentence and find your building's overall length and width. Those two things settle the scale and the largest box.
+
+## Questions students ask
+
+### What should an architecture case study sheet include?
+
+Include the building's basic facts, one question, a redrawn plan and section at the same scale, and two or three diagrams that answer the question. Finish with what you will take into your own project, and credit every source.
+
+### What scale should case study drawings be?
+
+Use the largest common scale that still leaves room for the diagrams. A house about 30 m long with its terrace fits well at 1:100 on A1, while a larger building may need 1:200 or smaller. If your brief sets a scale, use that one.
+
+### How many case studies should go on one sheet?
+
+Put one building on a sheet if people need to read its plan in detail. If the aim is to compare several, give each one the same boxes, the same drawings and the same scale, so the differences come from the buildings and not from the layout.
+
+### Is a case study the same as a precedent study?
+
+In many studio briefs, yes: both mean studying an existing building to learn something for your own design. In a technology or construction course, a case study can mean a fuller set of technical drawings. Read the brief to see which one is being asked for.
+
+
+---
+
 Source: https://archistudioai.com/guides/architecture-concept-diagram-ideas/
 Updated: 2026-12-24
 
@@ -575,13 +755,47 @@ A sketch explores; it can be loose and show many things at once. A concept diagr
 ---
 
 Source: https://archistudioai.com/guides/architecture-jury-preparation-48-hours/
-Updated: 2026-12-18
+Updated: 2027-01-02
 
 # How to prepare for an architecture jury in 48 hours, without an all-nighter
 
 To prepare for an architecture jury in 48 hours, freeze the design at hour zero, then spend the time on drawings, layout, printing and rehearsal, in that order, with a hard stop each night. Day one finishes the drawings, lays out the board and ends with an A3 check print; day two fixes it, plots early, rehearses and packs, so you arrive having slept. The all-nighter mostly produces tired talks about half-finished boards; here is the plan, hour by hour.
 
-By Archi Studio · How we make our guides · Updated 18 December 2026 · first published 5 November 2026
+By Archi Studio · How we make our guides · Updated 2 January 2027 · first published 5 November 2026
+
+## The 48 hours on a clock
+
+Here is the whole plan for a jury on Thursday at 9:00. Shift every time by the same amount if yours is at another hour.
+
+48 hours before a jury at 9:00 on Thursday
+
+| When | Hours | What you do | What you have at the end
+
+| Tue 9:00–11:00 | 2 | Freeze the design. Required, done and gap lists. One sentence. Board as boxes | A list of what to make, in order
+
+| Tue 11:00–15:00 | 4 | Drawings to final standard, lunch included | Hero image, plans and sections ready
+
+| Tue 15:00–20:00 | 5 | Lay out every board, roughly | A complete first draft
+
+| Tue 20:00–21:00 | 1 | Print at A3, pin up, mark the fixes | A fix list on paper
+
+| Tue 23:00–Wed 7:00 | 8 | Sleep | -
+
+| Wed 8:00–12:00 | 4 | Fixes, captions, numbers, the deck | Final boards and slides
+
+| Wed 12:00–14:00 | 2 | Export, check the PDF, send to print | Files at the print shop
+
+| Wed 14:00–16:00 | 2 | Collect and check the plots. Reprint if needed | Boards in your hands
+
+| Wed 16:00–18:00 | 2 | Rehearse twice with a timer. Five hard questions | A talk that fits the time
+
+| Wed 18:00–19:00 | 1 | Pack | A bag by the door
+
+| Wed 22:30–Thu 6:30 | 8 | Sleep | -
+
+| Thu 8:00 | - | Arrive and pin up | Boards on the wall an hour early
+
+That is 23 hours of work, 16 hours of sleep and 9 hours to eat, rest and get there. If 23 hours is not enough to finish, the answer is to cut drawings (see the last section), not sleep.
 
 ## Hour zero: freeze the design
 
@@ -653,7 +867,7 @@ Pack everything the night before:
 - A small card with your opening sentence and the order of your talk.
 - Water, and something to eat.
 
-Then sleep. You'll think and answer questions far better rested, and you have nothing left to do.
+Then sleep. You have nothing left to do, and the numbers are on your side. Adults need 7 or more hours a night, according to the US Centers for Disease Control and Prevention. Its training for nurses on long hours puts the cost of skipping it plainly: being awake for 17 hours is similar to a blood alcohol level of 0.05%, and being awake for 24 hours is similar to 0.10% (NIOSH, a part of the CDC). A jury at 9:00 after an all-nighter means presenting at hour 24 or later.
 
 ## The morning of the jury
 
@@ -672,6 +886,10 @@ Yes, if you present it clearly and say what is unresolved and how you would deve
 ### How early should I print my boards before a jury?
 
 Aim to send them to print by early afternoon the day before, so there is time to check the plots and reprint anything that comes out wrong.
+
+### Is an all-nighter before a jury worth it?
+
+Rarely. The US health agency NIOSH says being awake for 24 hours is similar to a blood alcohol level of 0.10%, and the jury judges how you explain the project as well as the boards. Cut a drawing instead: a clear board with fewer drawings is the better trade.
 
 ### How do I avoid an all-nighter before a jury?
 
@@ -773,7 +991,7 @@ Suits research-led and thesis projects, retrofits, and any project born from a s
 
 ## 10. A precedent at the same scale
 
-Put one precedent beside your project, drawn at the same scale and in the same style: two plans side by side, or two sections. Say in one sentence what you took and what you did differently. This shows that you read architecture, and it answers the question "have you looked at…?" before it is asked.
+Put one precedent beside your project, drawn at the same scale and in the same style: two plans side by side, or two sections. Say in one sentence what you took and what you did differently. This shows that you read architecture, and it answers the question "have you looked at…?" before it is asked. If the precedent needs a sheet of its own, here is how to lay out a case study sheet.
 
 Choose one precedent, not a collage. If you are looking for one, the Salk Institute, the Kimbell Art Museum and Therme Vals are studied often for good reason, and the library of great buildings has many more with free photos and drawings to follow.
 
@@ -1706,13 +1924,13 @@ Start with a title of 72 pt or more, headings of 24 to 32 pt, body text of 16 to
 ---
 
 Source: https://archistudioai.com/guides/architecture-school-application-portfolio/
-Updated: 2026-12-29
+Updated: 2027-01-02
 
 # Architecture school application portfolio: what to make and how to plan it
 
 An architecture school application portfolio for a first degree is a small, edited set of your own creative work: mostly drawing from life, plus models, photography or craft, and the process behind them. You don't need building designs. Limits run from 4 pieces to 25 pages at the schools we checked, so read each school's page before you choose the work.
 
-By Archi Studio · How we make our guides · Updated 29 December 2026
+By Archi Studio · How we make our guides · Updated 2 January 2027 · first published 29 December 2026
 
 This guide is for first-degree applicants. For later applications, see how to make a portfolio for a master's or a job.
 
@@ -2063,13 +2281,13 @@ ARCH D is the US architectural sheet of 24 × 36 inches (610 × 914 mm), a commo
 ---
 
 Source: https://archistudioai.com/guides/hand-sketching-for-architecture-students/
-Updated: 2026-12-15
+Updated: 2027-01-02
 
 # Hand sketching for architecture students: what to practise and how
 
-Architectural sketching is a skill you build by practising a few things often: confident lines, judging proportion by eye, one- and two-point perspective, people at the right scale, quick sketches on site, and light and shade. You don't need talent or expensive materials; a soft pencil, a pen and a cheap sketchbook are enough. Ten to fifteen minutes a day does more than an occasional long session, and the point is not pretty pictures but seeing and thinking: a sketch is how you understand a place and test an idea before it reaches the computer.
+Architectural sketching is a skill you build by practising a few things often, each shown below with a drawing to copy: confident lines, judging proportion by eye, one- and two-point perspective, people at the right scale, quick sketches on site, and light and shade. You don't need talent or expensive materials; a soft pencil, a pen and a cheap sketchbook are enough. Ten to fifteen minutes a day does more than an occasional long session, and the point is not pretty pictures but seeing and thinking: a sketch is how you understand a place and test an idea before it reaches the computer.
 
-By Archi Studio · How we make our guides · Updated 15 December 2026
+By Archi Studio · How we make our guides · Updated 2 January 2027 · first published 15 December 2026
 
 ## Why sketching still matters
 
@@ -2083,6 +2301,26 @@ Most final drawings are made on a computer, but sketching does jobs software can
 - Optional: a grey marker or a little watercolour for tone, and charcoal for big, loose studies.
 
 Start with what you have. Equipment matters far less than how often you draw. If you are drawing to get a place on a course, see what to put in an architecture school application portfolio.
+
+## Do architecture schools ask for sketches?
+
+Many do, and they ask for drawings made by looking at real things. Five schools' own pages, opened on 2 January 2027:
+
+What five schools say about hand drawing
+
+| School | What its page says
+
+| Syracuse, B.Arch | 12 to 15 pieces. It recommends that at least 8 are drawings from observation, and says work copied from photos is not strong material.
+
+| Reading, BSc Architecture | About 12 to 15 pages. "Freehand skills are valued in architecture", and its list includes sketchbooks and hand-drawn sketches of places, spaces or buildings.
+
+| King's College, Cambridge | Up to six A4 pages. Shortlisted applicants take a 30-minute drawing test before the interview.
+
+| Liverpool, BA | Five sheets. One must show a favourite room or space; "at its simplest this could be a perspective sketch of room".
+
+| Sheffield, BA | No set number. A plain sketch of the house opposite yours can show how well you sketch, but it doesn't want building drawings to crowd out other work.
+
+Two habits follow from this. Draw from life, not from photographs. And once a week, set a timer for 30 minutes and finish one drawing of a real room or street in that time. Rules change, so read the school's page before you apply.
 
 ## 1. Lines
 
@@ -2098,25 +2336,36 @@ Ten minutes of lines before a drawing session warms you up the way scales warm u
 
 Most sketches look wrong because of proportion, not technique. To judge it:
 
-- Measure with your pencil: hold it at arm's length, close one eye, and compare the height of a door with the width of a facade. Keep your arm straight so the measurements stay consistent.
+- Measure with your pencil: hold it out with your arm straight, close one eye, and line the tip up with the top of a door. Slide your thumb to the bottom of the door. The length from tip to thumb is your unit (Open Oregon's drawing textbook describes the same grip). Keep the arm straight every time, or the unit changes.
+- Count in units: turn the pencil and count how many of that unit fit across the building, then how many fit up it. A University of the Pacific drawing course calls this the unit of measure.
+- Copy angles the same way: tilt the pencil until it lies along a roof or a kerb, then bring it down to the paper at the same tilt.
 - Find a unit: a door, a window or a person makes a good one. "The facade is about four doors wide."
 - Block in big shapes first, lightly, before any detail. Check them, then build on them.
+
+### Worked example: a house front in door heights
+
+The house below is 6.3 m wide and 8.4 m tall, and its door is 2.1 m high. You don't need to know any of that on the street. Through the pencil you only see that the front is 3 door heights wide and 4 tall. Draw that box lightly. Then split it: three floors, two bays. Only then draw windows, and go over the outline last.
 
 ## 3. Perspective
 
 Learn the two you will use most.
 
-- One-point perspective: looking straight down a street, a corridor or into a room. Every line running away from you meets at one vanishing point on the horizon, which is at your eye level.
+- One-point perspective: looking straight down a street, a corridor or into a room. Every line running away from you meets at one vanishing point on the horizon, which is at your eye level: "the actual height of the viewer's eyes", in the words of a Brigham Young University-Idaho drawing course.
 - Two-point perspective: looking at the corner of a building. Horizontal lines run to two vanishing points on the horizon; verticals stay vertical.
 
 Exercise: sit in a corridor and draw it in one-point perspective; then stand at a street corner and draw the building in two-point. Mark the horizon line first, at your own eye height. The same ideas are behind a section perspective.
+
+Two things to take from the street. First, the kerbs, the window sills and the roof lines all aim at the same point. Second, size falls with distance in a simple way: a person twice as far away is drawn half as tall. The person at 17 m is about a third the height of the one at 5.6 m.
+
+In two-point perspective the vanishing points are far apart, so on a sketchbook page at least one of them is usually off the paper. Beginners put them too close together, and the building looks stretched. Keep them wide and aim your lines at a point you imagine beyond the edge of the page.
 
 ## 4. People
 
 People give scale and life, and many students avoid them. Keep them simple:
 
-- Eye-line rule: if you are standing, the heads of standing people on the same level sit on the horizon line, however near or far they are. Only their size changes.
-- Simple figures: an oval head and a body about seven to eight heads tall, drawn in a few strokes. Leave out faces.
+- Eye-line rule: if you are standing, the eyes of standing adults on the same ground sit on the horizon line, however near or far they are. Only their size changes, as in the street above. If you sit down to draw, the horizon drops to your seated eye height and their heads rise above it.
+- Simple figures: an oval head and a body about seven and a half heads tall, the usual figure for an average adult (Wikipedia, body proportions). Draw it in a few strokes and leave out faces.
+- Check against a door: a person of 1.7 m beside a door of 2.1 m comes up to about four fifths of its height. If your figure reaches the top of the door, the figure is too big or the door too small.
 - Doing something: walking, sitting, talking in pairs. People doing things say what the space is for.
 
 Fill a page with quick figures in a café or station, a few seconds each.
@@ -2126,7 +2375,7 @@ Fill a page with quick figures in a café or station, a few seconds each.
 Tone turns a line drawing into a space. Practise:
 
 - Hatching: parallel lines, closer together for darker tone; cross-hatching for darker still.
-- Three values: decide on light, mid and dark before you start, and keep to them.
+- Three values: decide on light, mid and dark before you start, and keep to them. In the corner view above, the side facing the sun is bare paper, the side turned away has one set of lines, and the shadow on the ground has crossed lines.
 - Shadows: note where the sun is and where shadows fall. Shadow often explains depth better than any line.
 
 Exercise: draw the same building twice, once in the morning and once in the afternoon.
@@ -2144,6 +2393,22 @@ These feed directly into your site analysis; how to present a site analysis show
 ## 7. Analytical sketches
 
 Sketching a precedent teaches you more than photographing it. Draw a building's plan from memory after visiting it, then check it. Sketch its section to understand the light. Make small diagrams of its structure, circulation or massing. A few lines that explain how a building works are worth more than a polished copy of a photograph. Our concept diagram ideas show the kinds of diagram worth practising.
+
+## A four-week plan, 15 minutes a day
+
+What to draw each week
+
+| Week | Each day, 15 minutes | Once in the week, 30 minutes
+
+| 1. Lines | One page of the four line drills, then five boxes drawn freehand | A table with the things on it
+
+| 2. Proportion | One building front: box it in units, divide it, stop before the detail | The front of the house or block opposite yours, finished
+
+| 3. Perspective | One corridor or room in one-point, or one street corner in two-point, horizon first | A street looking straight down it, with its kerbs and roof lines
+
+| 4. People and tone | One page of quick figures, then one sketch in three values | A room or a square with people in it, in three values
+
+Use a timer and stop when it rings. A drawing you had to finish in 30 minutes teaches you what to leave out.
 
 ## Keep a sketchbook habit
 
@@ -2163,6 +2428,14 @@ Practise a little every day rather than a lot occasionally. Work on one skill at
 ### Do architecture students need to be good at drawing?
 
 No. Drawing is a skill learned through practice, not a talent you need before you start. Schools care more that your sketches help you think and explain ideas than that they look polished, and most students improve quickly once they draw every day.
+
+### Should I sketch from photos or from life?
+
+From life. Syracuse's architecture school recommends that at least 8 of the 12 to 15 pieces in an application are drawings from observation, and says work copied from photos is not strong material. Drawing on the spot also trains you to judge size and depth, which a photo has already done for you.
+
+### How do I get proportions right in a sketch of a building?
+
+Pick one unit you can see, such as the height of a door, and measure it with a pencil held at arm's length. Count how many units wide and tall the building is, draw that box lightly, divide it into floors and bays, and add detail last.
 
 ### What pencil is best for architectural sketching?
 
