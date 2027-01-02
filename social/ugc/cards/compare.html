@@ -1,0 +1,46 @@
+<!doctype html>
+<!-- One state of a floating "before / after" card. build_cards.sh opens it as
+     compare.html?kind=board&state=before (or after; kind=sketch) and saves a transparent PNG.
+     Only real images from the site's Law Garden sample, all listed in social/images.json. -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=DM+Sans:opsz,wght@9..40,500;9..40,700&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;background:transparent}
+  .card{position:absolute;left:0;top:0;box-sizing:border-box;background:#FFF6EA;border:7px solid #1B1A17;
+    border-radius:32px;box-shadow:16px 16px 0 #1B1A17;padding:24px 24px 20px;display:flex;flex-direction:column;gap:16px}
+  .chip{align-self:flex-start;font:600 28px/1 'JetBrains Mono',Menlo,monospace;letter-spacing:.01em;text-transform:uppercase;
+    padding:13px 20px 12px;border:5px solid #1B1A17;border-radius:999px;background:#fff;color:#1B1A17}
+  .after .chip{background:#CFF25A}
+  .frame{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;background:#fff;
+    border:4px solid #1B1A17;border-radius:18px;overflow:hidden}
+  .frame>img{max-width:100%;max-height:100%;display:block}
+  .sheets{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,minmax(0,1fr));gap:22px;padding:14px 10px 10px}
+  .sheets img{width:100%;height:100%;object-fit:contain;background:#fff;border:4px solid #1B1A17;border-radius:8px;
+    box-shadow:8px 8px 0 #1B1A17;box-sizing:border-box;min-height:0}
+  .sheets img:nth-child(1){transform:rotate(-2.5deg)} .sheets img:nth-child(2){transform:rotate(2deg)}
+  .sheets img:nth-child(3){transform:rotate(1.5deg)} .sheets img:nth-child(4){transform:rotate(-2deg)}
+  .sheets img:nth-child(5){grid-column:1 / span 2;width:60%;justify-self:center;transform:rotate(-1deg)}
+  .note{font:500 22px/1.25 'DM Sans',Helvetica,sans-serif;color:#5E584E;margin:0 4px}
+  .note b{font-weight:700;color:#1B1A17}
+</style></head>
+<body>
+<div class="card" id="c"></div>
+<script>
+  const q = new URLSearchParams(location.search), kind = q.get('kind') || 'board', state = q.get('state') || 'before';
+  const S = '../../../sample/';
+  const note = '<p class="note"><b>Real sample:</b> Law Garden community centre, a student\'s project shared with permission.</p>';
+  const C = {
+    board: { w: 800, h: 1040,
+      before: ['Before · loose sheets', '<div class="sheets">' + ['raw/sheet-6.jpg','raw/sheet-3.jpg','raw/sheet-5.jpg','raw/sheet-1.jpg','raw/sheet-4.jpg']
+                .map(f => `<img src="${S}${f}">`).join('') + '</div>'],
+      after:  ['After · A1 board', `<div class="frame"><img src="${S}thumbs/board.jpg"></div>`] },
+    sketch: { w: 860, h: 820,
+      before: ['Before · pencil sketch', `<div class="frame"><img src="${S}raw/sheet-4.jpg"></div>`],
+      after:  ['After · hero view', `<div class="frame"><img src="${S}deck/s01-hero.jpg"></div>`] },
+  }[kind];
+  const c = document.getElementById('c');
+  c.className = 'card ' + state;
+  c.style.width = C.w + 'px'; c.style.height = C.h + 'px';
+  c.innerHTML = `<div class="chip">${C[state][0]}</div>${C[state][1]}${note}`;
+</script>
+</body></html>
